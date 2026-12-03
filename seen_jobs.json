@@ -5944,6 +5944,7 @@
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
+"https://gamejobs.co/Artiste-technique-Principal-e-Personnages-Unreal-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
 "https://gamejobs.co/Category-Licensing-Manager-Maternity-Contract-at-Hasbro": "2026-12-03",
 "https://gamejobs.co/Communications-Expert-at-Outfit7": "2026-12-03",
@@ -5980,6 +5981,7 @@
 "https://gamejobs.co/Human-Resources-Director-Germany-M-F-NB-at-Ubisoft-6599": "2026-12-03",
 "https://gamejobs.co/Internal-Chef-d-%c3%a9quipe-adjoint-en-AQF-FQA-Associate-Test-Lead-at-Keywords-Studios": "2026-12-03",
 "https://gamejobs.co/Lead-Environment-Artist-at-Bulkhead": "2026-12-03",
+"https://gamejobs.co/Lead-Producer-at-2K-9941": "2026-12-03",
 "https://gamejobs.co/Lead-Producer-at-Cloud-Chamber-4137": "2026-12-03",
 "https://gamejobs.co/Lead-Product-Manager-Asphalt-Legends-at-Gameloft-407": "2026-12-03",
 "https://gamejobs.co/Lead-Product-Manager-Asphalt-Legends-at-Gameloft-6681": "2026-12-03",
@@ -5993,13 +5995,18 @@
 "https://gamejobs.co/Principal-Environment-Artist-at-Bulkhead-2619": "2026-12-03",
 "https://gamejobs.co/Principal-Game-Producer-League-of-Legends-Game-Modes-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Principal-Software-Engineer-Data-Ingestion-at-Roblox": "2026-12-03",
+"https://gamejobs.co/Principal-Technical-Artist-Characters-Unreal-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Producer-at-Nex": "2026-12-03",
 "https://gamejobs.co/Product-Manager-Account-Access-Controls-at-Roblox": "2026-12-03",
 "https://gamejobs.co/Product-Specialist-Performance-Marketing-at-Dream-Games": "2026-12-03",
 "https://gamejobs.co/Production-Planner-at-The-Pok%c3%a9mon-Company-International-1275": "2026-12-03",
+"https://gamejobs.co/Programmeur-euse-R-D-Rendering-La-Forge-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Programmeur-euse-R-D-Simulation-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Programmeur-euse-en-apprentissage-automatique-at-Ubisoft-4101": "2026-12-03",
 "https://gamejobs.co/Prop-Technical-Artist-at-Naughty-Dog": "2026-12-03",
 "https://gamejobs.co/QA-Lead-Space-Engineers-franchise-at-Keen-Software-House": "2026-12-03",
+"https://gamejobs.co/R-D-Developer-Rendering-La-Forge-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/R-D-Developer-Simulation-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/RTS-Game-Designer-at-The-Artistocrats": "2026-12-03",
 "https://gamejobs.co/RealityKit-OS-Integration-Platform-Rendering-Software-Engineer-Vision-Products-Software-at-Apple": "2026-12-03",
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
@@ -6050,6 +6057,7 @@
 "https://gamejobs.co/Tech-QA-Lead-at-CD-Projekt-3440": "2026-12-03",
 "https://gamejobs.co/Technical-Artist-at-Bulkhead": "2026-12-03",
 "https://gamejobs.co/Technical-Lead-at-Aristocrat-6792": "2026-12-03",
+"https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03"
 },
@@ -25246,6 +25254,14 @@
 "Ubisoft (studio)",
 "2026-12-03"
 ],
+"ubisoft|programmeureuserdrenderinglaforge": [
+"GameJobs.co",
+"2026-12-03",
+[
+"montreal",
+"quebec"
+]
+],
 "ubisoft|programmeurseseniorcapprentissageautomatique": [
 "Ubisoft (studio)",
 "2026-12-03"
@@ -25269,6 +25285,22 @@
 "ubisoft|rddeveloper": [
 "Ubisoft (studio)",
 "2026-12-03"
+],
+"ubisoft|rddeveloperrenderinglaforge": [
+"GameJobs.co",
+"2026-12-03",
+[
+"montreal",
+"quebec"
+]
+],
+"ubisoft|rddevelopersimulationlaforge": [
+"GameJobs.co",
+"2026-12-03",
+[
+"montreal",
+"quebec"
+]
 ],
 "ubisoft|rdengineergenaiml": [
 "Ubisoft (studio)",
@@ -28379,17 +28411,34 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796333657,
-"GrackleHQ": 1796332574,
+"GrackleHQ": 1796334376,
 "Remote OK": 1796333755
 },
-"pending": [],
+"pending": [
+{
+"title": "R&D Developer (Simulation) - La Forge",
+"company": "Ubisoft",
+"location": "Montreal, Quebec",
+"url": "https://gamejobs.co/R-D-Developer-Simulation-La-Forge-at-Ubisoft",
+"why": "keyword solo nella descrizione (Junior) - GameJobs.co"
+},
+{
+"title": "R&D Developer (Rendering) - La Forge",
+"company": "Ubisoft",
+"location": "Montreal, Quebec",
+"url": "https://gamejobs.co/R-D-Developer-Rendering-La-Forge-at-Ubisoft",
+"why": "keyword solo nella descrizione (Junior, Unity, Unreal) - GameJobs.co"
+},
+{
+"title": "Programmeur·euse R&D (Rendering) - La Forge",
+"company": "Ubisoft",
+"location": "Montreal, Quebec",
+"url": "https://gamejobs.co/Programmeur-euse-R-D-Rendering-La-Forge-at-Ubisoft",
+"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
+}
+],
 "last_digest": 1796333832
 }
