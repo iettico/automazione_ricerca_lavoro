@@ -4368,6 +4368,7 @@
 "ph-blizzard-R027305": "2026-12-03",
 "ph-blizzard-R027383": "2026-12-03",
 "ph-blizzard-R027461": "2026-12-03",
+"ph-blizzard-R027626": "2026-12-03",
 "ph-blizzard-R027873": "2026-12-03",
 "ph-blizzard-R028070": "2026-12-03",
 "ph-blizzard-R028084": "2026-12-03",
@@ -4415,6 +4416,7 @@
 "ph-blizzard-R028438": "2026-12-03",
 "ph-blizzard-R028440": "2026-12-03",
 "ph-blizzard-R028445": "2026-12-03",
+"ph-blizzard-R028446": "2026-12-03",
 "ph-blizzard-R028447": "2026-12-03",
 "ph-king-R027659": "2026-12-03",
 "ph-king-R028354": "2026-12-03",
@@ -9086,6 +9088,14 @@
 "blizzardentertainment|associatecontentspecialisttempoverwatchirvineca": [
 "DevQuest",
 "2026-12-03"
+],
+"blizzardentertainment|associateingametechnicalartisttempsfdcinematics": [
+"DevQuest",
+"2026-12-03",
+[
+"boulder",
+"colorado"
+]
 ],
 "blizzardentertainment|associatetechnicaldirectorworldsystemsstarcraftirvineca": [
 "DevQuest",
@@ -28455,18 +28465,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796337071,
+"DevQuest": 1796340667,
 "GrackleHQ": 1796339778,
-"Remote OK": 1796337163
+"Remote OK": 1796340742
 },
-"pending": [
-{
-"title": "Business Development Manager, North America",
-"company": "Supercell",
-"location": "Los Angeles, CA",
-"url": "https://gamejobs.co/Business-Development-Manager-North-America-at-Supercell",
-"why": "keyword solo nella descrizione (Junior) - GameJobs.co"
-}
-],
-"last_digest": 1796337237
+"pending": [],
+"last_digest": 1796340812
 }
