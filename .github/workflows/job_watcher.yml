@@ -46,10 +46,10 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python main.py ${{ inputs.test_telegram && '--test-telegram' || '' }}
 
-      - name: Commit seen_jobs.json
+      - name: Commit seen_jobs.json and scartati.csv
         if: always()
         run: |
-          git add seen_jobs.json
+          git add seen_jobs.json scartati.csv
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

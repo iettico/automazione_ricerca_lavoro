@@ -90,9 +90,12 @@ Read and write permissions**.
 
 ## Personalizzazione (`config.json`)
 
-- `positive_keywords`: ne basta una nel titolo, nel livello o nei tag. La sola descrizione non conta.
+- **Subito:** keyword nel titolo, livello o tag. **Riepilogo orario "Da controllare"** (solo se c'è qualcosa):
+  livello in `doubtful_levels`, oppure una delle `description_keywords` solo nella descrizione.
+- `scartati.csv`: titolo e motivo di ogni annuncio scartato (ultimi 3000), per regolare i filtri.
+- `positive_keywords`: ne basta una nel titolo, nel livello o nei tag per la notifica immediata.
 - `negative_keywords`: scartano per titolo o livello.
-- `excluded_levels`: livelli dichiarati dal sito da scartare. Togli `"Mid"` e `"Middle"` per vedere anche i mid.
+- `excluded_levels`: livelli da scartare. `doubtful_levels`: livelli che finiscono nel riepilogo orario.
 - `description_negative_keywords` e `max_years_experience`: scartano dopo aver letto la descrizione.
 - Per ricevere solo ruoli junior, togli da `positive_keywords` i termini generici (`3D`, `Unity`, `Unreal`, `VFX`...).
 - `excluded_locations`: paesi e città da scartare. Un annuncio passa se almeno una sede non è esclusa;

@@ -10,9 +10,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import scrapers                                              # noqa: E402
 from core import ai_filter                                   # noqa: E402
 from core.extract import required_years                      # noqa: E402
-from core.filters import passes_description, passes_listing  # noqa: E402
+from core.filters import description_rejection, doubts, listing_rejection  # noqa: E402
 from core.models import Job                                  # noqa: E402
-from core.notifier import format_job                         # noqa: E402
+from core.notifier import format_digests, format_job         # noqa: E402
+from core.storage import Store                               # noqa: E402
 from core.terms import match_terms                           # noqa: E402
 
 CONFIG = {"positive_keywords": ["Junior", "Unity", "Intern"], "negative_keywords": ["Senior", "Lead"],
@@ -22,6 +23,14 @@ CONFIG = {"positive_keywords": ["Junior", "Unity", "Intern"], "negative_keywords
 
 def job(title, description=""):
     return Job(id="1", title=title, url="https://example.com/a_(b)", description=description)
+
+
+def passes_listing(candidate, config):
+    return not listing_rejection(candidate, config) and bool(candidate.matched)
+
+
+def passes_description(candidate, config):
+    return (not description_rejection(candidate, config), "")
 
 
 class CoreTests(unittest.TestCase):
@@ -79,6 +88,31 @@ class CoreTests(unittest.TestCase):
                '<job_listing:company>Studio</job_listing:company></item></channel></rss>')
         found = scrapers.create({"parser": "wpjobfeed", "url": "https://x"}, None).parse_feed(xml)
         self.assertEqual((found[0].title, found[0].company, found[0].location), ("Junior Artist", "Studio", "Bern"))
+
+    def test_studio_history_is_not_a_requirement(self):
+        for text in ["Our team has 20+ years of experience.", "Founded 10+ years ago, we make games.",
+                     "We bring 15 years of combined experience."]:
+            self.assertIsNone(required_years(text), text)
+        self.assertEqual(required_years("You have 5+ years in game development."), 5)
+
+    def test_doubtful(self):
+        config = {**CONFIG, "doubtful_levels": ["Mid"], "description_keywords": ["Unity"]}
+        candidate = job("Gameplay Programmer", "You know Unity well.")
+        self.assertEqual(listing_rejection(candidate, config), "")
+        self.assertEqual(doubts(candidate, config), ["keyword solo nella descrizione"])
+        self.assertEqual(candidate.matched, ["Unity"])
+
+    def test_same_title_other_city(self):
+        store = Store(Path("does-not-exist.json"))
+        store.add("A", "1", "studio|dev", "Montreal, Canada")
+        self.assertTrue(store.seen_elsewhere("B", "studio|dev", "Montreal, QC"))
+        self.assertFalse(store.seen_elsewhere("B", "studio|dev", "Toronto, Canada"))
+
+    def test_digest(self):
+        item = {"title": "Dev (Jr.)", "company": "S", "location": "", "url": "https://x/a", "why": "livello Mid"}
+        messages = format_digests([item] * 23)
+        self.assertEqual([count for _, count in messages], [10, 10, 3])
+        self.assertLess(max(len(text) for text, _ in messages), 4096)
 
     def test_message(self):
         text = format_job(job("C++ Dev (Jr.)"))

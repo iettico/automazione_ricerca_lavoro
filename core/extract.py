@@ -96,12 +96,21 @@ YEARS_RE = re.compile(
     r"\b(\d{1,2})\s*(\+)?(?:\s*(?:-|–|—|to)\s*\d{1,2}\+?)?\s*(?:years?|yrs?)\b", re.I)
 
 
+# the years must be about experience ...
+ASKED_RE = re.compile(r"experience|similar (role|position)|working (as|in|with)|"
+                      r"in (the )?(game|games|gaming|industry|a similar)", re.I)
+# ... and not about the studio or its team
+STUDIO_RE = re.compile(r"\b(combined|collective|founded|we have|we've|we bring|for over|"
+                       r"(our|the) (team|studio|company|founders)( (has|have|brings))?)\b[^.]{0,30}$", re.I)
+
+
 def required_years(text: str) -> int | None:
-    """Highest minimum number of years asked for as experience, or None."""
+    """Highest minimum number of years of experience asked to the candidate, or None."""
     found = []
     for m in YEARS_RE.finditer(text):
-        context = text[max(0, m.start() - 60): m.end() + 80].lower()
-        if ("experience" in context or m.group(2)) and int(m.group(1)) <= 20:
+        before = text[max(0, m.start() - 60): m.start()]
+        context = text[max(0, m.start() - 60): m.end() + 80]
+        if ASKED_RE.search(context) and not STUDIO_RE.search(before) and int(m.group(1)) <= 20:
             found.append(int(m.group(1)))
     return max(found) if found else None
 

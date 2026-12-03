@@ -8,16 +8,18 @@ from pathlib import Path
 import scrapers
 from core import ai_filter
 from core.extract import complete_from_text
-from core.filters import passes_description, passes_listing
+from core.filters import description_rejection, doubts, listing_rejection
 from core.http import Http
 from core.models import Job
-from core.notifier import Telegram, format_job
+from core.notifier import Telegram, format_digests, format_job
+from core.rejects import RejectLog
 from core.storage import Store, cross_key
+from core.terms import match_terms
 
 ROOT = Path(__file__).resolve().parent
 
 
-def process_site(site, config, http, store, telegram, budget, seed_allowed, save):
+def process_site(site, config, http, store, telegram, budget, seed_allowed, save, log):
     """Returns (jobs found, notifications sent)."""
     name = site["name"]
     scraper = scrapers.create(site, http)
@@ -29,48 +31,83 @@ def process_site(site, config, http, store, telegram, budget, seed_allowed, save
     if store.is_new_site(name) and seed_allowed:
         store.sites[name] = {}  # remembered even when the board is empty today
         for job in jobs:
-            store.add(name, job.id, cross_key(job.company, job.title))
+            store.add(name, job.id, cross_key(job.company, job.title), job.location)
         print(f"  prima lettura: {len(jobs)} annunci memorizzati, nessuna notifica")
         return len(jobs), 0
 
     new = [j for j in jobs if not store.seen(name, j.id)]
-    sent = fetched = 0
-    notified = set()  # the same ad is sometimes posted twice
+    candidates = []
     for job in new:
         job.source = name
-        if not passes_listing(job, config) or store.seen_elsewhere(name, cross_key(job.company, job.title)):
+        reason = listing_rejection(job, config)
+        if not reason and store.seen_elsewhere(name, cross_key(job.company, job.title), job.location):
+            reason = "già visto su un altro sito"
+        if reason:
+            log.add(job, reason)
             store.add(name, job.id)
-            continue
-        repost = (cross_key(job.company, job.title), job.location.lower())
-        if repost[0] and repost in notified:
+        else:
+            candidates.append(job)
+    candidates.sort(key=lambda j: not j.matched)  # title matches use the limits first
+
+    sent = fetched = queued = 0
+    handled = set()  # the same ad is sometimes posted twice
+    for job in candidates:
+        key = cross_key(job.company, job.title)
+        repost = (key, job.location.lower())
+        if key and repost in handled:
+            log.add(job, "ripubblicazione")
             store.add(name, job.id)
             continue
         # Over the limits: leave unseen, it will be handled at the next run.
-        if sent >= budget or (scraper.has_detail and fetched >= config["max_detail_fetches_per_site"]):
+        if (job.matched and sent >= budget) or (scraper.has_detail and fetched >= config["max_detail_fetches_per_site"]):
             continue
         if scraper.has_detail:
             fetched += 1
             try:
                 scraper.enrich(job)
-            except Exception as e:  # noqa: BLE001 - notify anyway with the listing data
+            except Exception as e:  # noqa: BLE001
                 print(f"  dettaglio non disponibile per {job.url}: {type(e).__name__}")
+                if not job.matched:
+                    continue  # cannot judge it yet: retry later
         complete_from_text(job, config["skill_keywords"])
 
-        ok, reason = passes_description(job, config)
-        if ok and config.get("use_ai_filter"):
-            ok, reason = ai_filter.check(job, config)
-        if not ok:
+        reason = description_rejection(job, config)
+        if not reason and not job.matched and not match_terms(job.description, config.get("description_keywords", [])):
+            reason = "nessuna keyword"
+        why = [] if reason else doubts(job, config)
+        if not reason and config.get("use_ai_filter"):
+            ok, ai_reason = ai_filter.check(job, config)
+            reason = "" if ok else f"filtro AI: {ai_reason}"
+        if reason:
             print(f"  scartato: {job.title} ({reason})")
+            log.add(job, reason)
             store.add(name, job.id)
             continue
-        if telegram.send(format_job(job)):
+        if why:
+            store.pending.append({"title": job.title, "company": job.company, "location": job.location,
+                                  "url": job.url, "why": f"{', '.join(why)} ({', '.join(job.matched)}) - {name}"})
+            queued += 1
+        elif sent < budget and telegram.send(format_job(job)):
             sent += 1
-            notified.add(repost)
-            store.add(name, job.id, cross_key(job.company, job.title))
-            if save:
-                store.save()
-    print(f"  {len(jobs)} letti, {len(new)} nuovi, {sent} notificati")
+        else:
+            continue
+        handled.add(repost)
+        store.add(name, job.id, key, job.location)
+        if save and not why:
+            store.save()
+    print(f"  {len(jobs)} letti, {len(new)} nuovi, {sent} notificati, {queued} da controllare")
     return len(jobs), sent
+
+
+def send_digest(config, store, telegram) -> None:
+    """At most once an hour, and only if there is something."""
+    if not store.pending or time.time() - store.last_digest < config.get("digest_interval_minutes", 55) * 60:
+        return
+    for text, count in format_digests(store.pending):
+        if not telegram.send(text):
+            break  # the rest stays queued
+        del store.pending[:count]
+        store.last_digest = int(time.time())
 
 
 def main() -> int:
@@ -100,6 +137,7 @@ def main() -> int:
     store = Store(args.state or ROOT / "seen_jobs.json")
     save = not args.dry_run or args.state is not None  # a plain dry run changes nothing
     first_run = not store.sites
+    log = RejectLog(store.path.with_name("scartati.csv"))
     http = Http(config["delay_seconds"])
     budget = config["max_notifications_per_run"]
     ok_sites, failed = {}, []
@@ -117,7 +155,7 @@ def main() -> int:
         if interval:
             store.last_run[name] = int(time.time())  # failed attempts count too
         try:
-            found, sent = process_site(site, config, http, store, telegram, budget, not args.no_seed, save)
+            found, sent = process_site(site, config, http, store, telegram, budget, not args.no_seed, save, log)
             budget -= sent
             ok_sites[name] = found
             store.health.pop(name, None)
@@ -134,6 +172,11 @@ def main() -> int:
             store.health[name] = health
         if save:
             store.save()
+            log.save()
+
+    send_digest(config, store, telegram)
+    if save:
+        store.save()
 
     if first_run and ok_sites and not args.no_seed:
         summary = "\n".join(f"• {n}: {c} annunci" for n, c in ok_sites.items())

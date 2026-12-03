@@ -31,6 +31,22 @@ def format_job(job: Job) -> str:
     ])
 
 
+def format_digests(items: list[dict], size=10) -> list[tuple[str, int]]:
+    """Messages for the hourly summary, each with the number of jobs it holds."""
+    messages = []
+    for start in range(0, len(items), size):
+        chunk = items[start:start + size]
+        rows = [f"⚠️ *{esc(f'Da controllare: {len(items)} annunci')}*"]
+        for item in chunk:
+            url = item["url"].replace("\\", "\\\\").replace(")", "\\)")
+            rows.append(f"\n• [{esc(item['title'][:100])}]({url})\n"
+                        f"{esc(item['company'][:60] or 'Studio non indicato')} · "
+                        f"{esc(item['location'][:60] or 'luogo non specificato')}\n"
+                        f"_{esc(item['why'][:120])}_")
+        messages.append(("\n".join(rows), len(chunk)))
+    return messages
+
+
 class Telegram:
     def __init__(self, dry_run=False):
         self.dry_run = dry_run

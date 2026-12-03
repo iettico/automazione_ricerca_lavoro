@@ -10,10 +10,13 @@
     "Chief", "VP", "Vice President", "Expert", "Mid-Senior", "Mid/Senior", "III"
   ],
   "description_negative_keywords": [
-    "5+ years", "6+ years", "7+ years", "8+ years", "10+ years", "senior-level experience"
+    "senior-level experience"
   ],
   "max_years_experience": 2,
-  "excluded_levels": ["Mid", "Middle", "Mid-level", "Senior", "Lead", "Principal", "Director"],
+  "excluded_levels": ["Senior", "Lead", "Principal", "Director"],
+  "doubtful_levels": ["Mid", "Middle", "Mid-level"],
+  "description_keywords": ["Junior", "Entry Level", "Entry-Level", "Graduate", "Internship", "Technical Artist", "Tech Art", "Unity", "Unreal", "3D"],
+  "digest_interval_minutes": 55,
 
   "allow_any_remote": true,
   "excluded_locations": ["China", "Shanghai", "Guangzhou", "Chengdu", "Shenzhen", "Beijing", "Hong Kong", "Japan", "Tokyo", "Korea", "Seoul", "Taiwan", "Taipei", "Vietnam", "Thailand", "Indonesia", "Poland", "Warsaw", "Warszawa", "Krakow", "Wroclaw", "Germany", "Berlin", "Munich", "Hamburg", "Frankfurt", "Cologne", "France", "Paris", "Montpellier", "Annecy", "Italy", "Milan", "Belgium", "Netherlands", "Amsterdam", "Austria", "Vienna", "Sweden", "Stockholm", "Malmö", "Malmo", "Norway", "Denmark", "Copenhagen", "Finland", "Helsinki", "Ukraine", "Kyiv", "Lviv", "Russia", "Serbia", "Belgrade", "Romania", "Bucharest", "Bulgaria", "Sofia", "Czech", "Prague", "Hungary", "Budapest", "Lithuania", "Vilnius", "Latvia", "Estonia", "Turkey", "Istanbul", "Armenia", "Brazil", "Brasil", "Sao Paulo", "São Paulo", "Portugal", "Lisbon"],
