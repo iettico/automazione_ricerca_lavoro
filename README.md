@@ -119,7 +119,8 @@ python -m unittest discover -s tests
 
 ## Limiti da conoscere
 
-- Il cron di GitHub non è puntuale: tra un controllo e l'altro possono passare più di 15 minuti.
+- I controlli ogni 15 minuti partono da cron-job.org (richiede un token GitHub: alla scadenza va rinnovato).
+  Il cron di GitHub, non puntuale, resta come riserva al minuto 50 di ogni ora.
 - Di ogni sito HTML viene letta la prima pagina (due per InGame Job, che fissa in alto gli annunci a pagamento).
   DevQuest e le API degli studi danno l'elenco completo.
 - Il fallback Playwright (`"fetcher": "playwright"`) non è usato da nessun sito e non è mai stato provato.
