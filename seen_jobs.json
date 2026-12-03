@@ -5929,6 +5929,7 @@
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
+"https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
 "https://gamejobs.co/Category-Licensing-Manager-Maternity-Contract-at-Hasbro": "2026-12-03",
@@ -5938,6 +5939,7 @@
 "https://gamejobs.co/Consolideur-se-H-F-NB-Poste-bas%c3%a9-%c3%a0-Carentoir-Bretagne-at-Ubisoft-3113": "2026-12-03",
 "https://gamejobs.co/Contract-IT-Support-Specialist-at-Sony-Playstation-573": "2026-12-03",
 "https://gamejobs.co/Coordonnateur-trice-de-studio-at-Keywords-Studios": "2026-12-03",
+"https://gamejobs.co/Creative-Producer-at-Team-Liquid-4171": "2026-12-03",
 "https://gamejobs.co/Customer-Experience-Manager-Japan-at-Nex": "2026-12-03",
 "https://gamejobs.co/Customer-Experience-Specialist-at-Sony-Playstation-5365": "2026-12-03",
 "https://gamejobs.co/D%c3%a9veloppeur-euse-de-Donn%c3%a9es-Senior-at-Ubisoft-7517": "2026-12-03",
@@ -5948,10 +5950,12 @@
 "https://gamejobs.co/Director-Technology-Sourcing-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Engineering-Manager-Gameplay-at-CD-Projekt-6570": "2026-12-03",
 "https://gamejobs.co/Esports-Web-Developer-Rainbow-Six-Siege-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Experienced-Gameplay-Animator-at-Kinetic-Games": "2026-12-03",
 "https://gamejobs.co/Facilities-Procurement-Specialist-at-Side": "2026-12-03",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-4235": "2026-12-03",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/Freelance-Flame-Los-Angeles-at-Framestore-VR-Studio": "2026-12-03",
+"https://gamejobs.co/Game-Designer-at-Zimad": "2026-12-03",
 "https://gamejobs.co/Game-Economy-Analyst-at-SciPlay": "2026-12-03",
 "https://gamejobs.co/Game-Economy-Designer-at-Ubisoft-290": "2026-12-03",
 "https://gamejobs.co/Game-Lead-at-Outfit7": "2026-12-03",
@@ -7363,7 +7367,9 @@
 "744000165080829": "2026-12-03",
 "744000165085954": "2026-12-03",
 "744000165113899": "2026-12-03",
-"744000165113969": "2026-12-03"
+"744000165113969": "2026-12-03",
+"744000165128297": "2026-12-03",
+"744000165128969": "2026-12-03"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-03",
@@ -28332,10 +28338,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796330271,
-"GrackleHQ": 1796330296,
+"GrackleHQ": 1796332574,
 "Remote OK": 1796330347
 }
 }
