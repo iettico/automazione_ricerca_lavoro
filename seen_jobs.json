@@ -865,6 +865,8 @@
 "az-amazon-10607759": "2026-12-03",
 "az-amazon-10619113": "2026-12-03",
 "az-amazon-10619131": "2026-12-03",
+"az-amazon-10620492": "2026-12-03",
+"az-amazon-10620493": "2026-12-03",
 "bamboo-1010games-105": "2026-12-03",
 "bamboo-beamdog-168": "2026-12-03",
 "bamboo-betadwarfaps-28": "2026-12-03",
@@ -1437,6 +1439,7 @@
 "gh-discord-8933480002": "2026-12-03",
 "gh-discord-8935135002": "2026-12-03",
 "gh-discord-8942144002": "2026-12-03",
+"gh-discord-8942653002": "2026-12-03",
 "gh-discord-8945798002": "2026-12-03",
 "gh-discord-8945979002": "2026-12-03",
 "gh-discord-8948573002": "2026-12-03",
@@ -1607,6 +1610,7 @@
 "gh-hasbro-4485248009": "2026-12-03",
 "gh-hasbro-4487043009": "2026-12-03",
 "gh-hasbro-4511769009": "2026-12-03",
+"gh-hasbro-4511857009": "2026-12-03",
 "gh-hasbro-4512480009": "2026-12-03",
 "gh-hasbro-4514015009": "2026-12-03",
 "gh-hasbro-4518853009": "2026-12-03",
@@ -4362,10 +4366,14 @@
 "ph-blizzard-R027305": "2026-12-03",
 "ph-blizzard-R027383": "2026-12-03",
 "ph-blizzard-R027461": "2026-12-03",
+"ph-blizzard-R027873": "2026-12-03",
 "ph-blizzard-R028070": "2026-12-03",
+"ph-blizzard-R028084": "2026-12-03",
+"ph-blizzard-R028111": "2026-12-03",
 "ph-blizzard-R028112": "2026-12-03",
 "ph-blizzard-R028127": "2026-12-03",
 "ph-blizzard-R028136": "2026-12-03",
+"ph-blizzard-R028139": "2026-12-03",
 "ph-blizzard-R028141": "2026-12-03",
 "ph-blizzard-R028143": "2026-12-03",
 "ph-blizzard-R028154": "2026-12-03",
@@ -4378,6 +4386,7 @@
 "ph-blizzard-R028259": "2026-12-03",
 "ph-blizzard-R028271": "2026-12-03",
 "ph-blizzard-R028273": "2026-12-03",
+"ph-blizzard-R028300": "2026-12-03",
 "ph-blizzard-R028303": "2026-12-03",
 "ph-blizzard-R028307": "2026-12-03",
 "ph-blizzard-R028327": "2026-12-03",
@@ -4388,6 +4397,7 @@
 "ph-blizzard-R028354": "2026-12-03",
 "ph-blizzard-R028355": "2026-12-03",
 "ph-blizzard-R028358": "2026-12-03",
+"ph-blizzard-R028372": "2026-12-03",
 "ph-blizzard-R028375": "2026-12-03",
 "ph-blizzard-R028376": "2026-12-03",
 "ph-blizzard-R028377": "2026-12-03",
@@ -5013,6 +5023,8 @@
 "sr-Ubisoft2-744000165085954": "2026-12-03",
 "sr-Ubisoft2-744000165113899": "2026-12-03",
 "sr-Ubisoft2-744000165113969": "2026-12-03",
+"sr-Ubisoft2-744000165128297": "2026-12-03",
+"sr-Ubisoft2-744000165128969": "2026-12-03",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -5535,6 +5547,7 @@
 "wk-forgotten-empires-692512382D": "2026-12-03",
 "wk-forgotten-empires-7433A488BB": "2026-12-03",
 "wk-forgotten-empires-CA476094BF": "2026-12-03",
+"wk-goliathgroup-0BB7C3CB7C": "2026-12-03",
 "wk-goliathgroup-103E1ECE8E": "2026-12-03",
 "wk-goliathgroup-2708662820": "2026-12-03",
 "wk-goliathgroup-54FF045171": "2026-12-03",
@@ -9033,6 +9046,14 @@
 "blazinggriffin|onlineeditor": [
 "DevQuest",
 "2026-12-03"
+],
+"blizzardentertainment|2026internconversions": [
+"DevQuest",
+"2026-12-03",
+[
+"california",
+"irvine"
+]
 ],
 "blizzardentertainment|associatecontentspecialisttempoverwatchirvineca": [
 "DevQuest",
@@ -13065,6 +13086,14 @@
 "goliathgames|headofinformationtechnology": [
 "DevQuest",
 "2026-12-03"
+],
+"goliathgames|humanresourcestalentacquisitioninternship": [
+"DevQuest",
+"2026-12-03",
+[
+"richardson",
+"texas"
+]
 ],
 "goliathgames|influencermarketingmanager": [
 "DevQuest",
@@ -24462,6 +24491,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"ubisoftmontreal|programmeureuserdlaforge": [
+"DevQuest",
+"2026-12-03",
+[
+"montreal"
+]
+],
 "ubisoftmontreal|programmeurseseniorcapprentissageautomatique": [
 "DevQuest",
 "2026-12-03"
@@ -28350,8 +28386,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1796330271,
+"DevQuest": 1796333657,
 "GrackleHQ": 1796332574,
-"Remote OK": 1796330347
-}
+"Remote OK": 1796333755
+},
+"pending": [],
+"last_digest": 1796333832
 }
