@@ -5953,6 +5953,7 @@
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
 "https://gamejobs.co/Artiste-technique-Principal-e-Personnages-Unreal-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
+"https://gamejobs.co/Business-Development-Manager-North-America-at-Supercell": "2026-12-03",
 "https://gamejobs.co/Category-Licensing-Manager-Maternity-Contract-at-Hasbro": "2026-12-03",
 "https://gamejobs.co/Communications-Expert-at-Outfit7": "2026-12-03",
 "https://gamejobs.co/Community-Experience-CXT-Tech-Support-CONTRACT-at-Sony-Playstation": "2026-12-03",
@@ -6059,6 +6060,7 @@
 "https://gamejobs.co/Sr-Data-Engineer-at-Unity": "2026-12-03",
 "https://gamejobs.co/Sr-Engineer-I-at-Aristocrat-4602": "2026-12-03",
 "https://gamejobs.co/Sr-Game-Designer-D-D-at-Hasbro-1071": "2026-12-03",
+"https://gamejobs.co/Sr-Principal-Public-Relations-Limited-Term-at-Nintendo": "2026-12-03",
 "https://gamejobs.co/Staff-Scaled-Abuse-Scientist-at-Discord": "2026-12-03",
 "https://gamejobs.co/Student-TA-ART-2050-C-Visual-Development-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-ART-251-Character-Design-Patten-S27-at-Digipen": "2026-12-03",
@@ -22745,6 +22747,14 @@
 "Supercell (studio)",
 "2026-12-03"
 ],
+"supercell|businessdevelopmentmanagernorthamerica": [
+"GameJobs.co",
+"2026-12-03",
+[
+"angeles",
+"los"
+]
+],
 "supercell|communityhubproductleadcommunitytech": [
 "Supercell (studio)",
 "2026-12-03"
@@ -28449,6 +28459,14 @@
 "GrackleHQ": 1796337110,
 "Remote OK": 1796337163
 },
-"pending": [],
+"pending": [
+{
+"title": "Business Development Manager, North America",
+"company": "Supercell",
+"location": "Los Angeles, CA",
+"url": "https://gamejobs.co/Business-Development-Manager-North-America-at-Supercell",
+"why": "keyword solo nella descrizione (Junior) - GameJobs.co"
+}
+],
 "last_digest": 1796337237
 }
