@@ -1,0 +1,148 @@
+"""Job Watcher: check the job boards and notify new matching ads on Telegram."""
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+import scrapers
+from core import ai_filter
+from core.extract import complete_from_text
+from core.filters import passes_description, passes_listing
+from core.http import Http
+from core.models import Job
+from core.notifier import Telegram, format_job
+from core.storage import Store, cross_key
+
+ROOT = Path(__file__).resolve().parent
+
+
+def process_site(site, config, http, store, telegram, budget, seed_allowed, save):
+    """Returns (jobs found, notifications sent)."""
+    name = site["name"]
+    scraper = scrapers.create(site, http)
+    jobs = list({j.id: j for j in scraper.fetch() if j.id and j.title}.values())
+    if not jobs:
+        raise RuntimeError("0 annunci letti: la pagina è probabilmente cambiata")
+
+    # First visit to a site: remember what is already there, notify nothing.
+    if store.is_new_site(name) and seed_allowed:
+        for job in jobs:
+            store.add(name, job.id, cross_key(job.company, job.title))
+        print(f"  prima lettura: {len(jobs)} annunci memorizzati, nessuna notifica")
+        return len(jobs), 0
+
+    new = [j for j in jobs if not store.seen(name, j.id)]
+    sent = fetched = 0
+    notified = set()  # the same ad is sometimes posted twice
+    for job in new:
+        job.source = name
+        if not passes_listing(job, config) or store.seen_elsewhere(name, cross_key(job.company, job.title)):
+            store.add(name, job.id)
+            continue
+        repost = (cross_key(job.company, job.title), job.location.lower())
+        if repost[0] and repost in notified:
+            store.add(name, job.id)
+            continue
+        # Over the limits: leave unseen, it will be handled at the next run.
+        if sent >= budget or (scraper.has_detail and fetched >= config["max_detail_fetches_per_site"]):
+            continue
+        if scraper.has_detail:
+            fetched += 1
+            try:
+                scraper.enrich(job)
+            except Exception as e:  # noqa: BLE001 - notify anyway with the listing data
+                print(f"  dettaglio non disponibile per {job.url}: {type(e).__name__}")
+        complete_from_text(job, config["skill_keywords"])
+
+        ok, reason = passes_description(job, config)
+        if ok and config.get("use_ai_filter"):
+            ok, reason = ai_filter.check(job, config)
+        if not ok:
+            print(f"  scartato: {job.title} ({reason})")
+            store.add(name, job.id)
+            continue
+        if telegram.send(format_job(job)):
+            sent += 1
+            notified.add(repost)
+            store.add(name, job.id, cross_key(job.company, job.title))
+            if save:
+                store.save()
+    print(f"  {len(jobs)} letti, {len(new)} nuovi, {sent} notificati")
+    return len(jobs), sent
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--config", default=ROOT / "config.json", type=Path)
+    ap.add_argument("--state", type=Path, help="file di stato (default: seen_jobs.json)")
+    ap.add_argument("--dry-run", action="store_true", help="stampa invece di inviare")
+    ap.add_argument("--no-seed", action="store_true", help="solo con --dry-run: considera tutto nuovo")
+    ap.add_argument("--only", help="esegue solo il sito con questo nome")
+    ap.add_argument("--test-telegram", action="store_true", help="invia un messaggio di prova ed esce")
+    args = ap.parse_args()
+    if args.no_seed and not args.dry_run:
+        ap.error("--no-seed richiede --dry-run")
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="replace")
+
+    config = json.loads(args.config.read_text(encoding="utf-8"))
+    telegram = Telegram(args.dry_run)
+    if args.test_telegram:
+        # same format as a real alert, with characters that need escaping
+        sample = Job(id="test", title="PROVA - Junior Technical Artist (Unity/C#)",
+                     url="https://example.com/job_(test)", company="Studio_di*Prova [srl]",
+                     source="Test Job Watcher", location="Milano, Italia", remote=True,
+                     skills=["C#", "C++", "3ds Max"], experience="0-1 anni", matched=["Junior"])
+        return 0 if telegram.send(format_job(sample)) else 1
+
+    store = Store(args.state or ROOT / "seen_jobs.json")
+    save = not args.dry_run or args.state is not None  # a plain dry run changes nothing
+    first_run = not store.sites
+    http = Http(config["delay_seconds"])
+    budget = config["max_notifications_per_run"]
+    ok_sites, failed = {}, []
+
+    for site in config["sites"]:
+        name = site["name"]
+        if not site.get("enabled", True) or (args.only and args.only != name):
+            continue
+        print(f"[{name}]", flush=True)
+        interval = site.get("min_interval_minutes", 0)
+        if store.too_soon(name, interval):
+            print(f"  saltato: controllato meno di {interval} minuti fa")
+            ok_sites.setdefault(name, 0)
+            continue
+        if interval:
+            store.last_run[name] = int(time.time())  # failed attempts count too
+        try:
+            found, sent = process_site(site, config, http, store, telegram, budget, not args.no_seed, save)
+            budget -= sent
+            ok_sites[name] = found
+            store.health.pop(name, None)
+        except Exception as e:  # noqa: BLE001 - one broken site must not stop the others
+            failed.append(name)
+            print(f"  ERRORE: {type(e).__name__}: {e}")
+            health = store.health.get(name, {"failures": 0, "alerted": False})
+            limit = config["health_alert_after_failures"]
+            health["failures"] = min(health["failures"] + 1, limit)
+            if health["failures"] >= limit and not health["alerted"]:
+                health["alerted"] = telegram.send(
+                    f"⚠️ Job Watcher: {name} fallisce da {limit} controlli di fila.\n"
+                    f"Ultimo errore: {type(e).__name__}", markdown=False)
+            store.health[name] = health
+        if save:
+            store.save()
+
+    if first_run and ok_sites and not args.no_seed:
+        summary = "\n".join(f"• {n}: {c} annunci" for n, c in ok_sites.items())
+        errors = f"\nNon letti: {', '.join(failed)}" if failed else ""
+        telegram.send(f"✅ Job Watcher attivo.\n{summary}{errors}\n"
+                      "Da ora riceverai solo gli annunci nuovi.", markdown=False)
+
+    # A red run on GitHub only when nothing at all could be read.
+    return 1 if failed and not ok_sites else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

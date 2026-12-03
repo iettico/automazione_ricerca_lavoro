@@ -1,0 +1,54 @@
+{
+  "positive_keywords": [
+    "Junior", "Jr", "Entry Level", "Entry-Level", "Associate", "Graduate", "Trainee", "Apprentice",
+    "Intern", "Internship", "Placement", "Stage", "Tirocinio",
+    "Technical Artist", "Tech Art", "Tech Artist", "3D", "Unity", "Unreal", "UE5",
+    "Environment Artist", "Character Artist", "Prop Artist", "VFX", "Shader"
+  ],
+  "negative_keywords": [
+    "Senior", "Sr", "Lead", "Principal", "Director", "Head of", "Staff", "Supervisor",
+    "Chief", "VP", "Vice President", "Expert", "Mid-Senior", "Mid/Senior", "III"
+  ],
+  "description_negative_keywords": [
+    "5+ years", "6+ years", "7+ years", "8+ years", "10+ years", "senior-level experience"
+  ],
+  "max_years_experience": 2,
+  "excluded_levels": ["Mid", "Middle", "Mid-level", "Senior", "Lead", "Principal", "Director"],
+
+  "skill_keywords": [
+    "Unity", "Unreal", "UE5", "C#", "C++", "Python", "Blueprints", "HLSL", "Shader", "VFX", "Niagara",
+    "Maya", "Blender", "3ds Max", "ZBrush", "Substance Painter", "Substance Designer", "Houdini",
+    "Photoshop", "Marmoset", "Rigging", "Animation", "Perforce", "Git", "MEL"
+  ],
+
+  "use_ai_filter": false,
+  "ai_model": "claude-haiku-5-5",
+  "candidate_profile": "Profilo Junior / Entry-Level in cerca del primo o secondo ruolo nel settore videogiochi: Technical Artist, 3D, Unity, Unreal. Al massimo 2 anni di esperienza professionale.",
+
+  "delay_seconds": [2, 5],
+  "max_detail_fetches_per_site": 15,
+  "max_notifications_per_run": 20,
+  "health_alert_after_failures": 8,
+
+  "sites": [
+    {"name": "Hitmarker", "parser": "blocked", "url": "https://hitmarker.net/jobs", "enabled": false,
+     "note": "Blocca i bot con una verifica Cloudflare. Usa gli avvisi email del sito."},
+    {"name": "Work With Indies", "parser": "workwithindies", "url": "https://www.workwithindies.com/", "enabled": true},
+    {"name": "Remote Game Jobs", "parser": "remotegamejobs", "url": "https://remotegamejobs.com/", "enabled": true},
+    {"name": "DevQuest", "parser": "devquest", "url": "https://devquest.gg/", "enabled": true, "min_interval_minutes": 55},
+    {"name": "Games Jobs Direct", "parser": "blocked", "url": "https://www.gamesjobsdirect.com/", "enabled": false,
+     "note": "Risponde 403 alle richieste automatiche. Usa gli avvisi email del sito."},
+    {"name": "GamesIndustry.biz Jobs", "parser": "gamesindustry", "url": "https://jobs.gamesindustry.biz/jobs", "enabled": true, "delay_seconds": [10, 12]},
+    {"name": "Game Developer Jobs", "parser": "blocked", "url": "https://jobs.gamedeveloper.com/", "enabled": false,
+     "note": "Certificato HTTPS non valido per questo indirizzo: la bacheca sembra dismessa."},
+    {"name": "ArtStation Jobs", "parser": "artstation", "url": "https://www.artstation.com/jobs", "enabled": true},
+    {"name": "GrackleHQ", "parser": "gracklehq", "url": "https://gracklehq.com/jobs", "enabled": true, "timeout": 120, "attempts": 1,"min_interval_minutes": 30},
+    {"name": "GameJobs.co", "parser": "gamejobs", "url": "https://gamejobs.co/", "enabled": true},
+
+    {"name": "InGame Job", "parser": "ingamejob", "url": "https://ingamejob.com/en/jobs", "pages": 2,"enabled": true},
+    {"name": "Scopely (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/scopely", "board": "scopely", "company": "Scopely", "enabled": true},
+    {"name": "Riot Games (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/riotgames", "board": "riotgames", "company": "Riot Games", "enabled": true},
+    {"name": "Epic Games (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/epicgames", "board": "epicgames", "company": "Epic Games", "enabled": true},
+    {"name": "Supercell (studio)", "parser": "ashby", "url": "https://jobs.ashbyhq.com/supercell", "board": "supercell", "company": "Supercell", "enabled": true}
+  ]
+}
