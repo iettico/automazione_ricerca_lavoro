@@ -22,7 +22,9 @@ Gira su GitHub Actions: il PC può restare spento.
 | Sito | Stato |
 |---|---|
 | Work With Indies, Remote Game Jobs, DevQuest, GamesIndustry.biz, ArtStation, GrackleHQ, GameJobs.co | attivi |
-| InGame Job, Scopely, Riot Games, Epic Games, Supercell | aggiunti, attivi |
+| InGame Job, SGDA Svizzera, Games-Career, PocketGamer.biz, itch.io, Remote OK | aggiunti, attivi |
+| Studi: Scopely, Riot, Epic, Supercell, Ubisoft, Gameloft, CD PROJEKT RED, Keywords, Larian, Dream Games, Remedy, Nordeus, Rockstar, Insomniac, Naughty Dog, Roblox, 2K, Digital Extremes, Bethesda, Wildlife | aggiunti, attivi |
+| GameJobs.work | non aggiunto: la pagina mostra solo 3 annunci senza JavaScript |
 | Hitmarker | **non attivo**: verifica anti-bot Cloudflare |
 | Games Jobs Direct | **non attivo**: risponde 403 |
 | Game Developer Jobs | **non attivo**: certificato HTTPS non valido |
@@ -93,10 +95,13 @@ Read and write permissions**.
 - `excluded_levels`: livelli dichiarati dal sito da scartare. Togli `"Mid"` e `"Middle"` per vedere anche i mid.
 - `description_negative_keywords` e `max_years_experience`: scartano dopo aver letto la descrizione.
 - Per ricevere solo ruoli junior, togli da `positive_keywords` i termini generici (`3D`, `Unity`, `Unreal`, `VFX`...).
+- `excluded_locations`: paesi e città da scartare. Un annuncio passa se almeno una sede non è esclusa;
+  quelli senza luogo passano. Con `allow_any_remote: true` il remoto passa sempre (controlla però che
+  non sia limitato a un paese). La Svizzera non è esclusa.
 - `use_ai_filter: true`: un modello economico (`claude-haiku-5-5`) ricontrolla ogni annuncio. È a pagamento
   (serve una API key Anthropic). Se la chiamata fallisce, l'annuncio viene notificato comunque.
 - Altri studi: aggiungi una voce con `"parser": "greenhouse"` o `"ashby"` e il `"board"` che compare nell'URL
-  della loro pagina carriere.
+  della loro pagina carriere (vale anche per `"lever"` e `"smartrecruiters"`).
 
 ## Prova sul PC
 

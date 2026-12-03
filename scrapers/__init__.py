@@ -2,7 +2,9 @@
 from importlib import import_module
 
 PARSERS = ("blocked", "workwithindies", "remotegamejobs", "devquest", "gamesindustry", "artstation",
-           "gracklehq", "gamejobs", "ingamejob", "greenhouse", "ashby")
+           "gracklehq", "gamejobs", "ingamejob", "greenhouse", "ashby",
+           "lever", "smartrecruiters", "gamescareer", "wpjobfeed",
+           "pocketgamer", "itchio", "remoteok")
 
 
 def create(site: dict, http):

@@ -15,6 +15,9 @@
   "max_years_experience": 2,
   "excluded_levels": ["Mid", "Middle", "Mid-level", "Senior", "Lead", "Principal", "Director"],
 
+  "allow_any_remote": true,
+  "excluded_locations": ["China", "Shanghai", "Guangzhou", "Chengdu", "Shenzhen", "Beijing", "Hong Kong", "Japan", "Tokyo", "Korea", "Seoul", "Taiwan", "Taipei", "Vietnam", "Thailand", "Indonesia", "Poland", "Warsaw", "Warszawa", "Krakow", "Wroclaw", "Germany", "Berlin", "Munich", "Hamburg", "Frankfurt", "Cologne", "France", "Paris", "Montpellier", "Annecy", "Italy", "Milan", "Belgium", "Netherlands", "Amsterdam", "Austria", "Vienna", "Sweden", "Stockholm", "Malmö", "Malmo", "Norway", "Denmark", "Copenhagen", "Finland", "Helsinki", "Ukraine", "Kyiv", "Lviv", "Russia", "Serbia", "Belgrade", "Romania", "Bucharest", "Bulgaria", "Sofia", "Czech", "Prague", "Hungary", "Budapest", "Lithuania", "Vilnius", "Latvia", "Estonia", "Turkey", "Istanbul", "Armenia", "Brazil", "Brasil", "Sao Paulo", "São Paulo", "Portugal", "Lisbon"],
+
   "skill_keywords": [
     "Unity", "Unreal", "UE5", "C#", "C++", "Python", "Blueprints", "HLSL", "Shader", "VFX", "Niagara",
     "Maya", "Blender", "3ds Max", "ZBrush", "Substance Painter", "Substance Designer", "Houdini",
@@ -49,6 +52,28 @@
     {"name": "Scopely (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/scopely", "board": "scopely", "company": "Scopely", "enabled": true},
     {"name": "Riot Games (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/riotgames", "board": "riotgames", "company": "Riot Games", "enabled": true},
     {"name": "Epic Games (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/epicgames", "board": "epicgames", "company": "Epic Games", "enabled": true},
-    {"name": "Supercell (studio)", "parser": "ashby", "url": "https://jobs.ashbyhq.com/supercell", "board": "supercell", "company": "Supercell", "enabled": true}
+    {"name": "Supercell (studio)", "parser": "ashby", "url": "https://jobs.ashbyhq.com/supercell", "board": "supercell", "company": "Supercell", "enabled": true},
+
+    {"name": "SGDA Svizzera", "parser": "wpjobfeed", "url": "https://www.sgda.ch/jobs/", "feed": "https://www.sgda.ch/?feed=job_feed", "location": "Switzerland", "allow_empty": true, "enabled": true},
+    {"name": "Games-Career", "parser": "gamescareer", "url": "https://www.games-career.com/Joboffer/", "enabled": true},
+    {"name": "PocketGamer.biz Jobs", "parser": "pocketgamer", "url": "https://www.pocketgamer.biz/jobs/", "enabled": true},
+    {"name": "itch.io Jobs", "parser": "itchio", "url": "https://itch.io/jobs", "enabled": true},
+    {"name": "Remote OK", "parser": "remoteok", "url": "https://remoteok.com/", "enabled": true, "allow_empty": true, "min_interval_minutes": 55},
+    {"name": "Ubisoft (studio)", "parser": "smartrecruiters", "url": "https://careers.smartrecruiters.com/Ubisoft2", "board": "Ubisoft2", "company": "Ubisoft", "enabled": true},
+    {"name": "Gameloft (studio)", "parser": "smartrecruiters", "url": "https://careers.smartrecruiters.com/Gameloft", "board": "Gameloft", "company": "Gameloft", "enabled": true},
+    {"name": "CD PROJEKT RED (studio)", "parser": "smartrecruiters", "url": "https://careers.smartrecruiters.com/CDPROJEKTRED", "board": "CDPROJEKTRED", "company": "CD PROJEKT RED", "enabled": true},
+    {"name": "Keywords Studios (studio)", "parser": "smartrecruiters", "url": "https://careers.smartrecruiters.com/Keywordsstudios", "board": "Keywordsstudios", "company": "Keywords Studios", "enabled": true},
+    {"name": "Larian Studios (studio)", "parser": "lever", "url": "https://jobs.lever.co/larian", "board": "larian", "company": "Larian Studios", "enabled": true},
+    {"name": "Dream Games (studio)", "parser": "lever", "url": "https://jobs.lever.co/dreamgames", "board": "dreamgames", "company": "Dream Games", "enabled": true},
+    {"name": "Remedy (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/remedy", "board": "remedy", "company": "Remedy", "enabled": true},
+    {"name": "Nordeus (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/nordeus", "board": "nordeus", "company": "Nordeus", "enabled": true},
+    {"name": "Rockstar Games (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/rockstargames", "board": "rockstargames", "company": "Rockstar Games", "enabled": true},
+    {"name": "Insomniac Games (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/insomniac", "board": "insomniac", "company": "Insomniac Games", "enabled": true},
+    {"name": "Naughty Dog (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/naughtydog", "board": "naughtydog", "company": "Naughty Dog", "enabled": true},
+    {"name": "Roblox (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/roblox", "board": "roblox", "company": "Roblox", "enabled": true},
+    {"name": "2K (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/2k", "board": "2k", "company": "2K", "enabled": true},
+    {"name": "Digital Extremes (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/digitalextremes", "board": "digitalextremes", "company": "Digital Extremes", "enabled": true},
+    {"name": "Bethesda (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/bethesda", "board": "bethesda", "company": "Bethesda", "enabled": true},
+    {"name": "Wildlife Studios (studio)", "parser": "greenhouse", "url": "https://job-boards.greenhouse.io/wildlifestudios", "board": "wildlifestudios", "company": "Wildlife Studios", "enabled": true}
   ]
 }

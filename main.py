@@ -22,11 +22,12 @@ def process_site(site, config, http, store, telegram, budget, seed_allowed, save
     name = site["name"]
     scraper = scrapers.create(site, http)
     jobs = list({j.id: j for j in scraper.fetch() if j.id and j.title}.values())
-    if not jobs:
+    if not jobs and not site.get("allow_empty"):
         raise RuntimeError("0 annunci letti: la pagina è probabilmente cambiata")
 
     # First visit to a site: remember what is already there, notify nothing.
     if store.is_new_site(name) and seed_allowed:
+        store.sites[name] = {}  # remembered even when the board is empty today
         for job in jobs:
             store.add(name, job.id, cross_key(job.company, job.title))
         print(f"  prima lettura: {len(jobs)} annunci memorizzati, nessuna notifica")

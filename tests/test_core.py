@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+import scrapers                                              # noqa: E402
 from core import ai_filter                                   # noqa: E402
 from core.extract import required_years                      # noqa: E402
 from core.filters import passes_description, passes_listing  # noqa: E402
@@ -62,6 +63,22 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(candidate.experience, "4 anni")
         self.assertEqual(sent["model"], "claude-haiku-5-5")
         self.assertEqual(sent["output_config"]["format"]["type"], "json_schema")
+
+    def test_location(self):
+        config = {**CONFIG, "excluded_locations": ["Poland", "China"]}
+        candidate = job("Junior Dev")
+        for place, remote, expected in [("Warsaw, Poland", None, False), ("Zurich, Switzerland", None, True),
+                                        ("Shanghai, China | London, UK", None, True), ("Poland", True, True),
+                                        ("", None, True)]:
+            candidate.location, candidate.remote = place, remote
+            self.assertEqual(passes_listing(candidate, config), expected, place)
+
+    def test_wp_job_feed(self):
+        xml = ('<rss xmlns:job_listing="https://x"><channel><item><title>Junior Artist</title>'
+               '<link>https://x/job/1</link><guid>1</guid><job_listing:location>Bern</job_listing:location>'
+               '<job_listing:company>Studio</job_listing:company></item></channel></rss>')
+        found = scrapers.create({"parser": "wpjobfeed", "url": "https://x"}, None).parse_feed(xml)
+        self.assertEqual((found[0].title, found[0].company, found[0].location), ("Junior Artist", "Studio", "Bern"))
 
     def test_message(self):
         text = format_job(job("C++ Dev (Jr.)"))
