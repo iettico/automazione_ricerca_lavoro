@@ -1814,6 +1814,7 @@
 "gh-nintendo-4483496009": "2026-12-03",
 "gh-nintendo-4505917009": "2026-12-03",
 "gh-nintendo-4505953009": "2026-12-03",
+"gh-nintendo-4515712009": "2026-12-03",
 "gh-nmcareers-6130513004": "2026-12-03",
 "gh-nmcareers-6219171004": "2026-12-03",
 "gh-nmcareers-6219176004": "2026-12-03",
@@ -3905,6 +3906,7 @@
 "lever-sunstudio-b861db62-0314-41e4-8104-eff930bb1946": "2026-12-03",
 "lever-sunstudio-c8404852-0e0a-46f6-9b91-60876ffc103c": "2026-12-03",
 "lever-theorycraftgames-598cb8e2-791a-4e53-a6e1-9066bff2428d": "2026-12-03",
+"lever-vrchat-05229da3-4145-402d-b4ae-2d9a1157b796": "2026-12-03",
 "lever-vrchat-0a24ad44-1335-47ac-9081-b5f9b054f105": "2026-12-03",
 "lever-vrchat-5f8683d1-c30e-4e47-8bfa-540e96b04020": "2026-12-03",
 "lever-vrchat-8c124b62-0768-4863-9cf1-8af49522bcde": "2026-12-03",
@@ -5025,6 +5027,10 @@
 "sr-Ubisoft2-744000165113969": "2026-12-03",
 "sr-Ubisoft2-744000165128297": "2026-12-03",
 "sr-Ubisoft2-744000165128969": "2026-12-03",
+"sr-Ubisoft2-744000165130077": "2026-12-03",
+"sr-Ubisoft2-744000165130084": "2026-12-03",
+"sr-Ubisoft2-744000165130159": "2026-12-03",
+"sr-Ubisoft2-744000165130389": "2026-12-03",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -5477,6 +5483,7 @@
 "wd-unity-JOBREQ-2616819": "2026-12-03",
 "wd-unity-JOBREQ-2616832": "2026-12-03",
 "wd-unity-JOBREQ-2616833": "2026-12-03",
+"wd-unity-JOBREQ-2616841": "2026-12-03",
 "welevel-ai-systems-engineer-m-f-d": "2026-12-03",
 "welevel-art-lead-m-f-d": "2026-12-03",
 "welevel-community-manager-m-f-d": "2026-12-03",
@@ -6203,6 +6210,7 @@
 "https://ingamejob.com/en/job/head-of-publishing": "2026-12-03",
 "https://ingamejob.com/en/job/influencer-performance-marketing-manager": "2026-12-03",
 "https://ingamejob.com/en/job/job-title-senior-user-acquisition-manager": "2026-12-03",
+"https://ingamejob.com/en/job/junior-vfx-artist-unreal-engine-5": "2026-12-03",
 "https://ingamejob.com/en/job/lead-3d-artist-25": "2026-12-03",
 "https://ingamejob.com/en/job/lead-game-designer-puzzle-games": "2026-12-03",
 "https://ingamejob.com/en/job/lead-qa-18": "2026-12-03",
@@ -7854,6 +7862,11 @@
 "2k|technicalgamedesigner": [
 "2K (studio)",
 "2026-12-03"
+],
+"2ndwind|juniorvfxartistunrealengine5": [
+"InGame Job",
+"2026-12-03",
+[]
 ],
 "3guns|socialmediamanagercontentcreator": [
 "Work With Indies",
@@ -24506,9 +24519,23 @@
 "montreal"
 ]
 ],
+"ubisoftmontreal|programmeureuserdrenderinglaforge": [
+"DevQuest",
+"2026-12-03",
+[
+"montreal"
+]
+],
 "ubisoftmontreal|programmeurseseniorcapprentissageautomatique": [
 "DevQuest",
 "2026-12-03"
+],
+"ubisoftmontreal|rddevelopersimulationlaforge": [
+"DevQuest",
+"2026-12-03",
+[
+"montreal"
+]
 ],
 "ubisoftmontreal|riggingartisthybridevfx": [
 "DevQuest",
@@ -28413,32 +28440,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796333657,
-"GrackleHQ": 1796334376,
-"Remote OK": 1796333755
+"DevQuest": 1796337071,
+"GrackleHQ": 1796337110,
+"Remote OK": 1796337163
 },
-"pending": [
-{
-"title": "R&D Developer (Simulation) - La Forge",
-"company": "Ubisoft",
-"location": "Montreal, Quebec",
-"url": "https://gamejobs.co/R-D-Developer-Simulation-La-Forge-at-Ubisoft",
-"why": "keyword solo nella descrizione (Junior) - GameJobs.co"
-},
-{
-"title": "R&D Developer (Rendering) - La Forge",
-"company": "Ubisoft",
-"location": "Montreal, Quebec",
-"url": "https://gamejobs.co/R-D-Developer-Rendering-La-Forge-at-Ubisoft",
-"why": "keyword solo nella descrizione (Junior, Unity, Unreal) - GameJobs.co"
-},
-{
-"title": "Programmeur·euse R&D (Rendering) - La Forge",
-"company": "Ubisoft",
-"location": "Montreal, Quebec",
-"url": "https://gamejobs.co/Programmeur-euse-R-D-Rendering-La-Forge-at-Ubisoft",
-"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
-}
-],
-"last_digest": 1796333832
+"pending": [],
+"last_digest": 1796337237
 }
