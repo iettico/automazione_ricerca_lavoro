@@ -28513,10 +28513,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796362269,
-"GrackleHQ": 1796361388,
+"GrackleHQ": 1796364098,
 "Remote OK": 1796362345
 },
 "pending": [],
