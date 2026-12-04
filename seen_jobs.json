@@ -5958,6 +5958,7 @@
 "6270779004": "2026-12-03"
 },
 "GameJobs.co": {
+"https://gamejobs.co/%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%83%9d%e3%82%b8%e3%82%b7%e3%83%a7%e3%83%b3-%e9%9a%9c-%e3%81%8c-%e3%81%84-%e8%80%85-%e6%8e%a1-%e7%94%a8-%e3%81%ae-%e3%81%94-%e6%a1%88-%e5%86%85-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-1965": "2026-12-03",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
@@ -5965,6 +5966,7 @@
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
 "https://gamejobs.co/Artiste-technique-Principal-e-Personnages-Unreal-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Brand-Manager-Japan-Market-at-thatgamecompany-4190": "2026-12-04",
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
 "https://gamejobs.co/Business-Development-Manager-North-America-at-Supercell": "2026-12-03",
 "https://gamejobs.co/Category-Licensing-Manager-Maternity-Contract-at-Hasbro": "2026-12-03",
@@ -6003,6 +6005,7 @@
 "https://gamejobs.co/Head-of-Data-Driven-Insights-at-Square-Enix-4832": "2026-12-03",
 "https://gamejobs.co/Human-Resources-Director-Germany-M-F-NB-at-Ubisoft-6599": "2026-12-03",
 "https://gamejobs.co/Internal-Chef-d-%c3%a9quipe-adjoint-en-AQF-FQA-Associate-Test-Lead-at-Keywords-Studios": "2026-12-03",
+"https://gamejobs.co/Junior-HR-Technology-Analyst-at-Take-Two-Interactive-2290": "2026-12-04",
 "https://gamejobs.co/Lead-Environment-Artist-at-Bulkhead": "2026-12-03",
 "https://gamejobs.co/Lead-Producer-at-2K-9941": "2026-12-03",
 "https://gamejobs.co/Lead-Producer-at-Cloud-Chamber-4137": "2026-12-03",
@@ -6014,6 +6017,7 @@
 "https://gamejobs.co/Marketing-BI-Developer-at-SciPlay-3463": "2026-12-03",
 "https://gamejobs.co/Marketing-Creative-Director-III-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/NEOWIZ-Taiwan-Fandom-Community-Marketing-Intern-at-Neowiz": "2026-12-03",
+"https://gamejobs.co/Open-Positions-for-Professionals-with-Disabilities-in-Japan-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Open-World-Staff-Summer-Counselor-In-Training-CIT-Su27-at-Digipen": "2026-12-04",
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
@@ -23058,6 +23062,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"taketwointeractive|juniorhrtechnologyanalyst": [
+"GameJobs.co",
+"2026-12-04",
+[
+"bangalore",
+"urban"
+]
+],
 "taketwointeractive|leaditsupportspecialist": [
 "DevQuest",
 "2026-12-03"
@@ -28496,10 +28508,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796358664,
-"GrackleHQ": 1796356897,
+"GrackleHQ": 1796359572,
 "Remote OK": 1796358741
 },
 "pending": [],
