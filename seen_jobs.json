@@ -805,6 +805,7 @@
 "av-ea-216650": "2026-12-03",
 "av-ea-216652": "2026-12-03",
 "av-ea-216659": "2026-12-03",
+"av-ea-216663": "2026-12-04",
 "av-ea-216664": "2026-12-03",
 "av-ea-216665": "2026-12-03",
 "av-ea-216668": "2026-12-03",
@@ -2702,6 +2703,7 @@
 "gh-sonyinteractiveentertainmentglobal-6237080004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6237577004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6237579004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6237585004": "2026-12-04",
 "gh-sonyinteractiveentertainmentglobal-6237981004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6238145004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6239461004": "2026-12-03",
@@ -2795,6 +2797,7 @@
 "gh-taketwo-8413982": "2026-12-03",
 "gh-taketwo-8414003": "2026-12-03",
 "gh-taketwo-8414615": "2026-12-03",
+"gh-taketwo-8438383": "2026-12-04",
 "gh-tangogameworks-7760931002": "2026-12-03",
 "gh-tangogameworks-7899136002": "2026-12-03",
 "gh-tangogameworks-8497774002": "2026-12-03",
@@ -3448,6 +3451,7 @@
 "js-nexonamericainc-product-marketing-manager-dfgpDb735paBJbEbJ6F9-L?ref=rss&amp;sid=68": "2026-12-03",
 "js-nexonamericainc-senior-data-scientist-aTWuXh13Pp9y-BTOn_Atce?ref=rss&amp;sid=68": "2026-12-03",
 "js-nexonamericainc-senior-growth-marketing-manager-chinese-bilingual-aWbt10j6Ph_kC1fxa4xRsx?ref=rss&amp;sid=68": "2026-12-03",
+"jvite-capcomusa-o6MaBfwn": "2026-12-04",
 "jvite-probablymonsters-oaSlzfwG": "2026-12-03",
 "keka-lightfury-21860": "2026-12-03",
 "keka-lightfury-32908": "2026-12-03",
@@ -7101,7 +7105,8 @@
 "8414771": "2026-12-03",
 "8417328": "2026-12-03",
 "8430757": "2026-12-03",
-"8434985": "2026-12-03"
+"8434985": "2026-12-03",
+"8439436": "2026-12-04"
 },
 "Rockstar Games (studio)": {
 "7617658003": "2026-12-03",
@@ -7556,7 +7561,8 @@
 "744000165130389": "2026-12-03",
 "744000165234384": "2026-12-04",
 "744000165253359": "2026-12-04",
-"744000165273909": "2026-12-04"
+"744000165273909": "2026-12-04",
+"744000165316250": "2026-12-04"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-03",
@@ -9612,6 +9618,15 @@
 "bungie|seniorinvestmentdesignerrewardsandcommerce": [
 "DevQuest",
 "2026-12-03"
+],
+"capcom|datasciencebusinessanalyticsinternsummer12week": [
+"DevQuest",
+"2026-12-04",
+[
+"california",
+"francisco",
+"san"
+]
 ],
 "carry1st|growthmanager": [
 "DevQuest",
@@ -28650,9 +28665,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796409067,
+"DevQuest": 1796412556,
 "GrackleHQ": 1796411776,
-"Remote OK": 1796409148
+"Remote OK": 1796412636
 },
 "pending": [],
 "last_digest": 1796403840
