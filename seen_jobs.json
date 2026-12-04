@@ -5981,11 +5981,13 @@
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-4235": "2026-12-03",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/Freelance-Flame-Los-Angeles-at-Framestore-VR-Studio": "2026-12-03",
+"https://gamejobs.co/Game-Artist-at-Aristocrat-9884": "2026-12-04",
 "https://gamejobs.co/Game-Designer-at-Zimad": "2026-12-03",
 "https://gamejobs.co/Game-Economy-Analyst-at-SciPlay": "2026-12-03",
 "https://gamejobs.co/Game-Economy-Designer-at-Ubisoft-290": "2026-12-03",
 "https://gamejobs.co/Game-Lead-at-Outfit7": "2026-12-03",
 "https://gamejobs.co/Game-Producer-Narrative-team-at-Gameloft-8589": "2026-12-03",
+"https://gamejobs.co/GameOps-Intern-3-Month-Internship-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Gameplay-AI-Programmer-at-Side-164": "2026-12-03",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-4341": "2026-12-03",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-7341": "2026-12-03",
@@ -6700,7 +6702,8 @@
 "8406825": "2026-12-03",
 "8412221": "2026-12-03",
 "8415160": "2026-12-03",
-"8415169": "2026-12-03"
+"8415169": "2026-12-03",
+"8440473": "2026-12-04"
 },
 "Roblox (studio)": {
 "7309267": "2026-12-03",
@@ -8462,6 +8465,13 @@
 "aristocrat|fieldservicetechnician": [
 "GameJobs.co",
 "2026-12-03"
+],
+"aristocrat|gameopsintern3monthinternship": [
+"GameJobs.co",
+"2026-12-04",
+[
+"barcelona"
+]
 ],
 "aristocrat|srengineeri": [
 "GameJobs.co",
@@ -28465,10 +28475,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796344265,
-"GrackleHQ": 1796342501,
+"GrackleHQ": 1796345192,
 "Remote OK": 1796344341
 },
 "pending": [],
