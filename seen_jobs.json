@@ -6132,6 +6132,7 @@
 "https://gamejobs.co/Senior-Manager-GTM-Strategy-Operations-at-Twitch-8916": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-Product-Marketing-at-Blizzard-Entertainment": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-Store-Promotions-Strategy-at-Sony-Playstation": "2026-12-04",
+"https://gamejobs.co/Senior-Merchandise-Manager-at-Jagex": "2026-12-04",
 "https://gamejobs.co/Senior-Network-Engineer-at-Kabam": "2026-12-03",
 "https://gamejobs.co/Senior-Privacy-Compliance-Operations-Specialist-at-Lucky-VR": "2026-12-03",
 "https://gamejobs.co/Senior-Producer-Central-Production-Services-at-Absurd-Ventures": "2026-12-03",
@@ -6311,7 +6312,13 @@
 "https://gracklehq.com/rd/385593": "2026-12-04",
 "https://gracklehq.com/rd/385594": "2026-12-04",
 "https://gracklehq.com/rd/385595": "2026-12-04",
-"https://gracklehq.com/rd/385596": "2026-12-04"
+"https://gracklehq.com/rd/385596": "2026-12-04",
+"https://gracklehq.com/rd/385597": "2026-12-04",
+"https://gracklehq.com/rd/385598": "2026-12-04",
+"https://gracklehq.com/rd/385599": "2026-12-04",
+"https://gracklehq.com/rd/385600": "2026-12-04",
+"https://gracklehq.com/rd/385601": "2026-12-04",
+"https://gracklehq.com/rd/385602": "2026-12-04"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-03",
@@ -28644,7 +28651,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796409067,
-"GrackleHQ": 1796409101,
+"GrackleHQ": 1796411776,
 "Remote OK": 1796409148
 },
 "pending": [],
