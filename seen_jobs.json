@@ -459,6 +459,7 @@
 "ashby-voodoo-008fb2f6-0dbe-457c-acaa-9989c9ae5f9f": "2026-12-03",
 "ashby-voodoo-045d86cf-73ec-4188-9e16-b611f71e5642": "2026-12-03",
 "ashby-voodoo-04f5b759-79f3-43da-b8a7-ad43f212db90": "2026-12-03",
+"ashby-voodoo-09bf5635-28f3-4644-a942-93f23e1019ab": "2026-12-04",
 "ashby-voodoo-0a2e0221-fc2b-4239-b973-ed4ab11f9c3a": "2026-12-03",
 "ashby-voodoo-0aaf28df-8ff3-484c-98cd-cd1fdf001ce6": "2026-12-03",
 "ashby-voodoo-120ea1df-94b1-4620-80c5-276a25846d42": "2026-12-03",
@@ -2664,6 +2665,7 @@
 "gh-sonyinteractiveentertainmentglobal-6226719004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6229772004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6231005004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6232151004": "2026-12-04",
 "gh-sonyinteractiveentertainmentglobal-6232155004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6232157004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6232163004": "2026-12-03",
@@ -4534,6 +4536,7 @@
 "rec-huuuge-2850692": "2026-12-03",
 "rec-huuuge-796516": "2026-12-03",
 "rec-lucidgames-2854254": "2026-12-03",
+"rec-lucidgames-2856114": "2026-12-04",
 "rec-rocketwerkz-1106183": "2026-12-03",
 "rec-rocketwerkz-1211174": "2026-12-03",
 "rec-rocketwerkz-2834527": "2026-12-03",
@@ -4757,6 +4760,7 @@
 "sr-Gameloft-744000165045900": "2026-12-03",
 "sr-Gameloft-744000165077946": "2026-12-03",
 "sr-Gameloft-744000165180820": "2026-12-04",
+"sr-Gameloft-744000165198194": "2026-12-04",
 "sr-HoYoverse-743999885477621": "2026-12-03",
 "sr-HoYoverse-743999885480356": "2026-12-03",
 "sr-HoYoverse-743999885480613": "2026-12-03",
@@ -15721,6 +15725,13 @@
 "lucidgames|seniortechnicalartist": [
 "GameJobs.co",
 "2026-12-03"
+],
+"lucidgames|vfxartist": [
+"DevQuest",
+"2026-12-04",
+[
+"liverpool"
+]
 ],
 "luckyvr|seniorprivacycomplianceoperationsspecialist": [
 "GameJobs.co",
@@ -28534,10 +28545,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796376669,
+"DevQuest": 1796380270,
 "GrackleHQ": 1796378507,
-"Remote OK": 1796376748
+"Remote OK": 1796380352
 },
 "pending": [],
-"last_digest": 1796340812
+"last_digest": 1796380418
 }
