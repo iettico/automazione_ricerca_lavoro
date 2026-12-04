@@ -5995,6 +5995,7 @@
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
 "https://gamejobs.co/AI-Game-Designer-at-Vira-Games": "2026-12-04",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
+"https://gamejobs.co/Administrateur-syst%c3%a8me-linux-F-H-X-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
@@ -6047,6 +6048,7 @@
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-4341": "2026-12-03",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-7341": "2026-12-03",
 "https://gamejobs.co/Head-of-Data-Driven-Insights-at-Square-Enix-4832": "2026-12-03",
+"https://gamejobs.co/Head-of-Product-at-Outfit7": "2026-12-04",
 "https://gamejobs.co/Human-Resources-Director-Germany-M-F-NB-at-Ubisoft-6599": "2026-12-03",
 "https://gamejobs.co/Internal-Chef-d-%c3%a9quipe-adjoint-en-AQF-FQA-Associate-Test-Lead-at-Keywords-Studios": "2026-12-03",
 "https://gamejobs.co/Junior-HR-Technology-Analyst-at-Take-Two-Interactive-2290": "2026-12-04",
@@ -6090,6 +6092,7 @@
 "https://gamejobs.co/RealityKit-OS-Integration-Platform-Rendering-Software-Engineer-Vision-Products-Software-at-Apple": "2026-12-03",
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
 "https://gamejobs.co/Senior-3C-Game-Designer-Tom-Clancy-s-The-Division-3-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Senior-AI-Scientist-Motion-Biomechanics-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/Senior-Back-End-Engineer-NET-at-Innovecs-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Business-Analyst-at-Sony-Playstation-8531": "2026-12-04",
 "https://gamejobs.co/Senior-Character-Concept-Artist-6-Months-FTC-Freelance-Lively-at-Keywords-Studios": "2026-12-03",
@@ -28605,10 +28608,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796398264,
-"GrackleHQ": 1796399172,
+"GrackleHQ": 1796400977,
 "Remote OK": 1796398341
 },
 "pending": [],
