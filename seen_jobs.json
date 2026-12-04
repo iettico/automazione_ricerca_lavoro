@@ -6124,6 +6124,7 @@
 "https://gamejobs.co/Senior-Director-of-Production-at-SciPlay": "2026-12-03",
 "https://gamejobs.co/Senior-Engagement-Internal-Events-Coordinator-at-CD-Projekt-1757": "2026-12-03",
 "https://gamejobs.co/Senior-External-Producer-at-Jackbox-Games": "2026-12-03",
+"https://gamejobs.co/Senior-Game-Designer-Systems-Economy-at-Softgames-8851": "2026-12-04",
 "https://gamejobs.co/Senior-HR-Applications-Consultant-at-Nintendo": "2026-12-04",
 "https://gamejobs.co/Senior-HR-Partner-at-Ubisoft-2889": "2026-12-03",
 "https://gamejobs.co/Senior-Interactive-Vision-Model-Researcher-at-LightSpeed-Studios-2564": "2026-12-03",
@@ -6181,6 +6182,7 @@
 "https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
 "https://gamejobs.co/Test-Analyst-III-at-2K": "2026-12-04",
 "https://gamejobs.co/UK-Gaming-Talent-Pool-2027-at-Universally-Speaking": "2026-12-04",
+"https://gamejobs.co/VFX-Artist-at-Lucid-Games-7033": "2026-12-04",
 "https://gamejobs.co/VIP-Customer-Service-Agents-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Wissenschaftsredakteur-in-Online-all-gender-at-btf-bildundtonfabrik": "2026-12-04",
@@ -6322,7 +6324,10 @@
 "https://gracklehq.com/rd/385599": "2026-12-04",
 "https://gracklehq.com/rd/385600": "2026-12-04",
 "https://gracklehq.com/rd/385601": "2026-12-04",
-"https://gracklehq.com/rd/385602": "2026-12-04"
+"https://gracklehq.com/rd/385602": "2026-12-04",
+"https://gracklehq.com/rd/385603": "2026-12-04",
+"https://gracklehq.com/rd/385604": "2026-12-04",
+"https://gracklehq.com/rd/385605": "2026-12-04"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-03",
@@ -7089,6 +7094,7 @@
 "8394163": "2026-12-03",
 "8394799": "2026-12-03",
 "8395051": "2026-12-03",
+"8397022": "2026-12-04",
 "8397795": "2026-12-03",
 "8397868": "2026-12-03",
 "8411864": "2026-12-03",
@@ -7562,7 +7568,8 @@
 "744000165234384": "2026-12-04",
 "744000165253359": "2026-12-04",
 "744000165273909": "2026-12-04",
-"744000165316250": "2026-12-04"
+"744000165316250": "2026-12-04",
+"744000165317264": "2026-12-04"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-03",
@@ -28666,7 +28673,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796412556,
-"GrackleHQ": 1796411776,
+"GrackleHQ": 1796413580,
 "Remote OK": 1796412636
 },
 "pending": [],
