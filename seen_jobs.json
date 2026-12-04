@@ -6071,6 +6071,7 @@
 "https://gamejobs.co/Senior-Product-Manager-Discovery-Personalization-Amazon-Games-at-Amazon": "2026-12-03",
 "https://gamejobs.co/Senior-Product-Manager-Revenue-Growth-NYT-Games-at-The-New-York-Times": "2026-12-03",
 "https://gamejobs.co/Senior-Production-Manager-at-Side": "2026-12-03",
+"https://gamejobs.co/Senior-Program-Manager-at-Aristocrat-6302": "2026-12-04",
 "https://gamejobs.co/Senior-Project-Manager-Monetization-at-Ravenwake-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Regional-Marketing-Manager-India-at-Xsolla": "2026-12-03",
 "https://gamejobs.co/Senior-Software-Engineer-IAM-at-Roblox": "2026-12-03",
@@ -28514,10 +28515,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796365869,
-"GrackleHQ": 1796365898,
+"GrackleHQ": 1796367699,
 "Remote OK": 1796365960
 },
 "pending": [],
