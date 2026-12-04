@@ -6023,6 +6023,7 @@
 "https://gamejobs.co/Lead-Product-Manager-Asphalt-Legends-at-Gameloft-6681": "2026-12-03",
 "https://gamejobs.co/Leave-Specialist-at-Hasbro": "2026-12-03",
 "https://gamejobs.co/Legal-Counsel-Contracts-Distribution-Partnerships-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Licensing-Specialist-at-Aristocrat-388": "2026-12-04",
 "https://gamejobs.co/Machine-Learning-Game-Tech-Developer-at-CD-Projekt": "2026-12-04",
 "https://gamejobs.co/Manager-Test-at-2K": "2026-12-04",
 "https://gamejobs.co/Marketing-BI-Developer-at-SciPlay-3463": "2026-12-03",
@@ -6109,6 +6110,7 @@
 "https://gamejobs.co/Technical-Lead-at-Aristocrat-6792": "2026-12-03",
 "https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
 "https://gamejobs.co/Test-Analyst-III-at-2K": "2026-12-04",
+"https://gamejobs.co/VIP-Customer-Service-Agents-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03"
 },
@@ -6156,7 +6158,8 @@
 "744000164828133": "2026-12-03",
 "744000165045900": "2026-12-03",
 "744000165077946": "2026-12-03",
-"744000165180820": "2026-12-04"
+"744000165180820": "2026-12-04",
+"744000165198194": "2026-12-04"
 },
 "Games-Career": {
 "https://www.games-career.com/Joboffer/33757_Ausbildung-zumr-Fachinformatikerin-Anwendungsentwicklung-in-der-Spieleentwicklung-2027_InnoGames-GmbH": "2026-12-03",
@@ -28532,7 +28535,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796376669,
-"GrackleHQ": 1796376698,
+"GrackleHQ": 1796378507,
 "Remote OK": 1796376748
 },
 "pending": [],
