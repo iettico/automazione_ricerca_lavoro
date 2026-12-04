@@ -6010,6 +6010,7 @@
 "https://gamejobs.co/Open-World-Staff-Summer-Counselor-In-Training-CIT-Su27-at-Digipen": "2026-12-04",
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Principal-Business-Strategist-Central-Technology-Anti-Cheat-at-Riot-Games": "2026-12-04",
 "https://gamejobs.co/Principal-Environment-Artist-at-Bulkhead-2619": "2026-12-03",
 "https://gamejobs.co/Principal-Game-Producer-League-of-Legends-Game-Modes-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Principal-Software-Engineer-Data-Ingestion-at-Roblox": "2026-12-03",
@@ -28487,10 +28488,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796347862,
-"GrackleHQ": 1796347892,
+"GrackleHQ": 1796349700,
 "Remote OK": 1796347936
 },
 "pending": [],
