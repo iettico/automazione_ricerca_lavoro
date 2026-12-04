@@ -1855,6 +1855,7 @@
 "gh-outfit7-8077418003": "2026-12-03",
 "gh-outfit7-8201867003": "2026-12-03",
 "gh-outfit7-8223319003": "2026-12-03",
+"gh-outfit7-8225403003": "2026-12-04",
 "gh-panicbutton-4014650005": "2026-12-03",
 "gh-panicbutton-4018521005": "2026-12-03",
 "gh-panicbutton-4193008005": "2026-12-03",
@@ -2613,6 +2614,8 @@
 "gh-sonyinteractiveentertainmentglobal-6191608004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6191923004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6192774004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6193115004": "2026-12-04",
+"gh-sonyinteractiveentertainmentglobal-6193117004": "2026-12-04",
 "gh-sonyinteractiveentertainmentglobal-6193119004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6199051004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6199061004": "2026-12-03",
@@ -3015,6 +3018,7 @@
 "gh-zyngacareers-6264940004": "2026-12-03",
 "gh-zyngacareers-6269987004": "2026-12-03",
 "gh-zyngacareers-6269988004": "2026-12-03",
+"gh-zyngacareers-6270418004": "2026-12-04",
 "gh-zyngacareers-6270839004": "2026-12-03",
 "gh-zyngacareers-6272489004": "2026-12-03",
 "gh-zyngaearlycareers-6255119004": "2026-12-03",
@@ -4822,6 +4826,7 @@
 "sr-PeopleCanFly-744000159414380": "2026-12-03",
 "sr-PeopleCanFly-744000159623829": "2026-12-03",
 "sr-PeopleCanFly-744000164307087": "2026-12-03",
+"sr-PeopleCanFly-744000165249299": "2026-12-04",
 "sr-Ubisoft2-744000107117815": "2026-12-03",
 "sr-Ubisoft2-744000112493097": "2026-12-03",
 "sr-Ubisoft2-744000121716326": "2026-12-03",
@@ -7508,7 +7513,8 @@
 "744000165130084": "2026-12-03",
 "744000165130159": "2026-12-03",
 "744000165130389": "2026-12-03",
-"744000165234384": "2026-12-04"
+"744000165234384": "2026-12-04",
+"744000165253359": "2026-12-04"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-03",
@@ -28591,11 +28597,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1796391068,
-"GrackleHQ": 1796392898,
-"Remote OK": 1796391158
+"DevQuest": 1796394666,
+"GrackleHQ": 1796394704,
+"Remote OK": 1796394870
 },
 "pending": [],
 "last_digest": 1796393046
