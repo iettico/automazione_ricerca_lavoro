@@ -1924,6 +1924,7 @@
 "gh-ravenwakegames-8931159002": "2026-12-03",
 "gh-ravenwakegames-8949426002": "2026-12-03",
 "gh-ravenwakegames-8949428002": "2026-12-03",
+"gh-ravenwakegames-8971849002": "2026-12-05",
 "gh-riotgames-4519009": "2026-12-03",
 "gh-riotgames-6197738": "2026-12-03",
 "gh-riotgames-7015284": "2026-12-03",
@@ -2388,6 +2389,7 @@
 "gh-roblox-8434985": "2026-12-03",
 "gh-roblox-8439436": "2026-12-04",
 "gh-roblox-8443420": "2026-12-04",
+"gh-roblox-8447875": "2026-12-05",
 "gh-roblox-8447898": "2026-12-04",
 "gh-rockstargames-7617658003": "2026-12-03",
 "gh-rockstargames-7751501003": "2026-12-03",
@@ -3432,6 +3434,7 @@
 "ht-snail-games-usa-inc-1071688": "2026-12-03",
 "ht-snail-games-usa-inc-1077080": "2026-12-03",
 "ht-snail-games-usa-inc-1078201": "2026-12-03",
+"ht-snail-games-usa-inc-1081268": "2026-12-05",
 "ht-snail-games-usa-inc-894903": "2026-12-03",
 "ht-snail-games-usa-inc-963386": "2026-12-03",
 "huntflow-saygameshr-1449": "2026-12-03",
@@ -21776,6 +21779,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"snailgames|worlddesignercultivationfantasyunrealenginecontract": [
+"DevQuest",
+"2026-12-05",
+[
+"beverly",
+"hills"
+]
+],
 "snk|consumergameplannerdirectorosaka": [
 "DevQuest",
 "2026-12-03"
@@ -28770,10 +28781,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1796427073,
+"DevQuest": 1796430664,
 "GrackleHQ": 1796429782,
-"Remote OK": 1796427151
+"Remote OK": 1796430753
 },
 "pending": [],
-"last_digest": 1796403840
+"last_digest": 1796430830
 }
