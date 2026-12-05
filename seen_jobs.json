@@ -6273,7 +6273,8 @@
 "https://gamejobs.co/VIP-Customer-Service-Agents-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Wissenschaftsredakteur-in-Online-all-gender-at-btf-bildundtonfabrik": "2026-12-04",
-"https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03"
+"https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03",
+"https://gamejobs.co/World-Designer-Cultivation-Fantasy-at-Snail-Games": "2026-12-05"
 },
 "Gameloft (studio)": {
 "744000127486505": "2026-12-03",
@@ -21828,6 +21829,11 @@
 "DevQuest",
 "2026-12-03"
 ],
+"snailgames|worlddesignercultivationfantasy": [
+"GameJobs.co",
+"2026-12-05",
+[]
+],
 "snailgames|worlddesignercultivationfantasyunrealenginecontract": [
 "DevQuest",
 "2026-12-05",
@@ -28823,17 +28829,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796499064,
-"GrackleHQ": 1796499102,
+"GrackleHQ": 1796501774,
 "Remote OK": 1796499284
 },
 "pending": [],
-"last_digest": 1796430830
+"last_digest": 1796501897
 }
