@@ -3476,6 +3476,7 @@
 "js-nexonamericainc-motion-graphics-designer-d7_7V5BHfd97APk85eaLjY?ref=rss&amp;sid=68": "2026-12-03",
 "js-nexonamericainc-player-support-specialist-cKMl2JCmrcnRl4TyHENB4X?ref=rss&amp;sid=68": "2026-12-03",
 "js-nexonamericainc-product-marketing-manager-dfgpDb735paBJbEbJ6F9-L?ref=rss&amp;sid=68": "2026-12-03",
+"js-nexonamericainc-qa-lead-b6cSCWwoLkD4dWZsT0Bii2?ref=rss&amp;sid=68": "2026-12-05",
 "js-nexonamericainc-senior-data-scientist-aTWuXh13Pp9y-BTOn_Atce?ref=rss&amp;sid=68": "2026-12-03",
 "js-nexonamericainc-senior-growth-marketing-manager-chinese-bilingual-aWbt10j6Ph_kC1fxa4xRsx?ref=rss&amp;sid=68": "2026-12-03",
 "jvite-capcomusa-o6MaBfwn": "2026-12-04",
@@ -6045,6 +6046,7 @@
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-1965": "2026-12-03",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
 "https://gamejobs.co/AI-Game-Designer-at-Vira-Games": "2026-12-04",
+"https://gamejobs.co/Accounting-Financial-Specialist-at-Aristocrat": "2026-12-05",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Administrateur-syst%c3%a8me-linux-F-H-X-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
@@ -6136,6 +6138,7 @@
 "https://gamejobs.co/NEOWIZ-Taiwan-Fandom-Community-Marketing-Intern-at-Neowiz": "2026-12-03",
 "https://gamejobs.co/Open-Positions-for-Professionals-with-Disabilities-in-Japan-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Open-World-Staff-Summer-Counselor-In-Training-CIT-Su27-at-Digipen": "2026-12-04",
+"https://gamejobs.co/Operations-Coordinator-at-Aristocrat": "2026-12-05",
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Principal-Business-Strategist-Central-Technology-Anti-Cheat-at-Riot-Games": "2026-12-04",
@@ -6233,6 +6236,7 @@
 "https://gamejobs.co/Sr-Data-Engineer-at-Unity": "2026-12-03",
 "https://gamejobs.co/Sr-Engineer-I-at-Aristocrat-4602": "2026-12-03",
 "https://gamejobs.co/Sr-Game-Designer-D-D-at-Hasbro-1071": "2026-12-03",
+"https://gamejobs.co/Sr-Game-Mathematician-II-at-Aristocrat-1420": "2026-12-05",
 "https://gamejobs.co/Sr-Principal-Public-Relations-Limited-Term-at-Nintendo": "2026-12-03",
 "https://gamejobs.co/Sr-Product-Manager-Subscription-Platform-at-Sony-Playstation": "2026-12-04",
 "https://gamejobs.co/Staff-Accountant-at-Scopely-3288": "2026-12-04",
@@ -6395,7 +6399,21 @@
 "https://gracklehq.com/rd/385602": "2026-12-04",
 "https://gracklehq.com/rd/385603": "2026-12-04",
 "https://gracklehq.com/rd/385604": "2026-12-04",
-"https://gracklehq.com/rd/385605": "2026-12-04"
+"https://gracklehq.com/rd/385605": "2026-12-04",
+"https://gracklehq.com/rd/385606": "2026-12-05",
+"https://gracklehq.com/rd/385607": "2026-12-05",
+"https://gracklehq.com/rd/385608": "2026-12-05",
+"https://gracklehq.com/rd/385609": "2026-12-05",
+"https://gracklehq.com/rd/385610": "2026-12-05",
+"https://gracklehq.com/rd/385611": "2026-12-05",
+"https://gracklehq.com/rd/385612": "2026-12-05",
+"https://gracklehq.com/rd/385613": "2026-12-05",
+"https://gracklehq.com/rd/385614": "2026-12-05",
+"https://gracklehq.com/rd/385615": "2026-12-05",
+"https://gracklehq.com/rd/385616": "2026-12-05",
+"https://gracklehq.com/rd/385617": "2026-12-05",
+"https://gracklehq.com/rd/385618": "2026-12-05",
+"https://gracklehq.com/rd/385619": "2026-12-05"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-03",
@@ -28774,16 +28792,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 2,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1796430664,
-"GrackleHQ": 1796432500,
-"Remote OK": 1796430753
+"DevQuest": 1796434264,
+"GrackleHQ": 1796434300,
+"Remote OK": 1796434360
 },
 "pending": [],
 "last_digest": 1796430830
