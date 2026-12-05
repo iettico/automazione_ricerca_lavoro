@@ -28830,16 +28830,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1796506270,
-"GrackleHQ": 1796508098,
-"Remote OK": 1796506349
+"DevQuest": 1796509864,
+"GrackleHQ": 1796509900,
+"Remote OK": 1796509940
 },
 "pending": [],
 "last_digest": 1796501897
