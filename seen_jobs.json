@@ -6122,6 +6122,7 @@
 "https://gamejobs.co/GameOps-Intern-3-Month-Internship-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Gameplay-AI-Programmer-at-Side-164": "2026-12-03",
 "https://gamejobs.co/Gaming-Talent-Pool-2027-Manila-Philippines-at-Universally-Speaking": "2026-12-04",
+"https://gamejobs.co/Gestionnaire-de-projet-Conception-et-construction-Project-Manager-Design-and-Construction-at-Unity": "2026-12-06",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-4341": "2026-12-03",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-7341": "2026-12-03",
 "https://gamejobs.co/Head-of-Data-Driven-Insights-at-Square-Enix-4832": "2026-12-03",
@@ -26171,6 +26172,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"unity|gestionnairedeprojetconceptionetconstructionprojectmanagerdesignandconstruction": [
+"GameJobs.co",
+"2026-12-06",
+[
+"montreal",
+"quebec"
+]
+],
 "unity|headofstrategicsales": [
 "DevQuest",
 "2026-12-03"
@@ -28846,12 +28855,17 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1796589062,
-"GrackleHQ": 1796589979,
-"Remote OK": 1796589144
+"DevQuest": 1796592664,
+"GrackleHQ": 1796592704,
+"Remote OK": 1796592871
 },
 "pending": [],
-"last_digest": 1796501897
+"last_digest": 1796592954
 }
