@@ -6211,6 +6211,8 @@
 "https://gamejobs.co/Senior-Manager-Product-Marketing-at-Blizzard-Entertainment": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-Store-Promotions-Strategy-at-Sony-Playstation": "2026-12-04",
 "https://gamejobs.co/Senior-Merchandise-Manager-at-Jagex": "2026-12-04",
+"https://gamejobs.co/Senior-Network-Engineer-Backbone-Edge-Network-at-Roblox": "2026-12-06",
+"https://gamejobs.co/Senior-Network-Engineer-Backbone-Edge-Network-at-Roblox-125": "2026-12-06",
 "https://gamejobs.co/Senior-Network-Engineer-at-Kabam": "2026-12-03",
 "https://gamejobs.co/Senior-Performance-Manager-Unity-Ads-at-Unity": "2026-12-04",
 "https://gamejobs.co/Senior-Privacy-Compliance-Operations-Specialist-at-Lucky-VR": "2026-12-03",
@@ -28843,13 +28845,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796578274,
-"GrackleHQ": 1796578313,
+"GrackleHQ": 1796580978,
 "Remote OK": 1796578483
 },
 "pending": [],
