@@ -6742,6 +6742,7 @@
 "https://remotegamejobs.com/jobs/gardens-lead-backend-engineer-remote-job": "2026-12-03",
 "https://remotegamejobs.com/jobs/half-mermaid-productions-senior-gameplay-animator-remote-job-39f27cb0-cbb9-4ddc-b122-81e780b442c0": "2026-12-03",
 "https://remotegamejobs.com/jobs/hugecalf-studios-systems-designer-remote-job": "2026-12-03",
+"https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0": "2026-12-06",
 "https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job": "2026-12-03",
 "https://remotegamejobs.com/jobs/sperasoft-3d-environment-artist-remote-job": "2026-12-03",
 "https://remotegamejobs.com/jobs/sperasoft-material-artist-artysta-ds-materialow-i-tekstur-remote-job": "2026-12-03",
@@ -16101,6 +16102,14 @@
 "midnite|headofgrowth": [
 "PocketGamer.biz Jobs",
 "2026-12-03"
+],
+"midowstudios|unityvfxartist": [
+"Remote Game Jobs",
+"2026-12-06",
+[
+"cest",
+"hrs"
+]
 ],
 "miniclip|2d3danimationvfxartistmidsenior": [
 "DevQuest",
@@ -28838,7 +28847,7 @@
 },
 "last_run": {
 "DevQuest": 1796556666,
-"GrackleHQ": 1796554909,
+"GrackleHQ": 1796557576,
 "Remote OK": 1796556745
 },
 "pending": [],
