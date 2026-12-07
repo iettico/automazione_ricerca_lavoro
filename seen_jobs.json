@@ -7335,6 +7335,7 @@
 "8384073": "2026-12-03",
 "8384186": "2026-12-03",
 "8386080": "2026-12-03",
+"8386818": "2026-12-07",
 "8386848": "2026-12-03",
 "8394163": "2026-12-03",
 "8394799": "2026-12-03",
@@ -7887,6 +7888,7 @@
 "https://www.workwithindies.com/careers/fawkes-game-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/folded-reality-game-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/forgotten-bastions-voice-actor": "2026-12-03",
+"https://www.workwithindies.com/careers/friday-sundae-principal-unity-developer": "2026-12-07",
 "https://www.workwithindies.com/careers/gatherround-studios-narrative-writer": "2026-12-03",
 "https://www.workwithindies.com/careers/gilgamesh-enterprises-inc-pixelart-animator": "2026-12-03",
 "https://www.workwithindies.com/careers/grim-prophecy-senior-3d-artist": "2026-12-03",
@@ -7907,6 +7909,7 @@
 "https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist": "2026-12-03",
 "https://www.workwithindies.com/careers/makrp-game-artist-concept-3d": "2026-12-03",
 "https://www.workwithindies.com/careers/marco-di-nunzio-lead-game-artist-hands-on-art-director": "2026-12-03",
+"https://www.workwithindies.com/careers/marula-games-game-artist-ui-assets-backgrounds": "2026-12-07",
 "https://www.workwithindies.com/careers/meeple-corp-creative-lead": "2026-12-03",
 "https://www.workwithindies.com/careers/meeple-corp-senior-unity-game-programmer": "2026-12-04",
 "https://www.workwithindies.com/careers/meeple-corp-ui-ux-game-artist": "2026-12-03",
@@ -7919,6 +7922,8 @@
 "https://www.workwithindies.com/careers/skymap-games-technical-game-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/slug-disco-studios-publishing-operations-manager": "2026-12-03",
 "https://www.workwithindies.com/careers/super-rare-games-community-manager": "2026-12-03",
+"https://www.workwithindies.com/careers/takahouse-3d-artist-characters-environments": "2026-12-07",
+"https://www.workwithindies.com/careers/takahouse-concept-artist": "2026-12-07",
 "https://www.workwithindies.com/careers/topdeck-productions-experienced-2d-character-animator": "2026-12-03",
 "https://www.workwithindies.com/careers/topdeck-productions-experienced-2d-environment-artist": "2026-12-03",
 "https://www.workwithindies.com/careers/topdeck-productions-experienced-community-manager": "2026-12-03",
@@ -23537,6 +23542,13 @@
 "tactilegames|productdesigner": [
 "DevQuest",
 "2026-12-03"
+],
+"takahouse|3dartistcharactersenvironments": [
+"Work With Indies",
+"2026-12-07",
+[
+"riyadh"
+]
 ],
 "taketwointeractive|businessintelligencedeveloper": [
 "DevQuest",
