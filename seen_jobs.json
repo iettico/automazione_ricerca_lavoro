@@ -6514,6 +6514,7 @@
 "https://ingamejob.com/en/job/3d-character-artist-stylized-2": "2026-12-03",
 "https://ingamejob.com/en/job/3d-generalist-art-lead": "2026-12-03",
 "https://ingamejob.com/en/job/account-lead-game-studio-partnerships": "2026-12-03",
+"https://ingamejob.com/en/job/affiliate-manager-21": "2026-12-07",
 "https://ingamejob.com/en/job/affiliate-manager-latam": "2026-12-03",
 "https://ingamejob.com/en/job/affiliate-manager-sri-lanka-pakistan-philippines": "2026-12-07",
 "https://ingamejob.com/en/job/ai-engineer-ai-pipelines-automation": "2026-12-03",
@@ -6522,6 +6523,7 @@
 "https://ingamejob.com/en/job/art-director-generalist": "2026-12-03",
 "https://ingamejob.com/en/job/artist-generalist-3d": "2026-12-03",
 "https://ingamejob.com/en/job/business-development-manager-91": "2026-12-03",
+"https://ingamejob.com/en/job/chief-marketing-officer-16": "2026-12-07",
 "https://ingamejob.com/en/job/chief-technology-officer-cto-1": "2026-12-04",
 "https://ingamejob.com/en/job/community-manager-72": "2026-12-07",
 "https://ingamejob.com/en/job/concept-artist-54": "2026-12-07",
@@ -28966,10 +28968,6 @@
 "GrackleHQ": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
@@ -28977,14 +28975,6 @@
 "GrackleHQ": 1796648517,
 "Remote OK": 1796646891
 },
-"pending": [
-{
-"title": "Character Animator w/m/d",
-"company": "Weltenbauer",
-"location": "Remote",
-"url": "https://gamejobs.co/Character-Animator-w-m-d-at-Weltenbauer",
-"why": "keyword solo nella descrizione (Tech Art, Unreal) - GameJobs.co"
-}
-],
-"last_digest": 1796645888
+"pending": [],
+"last_digest": 1796649495
 }
