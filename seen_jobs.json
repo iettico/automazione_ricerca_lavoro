@@ -6497,6 +6497,7 @@
 "https://ingamejob.com/en/job/artist-generalist-3d": "2026-12-03",
 "https://ingamejob.com/en/job/business-development-manager-91": "2026-12-03",
 "https://ingamejob.com/en/job/chief-technology-officer-cto-1": "2026-12-04",
+"https://ingamejob.com/en/job/concept-artist-54": "2026-12-07",
 "https://ingamejob.com/en/job/cosmetics-concept-designer-fantasy-mmo": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producer-playable-ads-1": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producerstrategist-ua-creatives-mobile-games": "2026-12-03",
@@ -28885,13 +28886,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 5,
+"failures": 6,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796632270,
-"GrackleHQ": 1796632310,
+"GrackleHQ": 1796634990,
 "Remote OK": 1796632473
 },
 "pending": [],
