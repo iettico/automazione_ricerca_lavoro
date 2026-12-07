@@ -6253,6 +6253,7 @@
 "https://gamejobs.co/Production-Manager-at-Side-6690": "2026-12-04",
 "https://gamejobs.co/Production-Planner-at-The-Pok%c3%a9mon-Company-International-1275": "2026-12-03",
 "https://gamejobs.co/Program-Manager-Licensed-Consumer-Products-at-Hasbro": "2026-12-07",
+"https://gamejobs.co/Programmer-Manager-at-Paradox-Interactive": "2026-12-07",
 "https://gamejobs.co/Programmeur-euse-R-D-Rendering-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Programmeur-euse-R-D-Simulation-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Programmeur-euse-en-apprentissage-automatique-at-Ubisoft-4101": "2026-12-03",
@@ -7547,7 +7548,9 @@
 "5493747008": "2026-12-03",
 "5494139008": "2026-12-03",
 "5494381008": "2026-12-04",
+"5494709008": "2026-12-07",
 "5494713008": "2026-12-03",
+"5494828008": "2026-12-07",
 "5495361008": "2026-12-03",
 "5495367008": "2026-12-03",
 "5495387008": "2026-12-03",
@@ -29082,9 +29085,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1796668271,
-"GrackleHQ": 1796668341,
-"Remote OK": 1796668530
+"DevQuest": 1796672039,
+"GrackleHQ": 1796672082,
+"Remote OK": 1796672274
 },
 "pending": [],
 "last_digest": 1796669304
