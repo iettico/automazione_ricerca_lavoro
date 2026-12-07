@@ -194,7 +194,8 @@
 "30037": "2026-12-03",
 "30039": "2026-12-03",
 "30049": "2026-12-07",
-"30053": "2026-12-07"
+"30053": "2026-12-07",
+"30054": "2026-12-07"
 },
 "Bethesda (studio)": {
 "5238790007": "2026-12-03",
@@ -6540,6 +6541,7 @@
 "https://ingamejob.com/en/job/cosmetics-concept-designer-fantasy-mmo": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producer-playable-ads-1": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producerstrategist-ua-creatives-mobile-games": "2026-12-03",
+"https://ingamejob.com/en/job/crm-retention-marketing-manager": "2026-12-07",
 "https://ingamejob.com/en/job/full-stack-developer-26": "2026-12-07",
 "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games": "2026-12-03",
 "https://ingamejob.com/en/job/game-designer-537": "2026-12-03",
@@ -6567,6 +6569,7 @@
 "https://ingamejob.com/en/job/project-manager-270": "2026-12-03",
 "https://ingamejob.com/en/job/qa-engineer-134": "2026-12-03",
 "https://ingamejob.com/en/job/sales-managerrelationship-manager": "2026-12-03",
+"https://ingamejob.com/en/job/senior-2d-artist-slot-games-remote": "2026-12-07",
 "https://ingamejob.com/en/job/senior-affiliate-manager-3": "2026-12-03",
 "https://ingamejob.com/en/job/senior-creative-producer-4": "2026-12-03",
 "https://ingamejob.com/en/job/senior-data-analyst-18": "2026-12-03",
@@ -13497,6 +13500,11 @@
 "gatherroundstudios|narrativewriter": [
 "Work With Indies",
 "2026-12-03"
+],
+"geniusgamefzco|leveldesignerunrealengine5": [
+"ArtStation Jobs",
+"2026-12-07",
+[]
 ],
 "geniusgamefzco|vfxartistunrealengine5niagara": [
 "ArtStation Jobs",
@@ -28999,6 +29007,14 @@
 "GrackleHQ": 1796652975,
 "Remote OK": 1796653954
 },
-"pending": [],
+"pending": [
+{
+"title": "Level Designer｜Unreal Engine 5",
+"company": "Genius Game FZCO",
+"location": "Japan | France | United States",
+"url": "https://www.artstation.com/jobs/5yOP",
+"why": "livello middle (Unreal) - ArtStation Jobs"
+}
+],
 "last_digest": 1796654037
 }
