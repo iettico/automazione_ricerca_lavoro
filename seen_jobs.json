@@ -6267,6 +6267,7 @@
 "https://gamejobs.co/Programmeur-euse-R-D-Rendering-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Programmeur-euse-R-D-Simulation-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Programmeur-euse-en-apprentissage-automatique-at-Ubisoft-4101": "2026-12-03",
+"https://gamejobs.co/Project-Manager-Intern-at-Agate": "2026-12-07",
 "https://gamejobs.co/Project-Manager-Team-Lead-equivalent-role-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Prop-Artist-at-Playdead": "2026-12-07",
 "https://gamejobs.co/Prop-Technical-Artist-at-Naughty-Dog": "2026-12-03",
@@ -7359,6 +7360,7 @@
 "8397022": "2026-12-04",
 "8397795": "2026-12-03",
 "8397868": "2026-12-03",
+"8407613": "2026-12-07",
 "8411864": "2026-12-03",
 "8411866": "2026-12-03",
 "8411868": "2026-12-03",
@@ -8538,6 +8540,11 @@
 "advantstudio|artistgeneralist3d": [
 "InGame Job",
 "2026-12-03"
+],
+"agate|projectmanagerintern": [
+"GameJobs.co",
+"2026-12-07",
+[]
 ],
 "agavegames|2dartist": [
 "DevQuest",
@@ -29096,7 +29103,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796675470,
-"GrackleHQ": 1796676381,
+"GrackleHQ": 1796678181,
 "Remote OK": 1796676433
 },
 "pending": [],
