@@ -1278,6 +1278,7 @@
 "garena-J02218522": "2026-12-03",
 "garena-J02218825": "2026-12-03",
 "garena-J02218882": "2026-12-03",
+"garena-J02220371": "2026-12-07",
 "ggg-customer-support": "2026-12-03",
 "ggg-vfx-artist-games": "2026-12-03",
 "ggg-web-programmer": "2026-12-03",
@@ -3077,6 +3078,7 @@
 "gh-zyngacareers-6270418004": "2026-12-04",
 "gh-zyngacareers-6270839004": "2026-12-03",
 "gh-zyngacareers-6272489004": "2026-12-03",
+"gh-zyngacareers-6281605004": "2026-12-07",
 "gh-zyngaearlycareers-6255119004": "2026-12-03",
 "gh-zyngaearlycareers-6255459004": "2026-12-03",
 "gh-zyngaearlycareers-6255460004": "2026-12-03",
@@ -3375,6 +3377,10 @@
 "hrmos-siliconstudiohr-5879704989029097529": "2026-12-03",
 "hrmos-siliconstudiohr-5879704989029097532": "2026-12-03",
 "hrmos-siliconstudiohr-5879704989029097533": "2026-12-03",
+"hrmos-siliconstudiohr-5879704989029097534": "2026-12-07",
+"hrmos-siliconstudiohr-5879704989029097535": "2026-12-07",
+"hrmos-siliconstudiohr-5879704989029097536": "2026-12-07",
+"hrmos-siliconstudiohr-5879704989029097537": "2026-12-07",
 "hrmos-spchun-0200001": "2026-12-03",
 "hrmos-spchun-0402002": "2026-12-03",
 "hrmos-spchun-0402005": "2026-12-03",
@@ -6065,6 +6071,7 @@
 "https://gamejobs.co/Administrateur-syst%c3%a8me-linux-F-H-X-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
 "https://gamejobs.co/Applied-Scientist-II-Community-at-Twitch": "2026-12-04",
+"https://gamejobs.co/Art-Director-Collectibility-at-Hasbro-9748": "2026-12-07",
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
 "https://gamejobs.co/Artiste-technique-Principal-e-Personnages-Unreal-at-Ubisoft": "2026-12-03",
@@ -6139,6 +6146,7 @@
 "https://gamejobs.co/Internal-Chef-d-%c3%a9quipe-adjoint-en-AQF-FQA-Associate-Test-Lead-at-Keywords-Studios": "2026-12-03",
 "https://gamejobs.co/Junior-HR-Technology-Analyst-at-Take-Two-Interactive-2290": "2026-12-04",
 "https://gamejobs.co/Junior-Project-Support-Staff-GAM-300-GAM-350-Kaplan-F26-S27-at-Digipen": "2026-12-04",
+"https://gamejobs.co/Lead-Art-Generalist-at-Zynga": "2026-12-07",
 "https://gamejobs.co/Lead-Environment-Artist-at-Bulkhead": "2026-12-03",
 "https://gamejobs.co/Lead-Gameplay-Designer-at-Gameloft-5411": "2026-12-04",
 "https://gamejobs.co/Lead-Producer-at-2K-9941": "2026-12-03",
@@ -28865,14 +28873,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1796621466,
-"GrackleHQ": 1796623299,
-"Remote OK": 1796621547
+"DevQuest": 1796625063,
+"GrackleHQ": 1796625103,
+"Remote OK": 1796625275
 },
 "pending": [],
 "last_digest": 1796592954
