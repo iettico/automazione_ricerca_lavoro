@@ -1671,6 +1671,7 @@
 "gh-hasbro-4523180009": "2026-12-03",
 "gh-hasbro-4523182009": "2026-12-03",
 "gh-hasbro-4531820009": "2026-12-07",
+"gh-hasbro-4535214009": "2026-12-07",
 "gh-haven-6098186004": "2026-12-03",
 "gh-highdive-4777007007": "2026-12-03",
 "gh-highdive-4795652007": "2026-12-03",
@@ -2732,6 +2733,7 @@
 "gh-sonyinteractiveentertainmentglobal-6226453004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6226457004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6226474004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6226482004": "2026-12-07",
 "gh-sonyinteractiveentertainmentglobal-6226719004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6229772004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6231005004": "2026-12-03",
@@ -2854,6 +2856,7 @@
 "gh-taketwo-8414615": "2026-12-03",
 "gh-taketwo-8438383": "2026-12-04",
 "gh-taketwo-8448099": "2026-12-04",
+"gh-taketwo-8457288": "2026-12-07",
 "gh-tangogameworks-7760931002": "2026-12-03",
 "gh-tangogameworks-7899136002": "2026-12-03",
 "gh-tangogameworks-8497774002": "2026-12-03",
@@ -3475,6 +3478,7 @@
 "huntflow-saygameshr-1449": "2026-12-03",
 "huntflow-saygameshr-3100": "2026-12-03",
 "huntflow-saygameshr-3290": "2026-12-03",
+"huntflow-saygameshr-3315": "2026-12-07",
 "jazz-certainaffinityinc-FWxsYestTb": "2026-12-03",
 "jazz-certainaffinityinc-GMIm4QKfze": "2026-12-03",
 "jazz-certainaffinityinc-a0FHDALoI8": "2026-12-03",
@@ -29031,9 +29035,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1796661070,
+"DevQuest": 1796664667,
 "GrackleHQ": 1796663781,
-"Remote OK": 1796661161
+"Remote OK": 1796664765
 },
 "pending": [],
 "last_digest": 1796657772
