@@ -6213,6 +6213,7 @@
 "https://gamejobs.co/QA-Lead-Space-Engineers-franchise-at-Keen-Software-House": "2026-12-03",
 "https://gamejobs.co/QA-Lead-at-Nexon-2535": "2026-12-05",
 "https://gamejobs.co/QA-Tester-at-Nexon-6622": "2026-12-05",
+"https://gamejobs.co/Quality-Analyst-at-Sumo-Digital": "2026-12-07",
 "https://gamejobs.co/R-D-Developer-Rendering-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/R-D-Developer-Simulation-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/RTS-Game-Designer-at-The-Artistocrats": "2026-12-03",
@@ -23117,6 +23118,11 @@
 "DevQuest",
 "2026-12-03"
 ],
+"sumodigital|qualityanalyst": [
+"GameJobs.co",
+"2026-12-07",
+[]
+],
 "sumodigital|seniorleveldesigner": [
 "GameJobs.co",
 "2026-12-03"
@@ -28946,5 +28952,5 @@
 "Remote OK": 1796643150
 },
 "pending": [],
-"last_digest": 1796592954
+"last_digest": 1796645888
 }
