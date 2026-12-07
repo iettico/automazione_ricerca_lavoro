@@ -3478,6 +3478,7 @@
 "jazz-gamedistrict-idM4x5aBQt": "2026-12-03",
 "jazz-gamedistrict-l5FbQXUtAB": "2026-12-03",
 "jazz-gamedistrict-mz7N0AFM6p": "2026-12-03",
+"jazz-gamedistrict-naIy6wuQxA": "2026-12-07",
 "jazz-gamedistrict-nxyBGmy00D": "2026-12-03",
 "jazz-gamedistrict-prTEI2SyzQ": "2026-12-03",
 "jazz-gamedistrict-t7Y0EWO0GI": "2026-12-03",
@@ -4363,6 +4364,7 @@
 "ora-CX_1-2372": "2026-12-03",
 "ora-CX_1-2374": "2026-12-03",
 "ora-CX_1-2376": "2026-12-03",
+"ora-CX_1-2377": "2026-12-07",
 "ora-CX_1-791": "2026-12-03",
 "owlcat-202": "2026-12-03",
 "owlcat-251": "2026-12-03",
@@ -5171,6 +5173,7 @@
 "sumo-7e9fe747-5a83-409f-88bc-52a10f2b804f": "2026-12-03",
 "sumo-a288a673-1c04-4323-a426-cf9c34778143": "2026-12-03",
 "sumo-bc74a56a-1129-474b-9bd5-8ac5d826b31f": "2026-12-03",
+"sumo-bfcfbb1f-998d-4490-8efe-534a69f7fefb": "2026-12-07",
 "sumo-cd8923a9-5cef-4af2-a0b9-b9a9766c2b67": "2026-12-03",
 "sumo-d3bce236-abf8-437f-9270-953df996517f": "2026-12-03",
 "sumo-d8b847e6-a1c0-4922-91e7-9d6656809f44": "2026-12-03",
@@ -28876,14 +28879,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 4,
+"failures": 5,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1796628665,
-"GrackleHQ": 1796629581,
-"Remote OK": 1796628749
+"DevQuest": 1796632270,
+"GrackleHQ": 1796632310,
+"Remote OK": 1796632473
 },
 "pending": [],
 "last_digest": 1796592954
