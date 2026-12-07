@@ -192,7 +192,8 @@
 "30032": "2026-12-03",
 "30034": "2026-12-03",
 "30037": "2026-12-03",
-"30039": "2026-12-03"
+"30039": "2026-12-03",
+"30049": "2026-12-07"
 },
 "Bethesda (studio)": {
 "5238790007": "2026-12-03",
@@ -363,6 +364,7 @@
 "ashby-rocketsciencegg-0dad3f7e-d06e-45c3-94d5-9aa62fd285cf": "2026-12-03",
 "ashby-rocketsciencegg-0f9e05df-6426-48bc-ab5b-aa0573b03644": "2026-12-03",
 "ashby-rocketsciencegg-22bc2181-4340-4cc0-88fc-1c4d42761a4a": "2026-12-03",
+"ashby-rocketsciencegg-35edbb83-22f4-4882-8849-5247babd772a": "2026-12-07",
 "ashby-rocketsciencegg-46dfc8df-d744-4a82-9349-ea2e5d4db336": "2026-12-03",
 "ashby-rocketsciencegg-a2c83d3e-1a7a-4649-ba5f-49348a505e94": "2026-12-03",
 "ashby-rocketsciencegg-c64ba79d-11ba-49d3-ad06-066aa697cf64": "2026-12-03",
@@ -970,6 +972,7 @@
 "bamboo-tornbanner-65": "2026-12-03",
 "bamboo-tornbanner-66": "2026-12-03",
 "bamboo-wolcenstudio-72": "2026-12-07",
+"bamboo-wolcenstudio-73": "2026-12-07",
 "bohemia-ai-intern-language-models-mol8jajo": "2026-12-03",
 "bohemia-ai-programmer-mwtg7huh": "2026-12-03",
 "bohemia-engine-animation-programmer-mwdd616h": "2026-12-03",
@@ -28971,9 +28974,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1796646669,
+"DevQuest": 1796650269,
 "GrackleHQ": 1796648517,
-"Remote OK": 1796646891
+"Remote OK": 1796650363
 },
 "pending": [],
 "last_digest": 1796649495
