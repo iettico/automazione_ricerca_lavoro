@@ -5612,6 +5612,7 @@
 "wd-unity-JOBREQ-2616830": "2026-12-04",
 "wd-unity-JOBREQ-2616832": "2026-12-03",
 "wd-unity-JOBREQ-2616833": "2026-12-03",
+"wd-unity-JOBREQ-2616837": "2026-12-07",
 "wd-unity-JOBREQ-2616841": "2026-12-03",
 "welevel-ai-systems-engineer-m-f-d": "2026-12-03",
 "welevel-art-lead-m-f-d": "2026-12-03",
@@ -6098,6 +6099,7 @@
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
 "https://gamejobs.co/Business-Development-Manager-North-America-at-Supercell": "2026-12-03",
 "https://gamejobs.co/Category-Licensing-Manager-Maternity-Contract-at-Hasbro": "2026-12-03",
+"https://gamejobs.co/Character-Animator-w-m-d-at-Weltenbauer": "2026-12-07",
 "https://gamejobs.co/Chinese-English-Customer-Support-Agent-Gaming-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Client-Partner-Sales-Media-Video-Solutions-at-Roblox-4702": "2026-12-04",
 "https://gamejobs.co/Communications-Expert-at-Outfit7": "2026-12-03",
@@ -6125,6 +6127,7 @@
 "https://gamejobs.co/Data-Steward-Financial-Planning-H-F-NB-at-Ubisoft-5273": "2026-12-04",
 "https://gamejobs.co/DevOps-SE-II-Developer-Productivity-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Digital-Project-Manager-SEA-Pakistan-at-Gameloft": "2026-12-04",
+"https://gamejobs.co/Digital-Project-Manager-SEA-Pakistan-at-Gameloft-8763": "2026-12-07",
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Director-Global-Legal-Response-Operations-at-Discord": "2026-12-03",
 "https://gamejobs.co/Director-Marketing-Creative-Direction-Unpublished-R-D-Product-at-Riot-Games-8021": "2026-12-03",
@@ -6162,6 +6165,8 @@
 "https://gamejobs.co/IT-Support-Specialist-Contract-at-Sony-Playstation-3459": "2026-12-04",
 "https://gamejobs.co/Intern-PR-DACH-at-Nintendo": "2026-12-07",
 "https://gamejobs.co/Internal-Chef-d-%c3%a9quipe-adjoint-en-AQF-FQA-Associate-Test-Lead-at-Keywords-Studios": "2026-12-03",
+"https://gamejobs.co/Internship-Character-Animation-with-Neural-Networks-at-Apple": "2026-12-07",
+"https://gamejobs.co/Junior-Game-Designer-Casual-Puzzle-at-Sun-Studio": "2026-12-07",
 "https://gamejobs.co/Junior-HR-Technology-Analyst-at-Take-Two-Interactive-2290": "2026-12-04",
 "https://gamejobs.co/Junior-Project-Support-Staff-GAM-300-GAM-350-Kaplan-F26-S27-at-Digipen": "2026-12-04",
 "https://gamejobs.co/Lead-Art-Generalist-at-Zynga": "2026-12-07",
@@ -6312,11 +6317,13 @@
 "https://gamejobs.co/Technical-Artist-at-Bulkhead": "2026-12-03",
 "https://gamejobs.co/Technical-Lead-at-Aristocrat-6792": "2026-12-03",
 "https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
+"https://gamejobs.co/Technical-UX-Designer-6-Month-Freelance-Fixed-Term-Contract-Electric-Square-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Test-Analyst-III-at-2K": "2026-12-04",
 "https://gamejobs.co/UI-Artist-at-Final-Strike-Games": "2026-12-04",
 "https://gamejobs.co/UK-Gaming-Talent-Pool-2027-at-Universally-Speaking": "2026-12-04",
 "https://gamejobs.co/VFX-Artist-at-Lucid-Games-7033": "2026-12-04",
 "https://gamejobs.co/VIP-Customer-Service-Agents-at-Aristocrat": "2026-12-04",
+"https://gamejobs.co/Video-Game-Tester-Katowice-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Wissenschaftsredakteur-in-Online-all-gender-at-btf-bildundtonfabrik": "2026-12-04",
 "https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03",
@@ -8781,6 +8788,13 @@
 "apple|buildandreleaseengineerhss": [
 "GameJobs.co",
 "2026-12-03"
+],
+"apple|internshipcharacteranimationwithneuralnetworks": [
+"GameJobs.co",
+"2026-12-07",
+[
+"london"
+]
 ],
 "apple|realitykitosintegrationplatformrenderingsoftwareengineervisionproductssoftware": [
 "GameJobs.co",
@@ -27823,6 +27837,11 @@
 "DevQuest",
 "2026-12-03"
 ],
+"weltenbauer|characteranimatorwmd": [
+"GameJobs.co",
+"2026-12-07",
+[]
+],
 "wetaworkshop|immersiveexperiencesexpressionsofinterestwelcome": [
 "DevQuest",
 "2026-12-03"
@@ -28947,10 +28966,18 @@
 }
 },
 "last_run": {
-"DevQuest": 1796643067,
-"GrackleHQ": 1796643974,
-"Remote OK": 1796643150
+"DevQuest": 1796646669,
+"GrackleHQ": 1796646712,
+"Remote OK": 1796646891
 },
-"pending": [],
+"pending": [
+{
+"title": "Character Animator w/m/d",
+"company": "Weltenbauer",
+"location": "Remote",
+"url": "https://gamejobs.co/Character-Animator-w-m-d-at-Weltenbauer",
+"why": "keyword solo nella descrizione (Tech Art, Unreal) - GameJobs.co"
+}
+],
 "last_digest": 1796645888
 }
