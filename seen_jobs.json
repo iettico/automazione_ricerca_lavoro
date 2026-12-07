@@ -6515,6 +6515,7 @@
 "https://ingamejob.com/en/job/3d-generalist-art-lead": "2026-12-03",
 "https://ingamejob.com/en/job/account-lead-game-studio-partnerships": "2026-12-03",
 "https://ingamejob.com/en/job/affiliate-manager-latam": "2026-12-03",
+"https://ingamejob.com/en/job/affiliate-manager-sri-lanka-pakistan-philippines": "2026-12-07",
 "https://ingamejob.com/en/job/ai-engineer-ai-pipelines-automation": "2026-12-03",
 "https://ingamejob.com/en/job/art-director-95": "2026-12-03",
 "https://ingamejob.com/en/job/art-director-99": "2026-12-04",
@@ -6534,6 +6535,7 @@
 "https://ingamejob.com/en/job/game-economist-1": "2026-12-03",
 "https://ingamejob.com/en/job/game-producer-97": "2026-12-03",
 "https://ingamejob.com/en/job/graphic-programmer-render-developer": "2026-12-03",
+"https://ingamejob.com/en/job/head-of-crmretention": "2026-12-07",
 "https://ingamejob.com/en/job/head-of-product-3": "2026-12-03",
 "https://ingamejob.com/en/job/head-of-publishing": "2026-12-03",
 "https://ingamejob.com/en/job/influencer-performance-marketing-manager": "2026-12-03",
@@ -6545,6 +6547,7 @@
 "https://ingamejob.com/en/job/legal-counsel-product-privacy": "2026-12-03",
 "https://ingamejob.com/en/job/level-designer-3d": "2026-12-03",
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
+"https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-07",
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-03",
 "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-03",
 "https://ingamejob.com/en/job/project-manager-268": "2026-12-03",
@@ -28963,11 +28966,15 @@
 "GrackleHQ": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796646669,
-"GrackleHQ": 1796646712,
+"GrackleHQ": 1796648517,
 "Remote OK": 1796646891
 },
 "pending": [
