@@ -369,6 +369,7 @@
 "ashby-rocketsciencegg-d71e235e-7b88-422d-8e56-5f16a315a750": "2026-12-03",
 "ashby-scorewarrior-0a8e3b96-44db-44b6-9667-ebdf896a877d": "2026-12-03",
 "ashby-scorewarrior-0cf66d1a-9493-458d-be4d-9f24c0082b1d": "2026-12-03",
+"ashby-scorewarrior-161370e0-b04c-482b-bdab-a98a257fa12c": "2026-12-07",
 "ashby-scorewarrior-2baa7984-804e-42a4-92e4-28863cf7a24e": "2026-12-03",
 "ashby-scorewarrior-2d6c5fda-9837-4660-b560-e433d01fb40e": "2026-12-03",
 "ashby-scorewarrior-2f0d7e09-a250-4aa6-920e-cbad4f94c55b": "2026-12-03",
@@ -968,6 +969,7 @@
 "bamboo-tornbanner-61": "2026-12-03",
 "bamboo-tornbanner-65": "2026-12-03",
 "bamboo-tornbanner-66": "2026-12-03",
+"bamboo-wolcenstudio-72": "2026-12-07",
 "bohemia-ai-intern-language-models-mol8jajo": "2026-12-03",
 "bohemia-ai-programmer-mwtg7huh": "2026-12-03",
 "bohemia-engine-animation-programmer-mwdd616h": "2026-12-03",
@@ -2448,6 +2450,7 @@
 "gh-scopely-5234167008": "2026-12-03",
 "gh-scopely-5238547008": "2026-12-03",
 "gh-scopely-5250466008": "2026-12-03",
+"gh-scopely-5256167008": "2026-12-07",
 "gh-scopely-5261506008": "2026-12-03",
 "gh-scopely-5268705008": "2026-12-03",
 "gh-scopely-5282364008": "2026-12-03",
@@ -3484,6 +3487,7 @@
 "jazz-gamedistrict-nxyBGmy00D": "2026-12-03",
 "jazz-gamedistrict-prTEI2SyzQ": "2026-12-03",
 "jazz-gamedistrict-t7Y0EWO0GI": "2026-12-03",
+"jazz-gamedistrict-u99I3HTL1K": "2026-12-07",
 "jazz-gamedistrict-wqmsqq7Brv": "2026-12-03",
 "jazz-nextlevelgames-7fu2ZmhPCj": "2026-12-03",
 "jazz-nextlevelgames-KHhqbSGhLE": "2026-12-03",
@@ -3991,6 +3995,7 @@
 "lever-spyke-games-2b9ed21c-b392-4d09-916d-fd8ecacc05b7": "2026-12-03",
 "lever-spyke-games-5ed2a2e8-c2f3-48e7-a6b7-8de049055960": "2026-12-03",
 "lever-spyke-games-8e5d6d79-2056-4c83-9c68-4de94e2a8890": "2026-12-03",
+"lever-sunstudio-3710caec-00bf-4a8b-acbc-d1511c300421": "2026-12-07",
 "lever-sunstudio-4cc072a0-4b62-4c2e-8d23-ed23e85e3dba": "2026-12-03",
 "lever-sunstudio-7c8e4f56-86ea-40ee-8d84-4813160c0d39": "2026-12-03",
 "lever-sunstudio-7ecbca6f-dd02-4b55-901d-cc44bbbed073": "2026-12-03",
@@ -4845,6 +4850,7 @@
 "sr-Gameloft-744000165077946": "2026-12-03",
 "sr-Gameloft-744000165180820": "2026-12-04",
 "sr-Gameloft-744000165198194": "2026-12-04",
+"sr-Gameloft-744000165707857": "2026-12-07",
 "sr-HoYoverse-743999885477621": "2026-12-03",
 "sr-HoYoverse-743999885480356": "2026-12-03",
 "sr-HoYoverse-743999885480613": "2026-12-03",
@@ -5731,6 +5737,7 @@
 "wk-lighthousegames-45148B2878": "2026-12-03",
 "wk-lighthousegames-4BED14CF76": "2026-12-03",
 "wk-lighthousegames-743584F2A2": "2026-12-03",
+"wk-lighthousegames-7B3E5467FE": "2026-12-07",
 "wk-lighthousegames-85421424F8": "2026-12-03",
 "wk-lighthousegames-9715F9A25F": "2026-12-03",
 "wk-lighthousegames-9B6526E96E": "2026-12-03",
@@ -12875,6 +12882,15 @@
 "gamedistrict|gameqaengineer": [
 "DevQuest",
 "2026-12-03"
+],
+"gamedistrict|junior2dartist": [
+"DevQuest",
+"2026-12-07",
+[
+"lahore",
+"pakistan",
+"punjab"
+]
 ],
 "gamedistrict|leaddataengineer": [
 "DevQuest",
@@ -23119,6 +23135,15 @@
 "DevQuest",
 "2026-12-03"
 ],
+"sunstudio|juniorgamedesignercasualpuzzle": [
+"DevQuest",
+"2026-12-07",
+[
+"chi",
+"city",
+"minh"
+]
+],
 "sunstudio|lead2dartistcasualpuzzle": [
 "DevQuest",
 "2026-12-03"
@@ -28909,14 +28934,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 7,
-"alerted": false
+"failures": 8,
+"alerted": true
 }
 },
 "last_run": {
-"DevQuest": 1796635868,
-"GrackleHQ": 1796637703,
-"Remote OK": 1796635954
+"DevQuest": 1796639465,
+"GrackleHQ": 1796639527,
+"Remote OK": 1796639692
 },
 "pending": [],
 "last_digest": 1796592954
