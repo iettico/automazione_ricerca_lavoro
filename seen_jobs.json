@@ -1834,6 +1834,8 @@
 "gh-nintendo-4204762009": "2026-12-03",
 "gh-nintendo-4209945009": "2026-12-03",
 "gh-nintendo-4251061009": "2026-12-03",
+"gh-nintendo-4253263009": "2026-12-08",
+"gh-nintendo-4253274009": "2026-12-08",
 "gh-nintendo-4265294009": "2026-12-03",
 "gh-nintendo-4272293009": "2026-12-03",
 "gh-nintendo-4299949009": "2026-12-03",
@@ -2438,6 +2440,7 @@
 "gh-roblox-8447898": "2026-12-04",
 "gh-roblox-8448466": "2026-12-06",
 "gh-roblox-8456855": "2026-12-07",
+"gh-roblox-8457757": "2026-12-08",
 "gh-rockstargames-7617658003": "2026-12-03",
 "gh-rockstargames-7751501003": "2026-12-03",
 "gh-rockstargames-7771376003": "2026-12-03",
@@ -3985,6 +3988,7 @@
 "lever-loopgames-dfe01ab8-b1bb-4f3b-9655-46e3067f50a0": "2026-12-03",
 "lever-loopgames-feaebf6a-26d8-4151-9ee4-cb0c14c767de": "2026-12-03",
 "lever-neowiz-0a492269-2cbd-44b4-9c7c-83809ff52e4d": "2026-12-03",
+"lever-neowiz-1a198c09-25d9-4318-9fa1-42ed8cc92a00": "2026-12-08",
 "lever-neowiz-26609f88-d91e-4087-a803-43b3d15f7b31": "2026-12-03",
 "lever-neowiz-34114fc5-fccd-4d2c-8823-af07045e759e": "2026-12-03",
 "lever-neowiz-445c103d-da6b-48ac-afe8-caef2a1987a9": "2026-12-03",
@@ -29175,7 +29179,7 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796689864,
+"DevQuest": 1796693460,
 "GrackleHQ": 1796692575,
 "Remote OK": 1796690820
 },
