@@ -199,7 +199,10 @@
 "30056": "2026-12-08",
 "30057": "2026-12-08",
 "30058": "2026-12-08",
-"30059": "2026-12-08"
+"30059": "2026-12-08",
+"30060": "2026-12-08",
+"30061": "2026-12-08",
+"30062": "2026-12-08"
 },
 "Bethesda (studio)": {
 "5238790007": "2026-12-03",
@@ -13757,12 +13760,22 @@
 "2026-12-08",
 []
 ],
+"geniusgamefzco|cinematicartistunrealengine5": [
+"ArtStation Jobs",
+"2026-12-08",
+[]
+],
 "geniusgamefzco|leveldesignerunrealengine5": [
 "ArtStation Jobs",
 "2026-12-07",
 []
 ],
 "geniusgamefzco|technicalanimatorunrealengine5": [
+"ArtStation Jobs",
+"2026-12-08",
+[]
+],
+"geniusgamefzco|uiuxdesigner": [
 "ArtStation Jobs",
 "2026-12-08",
 []
@@ -29320,9 +29333,24 @@
 },
 "last_run": {
 "DevQuest": 1796725869,
-"GrackleHQ": 1796725924,
+"GrackleHQ": 1796728585,
 "Remote OK": 1796726815
 },
-"pending": [],
+"pending": [
+{
+"title": "Cinematic Artist｜Unreal Engine 5",
+"company": "Genius Game FZCO",
+"location": "Japan | France | United States",
+"url": "https://www.artstation.com/jobs/m78L",
+"why": "livello middle (Unreal) - ArtStation Jobs"
+},
+{
+"title": "UI/UX Designer",
+"company": "Genius Game FZCO",
+"location": "Japan | France | United States",
+"url": "https://www.artstation.com/jobs/j58j",
+"why": "keyword solo nella descrizione, livello middle (Unreal) - ArtStation Jobs"
+}
+],
 "last_digest": 1796727819
 }
