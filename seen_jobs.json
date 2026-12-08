@@ -8046,6 +8046,7 @@
 "https://www.workwithindies.com/careers/42-bits-mission-programmer": "2026-12-03",
 "https://www.workwithindies.com/careers/8th-flame-studios-combat-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/8th-flame-studios-lead-programmer-engineer": "2026-12-03",
+"https://www.workwithindies.com/careers/albedo-informatics-3d-generalist-animator": "2026-12-08",
 "https://www.workwithindies.com/careers/albedo-informatics-graphic-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/alex-le-mesurier-freelance-game-narrative-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/alibi-games-head-of-marketing": "2026-12-03",
@@ -8104,6 +8105,7 @@
 "https://www.workwithindies.com/careers/mysteria-studio-unreal-cinematic-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator": "2026-12-03",
 "https://www.workwithindies.com/careers/papercraft-games-2d-artist": "2026-12-03",
+"https://www.workwithindies.com/careers/plumeria-studio-game-designer": "2026-12-08",
 "https://www.workwithindies.com/careers/ride-the-lion-studios-environment-artist-ue4": "2026-12-03",
 "https://www.workwithindies.com/careers/ride-the-lion-studios-lighting-artist-ue4": "2026-12-03",
 "https://www.workwithindies.com/careers/skymap-games-multiplayer-engineer-unity": "2026-12-03",
@@ -8797,6 +8799,13 @@
 "aiyerdev|fantasyepicfantasyordarkfantasyillustrations": [
 "itch.io Jobs",
 "2026-12-03"
+],
+"albedoinformatics|3dgeneralistanimator": [
+"Work With Indies",
+"2026-12-08",
+[
+"toronto"
+]
 ],
 "albedoinformatics|graphicdesigner": [
 "Work With Indies",
@@ -29385,11 +29394,15 @@
 "GrackleHQ": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796747470,
-"GrackleHQ": 1796746587,
+"GrackleHQ": 1796749316,
 "Remote OK": 1796748416
 },
 "pending": [],
