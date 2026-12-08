@@ -6203,6 +6203,8 @@
 "6250171004": "2026-12-03",
 "6250173004": "2026-12-03",
 "6251540004": "2026-12-03",
+"6251882004": "2026-12-08",
+"6251884004": "2026-12-08",
 "6252103004": "2026-12-03",
 "6254352004": "2026-12-03",
 "6254354004": "2026-12-03",
@@ -6218,7 +6220,8 @@
 "6270304004": "2026-12-03",
 "6270309004": "2026-12-03",
 "6270596004": "2026-12-03",
-"6270779004": "2026-12-03"
+"6270779004": "2026-12-03",
+"6284154004": "2026-12-08"
 },
 "GameJobs.co": {
 "https://gamejobs.co/%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%83%9d%e3%82%b8%e3%82%b7%e3%83%a7%e3%83%b3-%e9%9a%9c-%e3%81%8c-%e3%81%84-%e8%80%85-%e6%8e%a1-%e7%94%a8-%e3%81%ae-%e3%81%94-%e6%a1%88-%e5%86%85-at-Keywords-Studios": "2026-12-04",
@@ -6558,6 +6561,7 @@
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation": "2026-12-07",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation-5440": "2026-12-07",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
+"https://gamejobs.co/Tech-Manager-at-Anshar-Studios": "2026-12-08",
 "https://gamejobs.co/Tech-QA-Lead-at-CD-Projekt-3440": "2026-12-03",
 "https://gamejobs.co/Tech-Support-Engineer-I-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Technical-Artist-at-Bulkhead": "2026-12-03",
@@ -6801,7 +6805,9 @@
 "https://gracklehq.com/rd/385681": "2026-12-08",
 "https://gracklehq.com/rd/385682": "2026-12-08",
 "https://gracklehq.com/rd/385683": "2026-12-08",
-"https://gracklehq.com/rd/385684": "2026-12-08"
+"https://gracklehq.com/rd/385684": "2026-12-08",
+"https://gracklehq.com/rd/385685": "2026-12-08",
+"https://gracklehq.com/rd/385686": "2026-12-08"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-03",
@@ -29482,7 +29488,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796758268,
-"GrackleHQ": 1796758338,
+"GrackleHQ": 1796760973,
 "Remote OK": 1796759230
 },
 "pending": [],
