@@ -893,6 +893,7 @@
 "av-ea-216836": "2026-12-03",
 "av-ea-216840": "2026-12-08",
 "av-ea-216841": "2026-12-08",
+"av-ea-216843": "2026-12-08",
 "av-ea-216844": "2026-12-08",
 "av-ea-216848": "2026-12-03",
 "av-ea-216849": "2026-12-04",
@@ -2166,9 +2167,11 @@
 "gh-riotgames-8406822": "2026-12-03",
 "gh-riotgames-8406825": "2026-12-03",
 "gh-riotgames-8412221": "2026-12-03",
+"gh-riotgames-8415146": "2026-12-08",
 "gh-riotgames-8415158": "2026-12-04",
 "gh-riotgames-8415160": "2026-12-03",
 "gh-riotgames-8415169": "2026-12-03",
+"gh-riotgames-8416254": "2026-12-08",
 "gh-riotgames-8440473": "2026-12-04",
 "gh-roblox-7309267": "2026-12-03",
 "gh-roblox-7332473": "2026-12-03",
@@ -3537,6 +3540,7 @@
 "jazz-gamedistrict-mz7N0AFM6p": "2026-12-03",
 "jazz-gamedistrict-naIy6wuQxA": "2026-12-07",
 "jazz-gamedistrict-nxyBGmy00D": "2026-12-03",
+"jazz-gamedistrict-oOVBiMDgxi": "2026-12-08",
 "jazz-gamedistrict-prTEI2SyzQ": "2026-12-03",
 "jazz-gamedistrict-t7Y0EWO0GI": "2026-12-03",
 "jazz-gamedistrict-u99I3HTL1K": "2026-12-07",
@@ -11708,7 +11712,14 @@
 ],
 "electronicartshq|associatecharacterartist": [
 "DevQuest",
-"2026-12-03"
+"2026-12-08",
+[
+"kuala",
+"lumpur",
+"malaysia",
+"persekutuan",
+"wilayah"
+]
 ],
 "electronicartshq|associatequalitydesigner": [
 "DevQuest",
@@ -13088,6 +13099,11 @@
 "gamedistrict|artlead3dgeneralist": [
 "DevQuest",
 "2026-12-03"
+],
+"gamedistrict|asoassociateappstoreoptimization": [
+"DevQuest",
+"2026-12-08",
+[]
 ],
 "gamedistrict|gamedesignintern": [
 "DevQuest",
@@ -29239,7 +29255,7 @@
 }
 },
 "last_run": {
-"DevQuest": 1796707866,
+"DevQuest": 1796711465,
 "GrackleHQ": 1796710584,
 "Remote OK": 1796708846
 },
