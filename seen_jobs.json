@@ -382,6 +382,7 @@
 "ashby-rocketsciencegg-a2c83d3e-1a7a-4649-ba5f-49348a505e94": "2026-12-03",
 "ashby-rocketsciencegg-c64ba79d-11ba-49d3-ad06-066aa697cf64": "2026-12-03",
 "ashby-rocketsciencegg-d71e235e-7b88-422d-8e56-5f16a315a750": "2026-12-03",
+"ashby-rocketsciencegg-e55d6390-3e75-4f17-8c45-25820140fe63": "2026-12-08",
 "ashby-scorewarrior-0a8e3b96-44db-44b6-9667-ebdf896a877d": "2026-12-03",
 "ashby-scorewarrior-0cf66d1a-9493-458d-be4d-9f24c0082b1d": "2026-12-03",
 "ashby-scorewarrior-161370e0-b04c-482b-bdab-a98a257fa12c": "2026-12-07",
@@ -922,6 +923,7 @@
 "av-ea-216929": "2026-12-08",
 "av-ea-216932": "2026-12-07",
 "av-ea-216933": "2026-12-08",
+"av-ea-216934": "2026-12-08",
 "av-ea-216955": "2026-12-08",
 "av-ea-216962": "2026-12-08",
 "az-amazon-10432891": "2026-12-03",
@@ -1659,6 +1661,8 @@
 "gh-epicgames-6250171004": "2026-12-03",
 "gh-epicgames-6250173004": "2026-12-03",
 "gh-epicgames-6251540004": "2026-12-03",
+"gh-epicgames-6251882004": "2026-12-08",
+"gh-epicgames-6251884004": "2026-12-08",
 "gh-epicgames-6252103004": "2026-12-03",
 "gh-epicgames-6254352004": "2026-12-03",
 "gh-epicgames-6254354004": "2026-12-03",
@@ -1675,6 +1679,7 @@
 "gh-epicgames-6270309004": "2026-12-03",
 "gh-epicgames-6270596004": "2026-12-03",
 "gh-epicgames-6270779004": "2026-12-03",
+"gh-epicgames-6284154004": "2026-12-08",
 "gh-firaxis-6270031003": "2026-12-03",
 "gh-firesprite-6115299004": "2026-12-03",
 "gh-hangar13-7611930003": "2026-12-03",
@@ -2358,6 +2363,8 @@
 "gh-roblox-8259270": "2026-12-03",
 "gh-roblox-8259453": "2026-12-03",
 "gh-roblox-8259606": "2026-12-03",
+"gh-roblox-8259968": "2026-12-08",
+"gh-roblox-8259970": "2026-12-08",
 "gh-roblox-8260128": "2026-12-03",
 "gh-roblox-8262223": "2026-12-03",
 "gh-roblox-8264894": "2026-12-03",
@@ -2488,6 +2495,7 @@
 "gh-rockstargames-7862721003": "2026-12-03",
 "gh-rockstargames-8009072003": "2026-12-03",
 "gh-rockstargames-8014479003": "2026-12-03",
+"gh-rockstargames-8228632003": "2026-12-08",
 "gh-rushdownstudios-4093292009": "2026-12-03",
 "gh-rushdownstudios-4457371009": "2026-12-03",
 "gh-rushdownstudios-4503214009": "2026-12-03",
@@ -21083,6 +21091,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"rocketscience|newbusinesssalesrepresentative": [
+"DevQuest",
+"2026-12-08",
+[
+"austin"
+]
+],
 "rocketscience|registeryourinterest": [
 "DevQuest",
 "2026-12-03"
@@ -29487,10 +29502,18 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796758268,
+"DevQuest": 1796761866,
 "GrackleHQ": 1796760973,
 "Remote OK": 1796759230
 },
-"pending": [],
+"pending": [
+{
+"title": "New Business Sales Representative",
+"company": "Rocket Science",
+"location": "Austin, TX",
+"url": "https://devquest.gg/job/ashby-rocketsciencegg-e55d6390-3e75-4f17-8c45-25820140fe63",
+"why": "keyword solo nella descrizione, livello Mid (Entry-Level) - DevQuest"
+}
+],
 "last_digest": 1796759297
 }
