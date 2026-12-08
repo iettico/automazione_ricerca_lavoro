@@ -891,6 +891,9 @@
 "av-ea-216834": "2026-12-04",
 "av-ea-216835": "2026-12-03",
 "av-ea-216836": "2026-12-03",
+"av-ea-216840": "2026-12-08",
+"av-ea-216841": "2026-12-08",
+"av-ea-216844": "2026-12-08",
 "av-ea-216848": "2026-12-03",
 "av-ea-216849": "2026-12-04",
 "av-ea-216850": "2026-12-07",
@@ -3766,12 +3769,14 @@
 "krafton-5233": "2026-12-08",
 "krafton-5234": "2026-12-08",
 "lever-amanotes-01540a47-eed9-4b9b-9de9-a91658f76aa3": "2026-12-03",
+"lever-amanotes-4524a726-14ff-4f9c-844f-5ec43b22bfc5": "2026-12-08",
 "lever-amanotes-52a09f10-5173-49e0-b7cc-77a02e82063a": "2026-12-03",
 "lever-amanotes-6d610a18-1bf2-4954-9785-15a727c4c27c": "2026-12-03",
 "lever-amanotes-80dd2978-8d04-4e25-bd01-562d33674c1a": "2026-12-03",
 "lever-amanotes-8d368c10-d49c-4aee-afe7-423d2d4436dc": "2026-12-03",
 "lever-amanotes-91fcf2d2-ee70-438e-8e8e-3435a08c812f": "2026-12-03",
 "lever-amanotes-9513005e-726d-4e70-9534-d822b05d0b25": "2026-12-03",
+"lever-amanotes-9c9416dd-bff1-4cf8-a4a7-b11150e37526": "2026-12-08",
 "lever-amanotes-9eff334f-ffbc-4178-950b-c1a788cc1843": "2026-12-03",
 "lever-amanotes-a3451dde-d684-43c0-81e7-d001d7f93e79": "2026-12-03",
 "lever-amanotes-db2846ed-e86b-483a-abdc-a89256993432": "2026-12-03",
@@ -6395,6 +6400,7 @@
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely-8997": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Program-Manager-AGS-Central-Tech-at-Amazon": "2026-12-03",
 "https://gamejobs.co/Senior-Technical-Recruiter-at-Roblox-6824": "2026-12-04",
+"https://gamejobs.co/Senior-Technical-Support-Specialist-Store-Systems-at-Sandbox-VR": "2026-12-08",
 "https://gamejobs.co/Senior-UI-Arist-at-CD-Projekt": "2026-12-07",
 "https://gamejobs.co/Senior-Web-Engineer-at-Side": "2026-12-07",
 "https://gamejobs.co/Senior-World-Designer-at-Madfinger-Games": "2026-12-03",
@@ -11727,6 +11733,17 @@
 "electronicartshq|businessoperationsspecialist": [
 "DevQuest",
 "2026-12-03"
+],
+"electronicartshq|characterartist": [
+"DevQuest",
+"2026-12-08",
+[
+"kuala",
+"lumpur",
+"malaysia",
+"persekutuan",
+"wilayah"
+]
 ],
 "electronicartshq|communitycareprogrammemanager": [
 "DevQuest",
@@ -29203,10 +29220,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1796697069,
+"DevQuest": 1796700665,
 "GrackleHQ": 1796699772,
 "Remote OK": 1796698016
 },
 "pending": [],
-"last_digest": 1796697253
+"last_digest": 1796700827
 }
