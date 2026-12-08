@@ -3468,6 +3468,7 @@
 "hrmos-square-enix-230100012": "2026-12-03",
 "hrmos-square-enix-230100013": "2026-12-03",
 "hrmos-square-enix-230100014": "2026-12-03",
+"hrmos-square-enix-230100015": "2026-12-08",
 "hrmos-square-enix-230100102": "2026-12-03",
 "hrmos-square-enix-810100001": "2026-12-03",
 "hrmos-square-enix-810100040": "2026-12-03",
@@ -3757,6 +3758,13 @@
 "krafton-5225": "2026-12-03",
 "krafton-5226": "2026-12-03",
 "krafton-5227": "2026-12-03",
+"krafton-5228": "2026-12-08",
+"krafton-5229": "2026-12-08",
+"krafton-5230": "2026-12-08",
+"krafton-5231": "2026-12-08",
+"krafton-5232": "2026-12-08",
+"krafton-5233": "2026-12-08",
+"krafton-5234": "2026-12-08",
 "lever-amanotes-01540a47-eed9-4b9b-9de9-a91658f76aa3": "2026-12-03",
 "lever-amanotes-52a09f10-5173-49e0-b7cc-77a02e82063a": "2026-12-03",
 "lever-amanotes-6d610a18-1bf2-4954-9785-15a727c4c27c": "2026-12-03",
@@ -18483,6 +18491,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"pubgstudios|hardsurfaceenvironmentartist": [
+"DevQuest",
+"2026-12-08",
+[
+"seattle"
+]
+],
 "pubgstudios|palworldmobilecontentsdesigner2": [
 "DevQuest",
 "2026-12-03"
@@ -29183,10 +29198,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796693460,
-"GrackleHQ": 1796694378,
+"DevQuest": 1796697069,
+"GrackleHQ": 1796697122,
 "Remote OK": 1796694470
 },
 "pending": [],
-"last_digest": 1796669304
+"last_digest": 1796697253
 }
