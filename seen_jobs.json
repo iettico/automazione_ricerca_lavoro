@@ -197,7 +197,9 @@
 "30053": "2026-12-07",
 "30054": "2026-12-07",
 "30056": "2026-12-08",
-"30057": "2026-12-08"
+"30057": "2026-12-08",
+"30058": "2026-12-08",
+"30059": "2026-12-08"
 },
 "Bethesda (studio)": {
 "5238790007": "2026-12-03",
@@ -13750,9 +13752,19 @@
 "Work With Indies",
 "2026-12-03"
 ],
+"geniusgamefzco|3danimatorunrealengine5": [
+"ArtStation Jobs",
+"2026-12-08",
+[]
+],
 "geniusgamefzco|leveldesignerunrealengine5": [
 "ArtStation Jobs",
 "2026-12-07",
+[]
+],
+"geniusgamefzco|technicalanimatorunrealengine5": [
+"ArtStation Jobs",
+"2026-12-08",
 []
 ],
 "geniusgamefzco|vfxartistunrealengine5niagara": [
@@ -29312,5 +29324,5 @@
 "Remote OK": 1796726815
 },
 "pending": [],
-"last_digest": 1796700827
+"last_digest": 1796727819
 }
