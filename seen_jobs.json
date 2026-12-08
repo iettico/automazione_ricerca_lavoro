@@ -6718,6 +6718,7 @@
 "https://ingamejob.com/en/job/legal-counsel-product-privacy": "2026-12-03",
 "https://ingamejob.com/en/job/level-designer-3d": "2026-12-03",
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
+"https://ingamejob.com/en/job/middle-level": "2026-12-08",
 "https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-07",
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-03",
 "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-03",
@@ -29284,13 +29285,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 6,
+"failures": 7,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796718666,
-"GrackleHQ": 1796719570,
+"GrackleHQ": 1796721384,
 "Remote OK": 1796719737
 },
 "pending": [],
