@@ -6435,6 +6435,7 @@
 "https://gamejobs.co/Prop-Artist-at-Playdead": "2026-12-07",
 "https://gamejobs.co/Prop-Technical-Artist-at-Naughty-Dog": "2026-12-03",
 "https://gamejobs.co/Public-Relations-Associate-at-Skillz": "2026-12-04",
+"https://gamejobs.co/QA-Analyst-at-East-Side-Games-5867": "2026-12-08",
 "https://gamejobs.co/QA-Engineer-at-Aristocrat-3844": "2026-12-08",
 "https://gamejobs.co/QA-Lead-Space-Engineers-franchise-at-Keen-Software-House": "2026-12-03",
 "https://gamejobs.co/QA-Lead-at-Nexon-2535": "2026-12-05",
@@ -6547,6 +6548,7 @@
 "https://gamejobs.co/Software-Engineer-I-Ads-at-Twitch": "2026-12-04",
 "https://gamejobs.co/Software-Engineer-Systems-at-Kabam": "2026-12-03",
 "https://gamejobs.co/Software-QA-Tester-with-Basic-Programming-experience-at-Side-1248": "2026-12-04",
+"https://gamejobs.co/Sp%c3%a9cialiste-Fiabilit%c3%a9-outils-et-infrastructures-TGQF-at-Ubisoft-8028": "2026-12-08",
 "https://gamejobs.co/Sr-Analyst-Platform-Business-Strategy-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Sr-Data-Developer-at-Ubisoft-6861": "2026-12-03",
 "https://gamejobs.co/Sr-Data-Engineer-at-Unity": "2026-12-03",
@@ -11851,6 +11853,11 @@
 "easports|worldgameplaysoftwareengineereasportsfc": [
 "DevQuest",
 "2026-12-03"
+],
+"eastsidegames|qaanalyst": [
+"GameJobs.co",
+"2026-12-08",
+[]
 ],
 "easybrain|adsmonetizationmanager": [
 "DevQuest",
@@ -29523,5 +29530,5 @@
 "Remote OK": 1796766420
 },
 "pending": [],
-"last_digest": 1796763025
+"last_digest": 1796767430
 }
