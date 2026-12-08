@@ -6259,6 +6259,7 @@
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
 "https://gamejobs.co/Associate-Technical-Product-Owner-at-Aristocrat-3577": "2026-12-08",
 "https://gamejobs.co/Audio-Director-at-Keywords-Studios": "2026-12-08",
+"https://gamejobs.co/Audio-Engineer-Part-Time-On-Call-Los-Angeles-at-Side": "2026-12-08",
 "https://gamejobs.co/Brand-Manager-Japan-Market-at-thatgamecompany-4190": "2026-12-04",
 "https://gamejobs.co/Build-Engineer-DevOps-at-CD-Projekt-5164": "2026-12-04",
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
@@ -6394,6 +6395,7 @@
 "https://gamejobs.co/Mgr-Software-Eng-at-Sony-Playstation": "2026-12-08",
 "https://gamejobs.co/NEOWIZ-Taiwan-Fandom-Community-Marketing-Intern-at-Neowiz": "2026-12-03",
 "https://gamejobs.co/Network-Systems-Administration-Team-Lead-IT-Chef-fe-d-%c3%a9quipe-Administration-de-r%c3%a9seaux-et-syst%c3%a8mes-TI-at-Behaviour-Interactive": "2026-12-07",
+"https://gamejobs.co/New-Business-Sales-Representative-at-Rocket-Science-Group": "2026-12-08",
 "https://gamejobs.co/OliveTree-Games-%ea%b2%8c%ec%9e%84-%ec%95%84%ed%8a%b8-AI-%ec%9d%b8%ed%84%b4-at-OliveTree-Games": "2026-12-08",
 "https://gamejobs.co/Open-Positions-for-Professionals-with-Disabilities-in-Japan-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Open-World-Staff-Summer-Counselor-In-Training-CIT-Su27-at-Digipen": "2026-12-04",
@@ -6470,6 +6472,9 @@
 "https://gamejobs.co/Senior-External-Producer-at-Jackbox-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Game-Designer-Systems-Economy-at-Softgames-8851": "2026-12-04",
 "https://gamejobs.co/Senior-Gameplay-Animator-Splinter-Cell-at-Ubisoft-5700": "2026-12-08",
+"https://gamejobs.co/Senior-Gameplay-Systems-Programmer-at-Epic-Games-2177": "2026-12-08",
+"https://gamejobs.co/Senior-Gameplay-Systems-Programmer-at-Epic-Games-4676": "2026-12-08",
+"https://gamejobs.co/Senior-Gameplay-Systems-Programmer-at-Epic-Games-5105": "2026-12-08",
 "https://gamejobs.co/Senior-HR-Applications-Consultant-at-Nintendo": "2026-12-04",
 "https://gamejobs.co/Senior-HR-Partner-at-Ubisoft-2889": "2026-12-03",
 "https://gamejobs.co/Senior-Influencer-Planning-Manager-at-Sony-Playstation-6175": "2026-12-07",
@@ -6517,6 +6522,9 @@
 "https://gamejobs.co/Senior-Reconciliation-Controller-at-Aristocrat-4029": "2026-12-08",
 "https://gamejobs.co/Senior-Regional-Marketing-Manager-India-at-Xsolla": "2026-12-03",
 "https://gamejobs.co/Senior-Release-Producer-Dragonwilds-at-Jagex": "2026-12-08",
+"https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox": "2026-12-08",
+"https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox-8850": "2026-12-08",
+"https://gamejobs.co/Senior-Software-Engineer-Compute-Cells-RKS-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-at-Roblox-1405": "2026-12-04",
 "https://gamejobs.co/Senior-Software-Engineer-Embedded-Android-at-Unity-468": "2026-12-04",
 "https://gamejobs.co/Senior-Software-Engineer-IAM-at-Roblox": "2026-12-03",
@@ -6534,6 +6542,7 @@
 "https://gamejobs.co/Senior-UI-Arist-at-CD-Projekt": "2026-12-07",
 "https://gamejobs.co/Senior-User-Experience-Designer-Unpublished-R-D-Product-at-Riot-Games-8325": "2026-12-08",
 "https://gamejobs.co/Senior-Web-Engineer-at-Side": "2026-12-07",
+"https://gamejobs.co/Senior-Workplace-Coordinator-at-Rockstar-7187": "2026-12-08",
 "https://gamejobs.co/Senior-World-Designer-at-Madfinger-Games": "2026-12-03",
 "https://gamejobs.co/Site-Reliability-Engineer-II-at-Sony-Playstation-3037": "2026-12-07",
 "https://gamejobs.co/Slot-Game-Designer-at-Stepico-Games": "2026-12-04",
@@ -8124,7 +8133,8 @@
 "744000166031903": "2026-12-08",
 "744000166032024": "2026-12-08",
 "744000166032124": "2026-12-08",
-"744000166046629": "2026-12-08"
+"744000166046629": "2026-12-08",
+"744000166073299": "2026-12-08"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-03",
@@ -21096,6 +21106,13 @@
 "Roblox (studio)",
 "2026-12-03"
 ],
+"rocketsciencegroup|newbusinesssalesrepresentative": [
+"GameJobs.co",
+"2026-12-08",
+[
+"austin"
+]
+],
 "rocketscience|businessdevelopmentmanagermidlevelalbanyny": [
 "DevQuest",
 "2026-12-03"
@@ -29520,15 +29537,23 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796765471,
-"GrackleHQ": 1796765539,
+"GrackleHQ": 1796768180,
 "Remote OK": 1796766420
 },
-"pending": [],
+"pending": [
+{
+"title": "New Business Sales Representative",
+"company": "Rocket Science Group",
+"location": "Austin, TX",
+"url": "https://gamejobs.co/New-Business-Sales-Representative-at-Rocket-Science-Group",
+"why": "keyword solo nella descrizione (Entry-Level) - GameJobs.co"
+}
+],
 "last_digest": 1796767430
 }
