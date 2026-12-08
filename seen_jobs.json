@@ -3791,6 +3791,7 @@
 "krafton-5232": "2026-12-08",
 "krafton-5233": "2026-12-08",
 "krafton-5234": "2026-12-08",
+"krafton-5237": "2026-12-08",
 "lever-amanotes-01540a47-eed9-4b9b-9de9-a91658f76aa3": "2026-12-03",
 "lever-amanotes-4524a726-14ff-4f9c-844f-5ec43b22bfc5": "2026-12-08",
 "lever-amanotes-52a09f10-5173-49e0-b7cc-77a02e82063a": "2026-12-03",
@@ -3867,6 +3868,7 @@
 "lever-frontier-d7443150-d053-4ba4-b6bf-68db2a4abc4f": "2026-12-03",
 "lever-frontier-d81e0934-8f97-4f45-b89f-e6d7c3916b35": "2026-12-03",
 "lever-frontier-de121486-4c06-4186-8c2c-c2f086619cc3": "2026-12-03",
+"lever-frontier-efc83fcf-d205-4c81-bdf0-ac99dd7f4653": "2026-12-08",
 "lever-frontier-f9a9ce5b-eabd-48c6-ad82-b236df177e84": "2026-12-03",
 "lever-grand-2583f776-7aea-4923-a98c-cc76c3a53589": "2026-12-03",
 "lever-grand-2d3bfaba-4adf-49b4-ba25-6c2a3ec75d1b": "2026-12-03",
@@ -5245,6 +5247,7 @@
 "sr-Ubisoft2-744000165317264": "2026-12-04",
 "sr-Ubisoft2-744000165328800": "2026-12-04",
 "sr-Ubisoft2-744000165679613": "2026-12-07",
+"sr-Ubisoft2-744000165952960": "2026-12-08",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -29332,7 +29335,7 @@
 }
 },
 "last_run": {
-"DevQuest": 1796725869,
+"DevQuest": 1796729469,
 "GrackleHQ": 1796728585,
 "Remote OK": 1796726815
 },
