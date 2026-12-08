@@ -927,6 +927,7 @@
 "av-ea-216934": "2026-12-08",
 "av-ea-216955": "2026-12-08",
 "av-ea-216962": "2026-12-08",
+"av-ea-216964": "2026-12-08",
 "az-amazon-10432891": "2026-12-03",
 "az-amazon-10525077": "2026-12-03",
 "az-amazon-10543738": "2026-12-03",
@@ -1755,6 +1756,7 @@
 "gh-mobilityware-8263482": "2026-12-03",
 "gh-mobilityware-8329687": "2026-12-03",
 "gh-mobilityware-8385971": "2026-12-03",
+"gh-mobilityware-8460899": "2026-12-08",
 "gh-naughtydog-6105185004": "2026-12-03",
 "gh-naughtydog-6116053004": "2026-12-03",
 "gh-naughtydog-6139154004": "2026-12-03",
@@ -4928,6 +4930,7 @@
 "sr-CDPROJEKTRED-744000165752213": "2026-12-07",
 "sr-CDPROJEKTRED-744000165817079": "2026-12-07",
 "sr-CDPROJEKTRED-744000166047700": "2026-12-08",
+"sr-CDPROJEKTRED-744000166076444": "2026-12-08",
 "sr-DONTNOD-743999960623744": "2026-12-03",
 "sr-DONTNOD-744000056999405": "2026-12-03",
 "sr-DONTNOD-744000056999494": "2026-12-03",
@@ -5821,6 +5824,7 @@
 "wk-crazymaplestudio-F530FD023F": "2026-12-03",
 "wk-devoted-studios-1-2A6D734694": "2026-12-03",
 "wk-devoted-studios-1-32BBFF57D7": "2026-12-03",
+"wk-devoted-studios-1-452D9DB0AA": "2026-12-08",
 "wk-devoted-studios-1-9EF29597E2": "2026-12-03",
 "wk-devoted-studios-1-9FA9A5D7CA": "2026-12-03",
 "wk-devoted-studios-1-BF8BE13399": "2026-12-03",
@@ -11093,6 +11097,14 @@
 "demonware|seniorsoftwareengineerclientdemonwarevancouverbc": [
 "DevQuest",
 "2026-12-03"
+],
+"devotedstudios|designerunrealgameplaylevel": [
+"DevQuest",
+"2026-12-08",
+[
+"montreal",
+"quebec"
+]
 ],
 "devotedstudios|marketinglead": [
 "DevQuest",
@@ -16797,6 +16809,13 @@
 "mobilityware|marketinganalystii": [
 "DevQuest",
 "2026-12-03"
+],
+"mobilityware|qaanalyst": [
+"DevQuest",
+"2026-12-08",
+[
+"irvine"
+]
 ],
 "mobilityware|seniorproductanalyst": [
 "DevQuest",
@@ -29538,12 +29557,32 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1796769071,
-"GrackleHQ": 1796770911,
+"DevQuest": 1796772677,
+"GrackleHQ": 1796772758,
 "Remote OK": 1796770022
 },
-"pending": [],
+"pending": [
+{
+"title": "QA Analyst",
+"company": "MobilityWare",
+"location": "Irvine, Ca",
+"url": "https://devquest.gg/job/gh-mobilityware-8460899",
+"why": "livello Mid (Unity) - DevQuest"
+},
+{
+"title": "Designer, Unreal (Gameplay / Level)",
+"company": "Devoted Studios",
+"location": "Montreal, Quebec, Canada",
+"url": "https://devquest.gg/job/wk-devoted-studios-1-452D9DB0AA",
+"why": "livello Mid (Unreal) - DevQuest"
+}
+],
 "last_digest": 1796771026
 }
