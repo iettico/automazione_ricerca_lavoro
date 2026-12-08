@@ -29236,10 +29236,6 @@
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
-},
-"Remote Game Jobs": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
