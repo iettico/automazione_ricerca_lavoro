@@ -1467,6 +1467,7 @@
 "gh-bonfirestudiosinc-4423455009": "2026-12-03",
 "gh-bungie-6223718004": "2026-12-03",
 "gh-bungie-6276433004": "2026-12-04",
+"gh-bungie-6280121004": "2026-12-08",
 "gh-cloudchamberen-7655936003": "2026-12-03",
 "gh-cloudchamberen-7660289003": "2026-12-03",
 "gh-cloudchamberen-7720901003": "2026-12-03",
@@ -2658,6 +2659,7 @@
 "gh-scopely-5499636008": "2026-12-04",
 "gh-scopely-5499637008": "2026-12-04",
 "gh-scopely-5500836008": "2026-12-04",
+"gh-scopely-5500865008": "2026-12-08",
 "gh-scopely-5501436008": "2026-12-04",
 "gh-scopely-5502044008": "2026-12-08",
 "gh-scopely-5502926008": "2026-12-04",
@@ -2869,6 +2871,7 @@
 "gh-sonyinteractiveentertainmentglobal-6270334004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6270451004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6270453004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6272456004": "2026-12-08",
 "gh-sonyinteractiveentertainmentglobal-6275227004": "2026-12-04",
 "gh-sonyinteractiveentertainmentglobal-6276085004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6277058004": "2026-12-03",
@@ -2877,6 +2880,7 @@
 "gh-sonyinteractiveentertainmentglobal-6279002004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6279420004": "2026-12-07",
 "gh-sonyinteractiveentertainmentglobal-6281693004": "2026-12-07",
+"gh-sonyinteractiveentertainmentglobal-6281695004": "2026-12-08",
 "gh-sonyinteractiveentertainmentglobal-6282010004": "2026-12-07",
 "gh-sonyinteractiveentertainmentglobal-6282401004": "2026-12-07",
 "gh-tactilegames-4319957101": "2026-12-03",
@@ -4652,6 +4656,7 @@
 "plarium-game-designer-8-1280": "2026-12-03",
 "plarium-learning-development-specialist-521-1285": "2026-12-03",
 "plarium-marketing-lead-837-1281": "2026-12-03",
+"plarium-marketing-lead-837-1291": "2026-12-08",
 "plarium-net-developer-241-1282": "2026-12-03",
 "plarium-player-support-agent-contract-456-1283": "2026-12-03",
 "plarium-senior-monetization-manager-241-1286": "2026-12-03",
@@ -5260,6 +5265,7 @@
 "sr-Ubisoft2-744000165328800": "2026-12-04",
 "sr-Ubisoft2-744000165679613": "2026-12-07",
 "sr-Ubisoft2-744000165952960": "2026-12-08",
+"sr-Ubisoft2-744000166020941": "2026-12-08",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -8022,7 +8028,10 @@
 "744000165328800": "2026-12-04",
 "744000165679613": "2026-12-07",
 "744000165952960": "2026-12-08",
-"744000166020941": "2026-12-08"
+"744000166020941": "2026-12-08",
+"744000166031903": "2026-12-08",
+"744000166032024": "2026-12-08",
+"744000166032124": "2026-12-08"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-03",
@@ -29397,8 +29406,8 @@
 }
 },
 "last_run": {
-"DevQuest": 1796747470,
-"GrackleHQ": 1796749316,
+"DevQuest": 1796751069,
+"GrackleHQ": 1796751133,
 "Remote OK": 1796748416
 },
 "pending": [],
