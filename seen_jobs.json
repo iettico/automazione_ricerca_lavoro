@@ -29284,14 +29284,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 5,
+"failures": 6,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796718666,
-"GrackleHQ": 1796717769,
-"Remote OK": 1796716031
+"GrackleHQ": 1796719570,
+"Remote OK": 1796719737
 },
 "pending": [],
 "last_digest": 1796700827
