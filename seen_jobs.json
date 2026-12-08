@@ -561,6 +561,7 @@
 "ashby-voodoo-c4ff2f3d-9f0e-4d92-8692-bf698c7fc0f8": "2026-12-03",
 "ashby-voodoo-c8e8b2a6-4a11-4594-a64b-1963007e3333": "2026-12-03",
 "ashby-voodoo-ca5d376f-2d8f-46b3-bf3d-1cfe1945dc68": "2026-12-03",
+"ashby-voodoo-ce13a452-9c62-4e59-a550-9838e28029c2": "2026-12-08",
 "ashby-voodoo-cea9ac57-a4c0-4328-8f0e-cba22765e74e": "2026-12-03",
 "ashby-voodoo-d02e550d-d9eb-47ad-8fd0-2cf884436348": "2026-12-03",
 "ashby-voodoo-d1ed7d66-732c-4b57-bcd8-5a073655fe8a": "2026-12-03",
@@ -2796,6 +2797,7 @@
 "gh-sonyinteractiveentertainmentglobal-6232171004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6232173004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6232175004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6232177004": "2026-12-08",
 "gh-sonyinteractiveentertainmentglobal-6232183004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6233282004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6233298004": "2026-12-03",
@@ -4489,6 +4491,7 @@
 "personio-remotecontrol-2832807": "2026-12-03",
 "personio-remotecontrol-2842609": "2026-12-03",
 "personio-remotecontrol-2885818": "2026-12-03",
+"personio-remotecontrol-2926463": "2026-12-08",
 "pg-playground-747": "2026-12-03",
 "pg-playground-748": "2026-12-03",
 "pg-playground-749": "2026-12-03",
@@ -5838,6 +5841,7 @@
 "wk-hutch-8ED1F48160": "2026-12-03",
 "wk-hutch-E97EF72F56": "2026-12-03",
 "wk-jagex-limited-022EB6F24F": "2026-12-03",
+"wk-jagex-limited-0ACB3C2981": "2026-12-08",
 "wk-jagex-limited-46CB2A4974": "2026-12-03",
 "wk-jagex-limited-497BAAA7F5": "2026-12-03",
 "wk-jagex-limited-6C918275E4": "2026-12-04",
@@ -10429,6 +10433,16 @@
 "chimeraentertainment|seniortechnicalartist3dunity": [
 "DevQuest",
 "2026-12-03"
+],
+"chimeraentertainment|unrealdeveloperprototypingaiworkflowsfmd": [
+"DevQuest",
+"2026-12-08",
+[
+"advent",
+"business",
+"cebu",
+"center"
+]
 ],
 "cigames|openapplication": [
 "DevQuest",
@@ -29372,10 +29386,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1796743884,
+"DevQuest": 1796747470,
 "GrackleHQ": 1796746587,
 "Remote OK": 1796744941
 },
 "pending": [],
-"last_digest": 1796731545
+"last_digest": 1796747645
 }
