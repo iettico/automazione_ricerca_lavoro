@@ -6259,6 +6259,7 @@
 "https://gamejobs.co/Community-Hub-Product-Lead-Community-Tech-at-Supercell": "2026-12-03",
 "https://gamejobs.co/Compliance-Tester-at-Sony-Playstation-5772": "2026-12-04",
 "https://gamejobs.co/Concepteur-trice-de-niveau-technique-Technical-Level-Designer-at-People-Can-Fly-4201": "2026-12-04",
+"https://gamejobs.co/Concepteur-trice-de-voix-Far-Cry-at-Ubisoft": "2026-12-08",
 "https://gamejobs.co/Consolideur-se-H-F-NB-Poste-bas%c3%a9-%c3%a0-Carentoir-Bretagne-at-Ubisoft-3113": "2026-12-03",
 "https://gamejobs.co/Contract-IT-Support-Specialist-at-Sony-Playstation-573": "2026-12-03",
 "https://gamejobs.co/Coordonnateur-trice-administratif-ve-at-Ubisoft-2710": "2026-12-04",
@@ -6275,6 +6276,7 @@
 "https://gamejobs.co/D%c3%a9veloppeuse-d%c3%a9veloppeur-Web-Esport-Rainbow-Six-Siege-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Data-Analyst-Team-Lead-equivalent-role-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Data-Developer-Bloomberg-TGQF-at-Ubisoft": "2026-12-04",
+"https://gamejobs.co/Data-Scientist-Assistant-Stage-6-mois-Mars-2027-F-H-NB-at-Ubisoft-8231": "2026-12-08",
 "https://gamejobs.co/Data-Steward-Financial-Planning-H-F-NB-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Data-Steward-Financial-Planning-H-F-NB-at-Ubisoft-5273": "2026-12-04",
 "https://gamejobs.co/Designer-UX-Senior-Senior-UX-Designer-at-Cloud-Imperium-Games": "2026-12-08",
@@ -6439,6 +6441,7 @@
 "https://gamejobs.co/Senior-Engagement-Internal-Events-Coordinator-at-CD-Projekt-1757": "2026-12-03",
 "https://gamejobs.co/Senior-External-Producer-at-Jackbox-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Game-Designer-Systems-Economy-at-Softgames-8851": "2026-12-04",
+"https://gamejobs.co/Senior-Gameplay-Animator-Splinter-Cell-at-Ubisoft-5700": "2026-12-08",
 "https://gamejobs.co/Senior-HR-Applications-Consultant-at-Nintendo": "2026-12-04",
 "https://gamejobs.co/Senior-HR-Partner-at-Ubisoft-2889": "2026-12-03",
 "https://gamejobs.co/Senior-Influencer-Planning-Manager-at-Sony-Playstation-6175": "2026-12-07",
@@ -6505,6 +6508,7 @@
 "https://gamejobs.co/Slot-Game-Designer-at-Stepico-Games": "2026-12-04",
 "https://gamejobs.co/Social-Community-Manager-at-Zynga-9674": "2026-12-04",
 "https://gamejobs.co/Social-Media-Coordinator-Consultant-at-SYBO": "2026-12-04",
+"https://gamejobs.co/Social-Media-Manager-Bungie-Contract-at-Bungie": "2026-12-08",
 "https://gamejobs.co/Social-Media-Manager-at-Grove-Street-Games": "2026-12-04",
 "https://gamejobs.co/Software-Developer-at-Side": "2026-12-03",
 "https://gamejobs.co/Software-Eng-II-Platform-Core-Solutions-Shared-Frameworks-Services-at-Sony-Playstation": "2026-12-03",
@@ -6551,6 +6555,7 @@
 "https://gamejobs.co/VFX-Artist-at-Lucid-Games-7033": "2026-12-04",
 "https://gamejobs.co/VIP-Customer-Service-Agents-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Video-Game-Tester-Katowice-at-Keywords-Studios": "2026-12-07",
+"https://gamejobs.co/Voice-Designer-Far-Cry-at-Ubisoft-1691": "2026-12-08",
 "https://gamejobs.co/Volume-Recruiter-at-Side": "2026-12-07",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Wissenschaftsredakteur-in-Online-all-gender-at-btf-bildundtonfabrik": "2026-12-04",
@@ -7269,6 +7274,7 @@
 "8359392": "2026-12-03",
 "8368323": "2026-12-03",
 "8368336": "2026-12-03",
+"8368573": "2026-12-08",
 "8369218": "2026-12-03",
 "8373583": "2026-12-03",
 "8375458": "2026-12-03",
@@ -29426,8 +29432,8 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796754666,
-"GrackleHQ": 1796753773,
-"Remote OK": 1796752013
+"GrackleHQ": 1796755577,
+"Remote OK": 1796755634
 },
 "pending": [],
 "last_digest": 1796747645
