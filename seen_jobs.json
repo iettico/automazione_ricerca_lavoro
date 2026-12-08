@@ -6277,6 +6277,7 @@
 "https://gamejobs.co/Head-of-Player-Relations-at-Softgames": "2026-12-05",
 "https://gamejobs.co/Head-of-Product-at-Outfit7": "2026-12-04",
 "https://gamejobs.co/Human-Resources-Director-Germany-M-F-NB-at-Ubisoft-6599": "2026-12-03",
+"https://gamejobs.co/IAM-Engineer-III-at-Take-Two-Interactive": "2026-12-08",
 "https://gamejobs.co/IT-Support-Specialist-Contract-at-Sony-Playstation-3459": "2026-12-04",
 "https://gamejobs.co/Intern-PR-DACH-at-Nintendo": "2026-12-07",
 "https://gamejobs.co/Intern-QA-Engineer-Royal-Lounge-Casino-at-Scopely": "2026-12-08",
@@ -6429,6 +6430,7 @@
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely-8997": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Program-Manager-AGS-Central-Tech-at-Amazon": "2026-12-03",
 "https://gamejobs.co/Senior-Technical-Recruiter-at-Roblox-6824": "2026-12-04",
+"https://gamejobs.co/Senior-Technical-Support-Engineer-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Senior-Technical-Support-Specialist-Store-Systems-at-Sandbox-VR": "2026-12-08",
 "https://gamejobs.co/Senior-UI-Arist-at-CD-Projekt": "2026-12-07",
 "https://gamejobs.co/Senior-User-Experience-Designer-Unpublished-R-D-Product-at-Riot-Games-8325": "2026-12-08",
@@ -6471,6 +6473,7 @@
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation-5440": "2026-12-07",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
 "https://gamejobs.co/Tech-QA-Lead-at-CD-Projekt-3440": "2026-12-03",
+"https://gamejobs.co/Tech-Support-Engineer-I-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Technical-Artist-at-Bulkhead": "2026-12-03",
 "https://gamejobs.co/Technical-Lead-at-Aristocrat-6792": "2026-12-03",
 "https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
@@ -29289,13 +29292,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 7,
-"alerted": false
+"failures": 8,
+"alerted": true
 }
 },
 "last_run": {
 "DevQuest": 1796722271,
-"GrackleHQ": 1796721384,
+"GrackleHQ": 1796724108,
 "Remote OK": 1796723216
 },
 "pending": [],
