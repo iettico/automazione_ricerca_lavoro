@@ -6868,6 +6868,7 @@
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
 "https://ingamejob.com/en/job/middle-level": "2026-12-08",
 "https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-07",
+"https://ingamejob.com/en/job/motion-designer-unity": "2026-12-08",
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-03",
 "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-03",
 "https://ingamejob.com/en/job/project-manager-268": "2026-12-03",
@@ -28551,6 +28552,11 @@
 "InGame Job",
 "2026-12-03"
 ],
+"wonderbrainsrecruitingagency|motiondesignerunity": [
+"InGame Job",
+"2026-12-08",
+[]
+],
 "wonderbrainsrecruitingagency|playabledeliverymanager": [
 "InGame Job",
 "2026-12-03"
@@ -29500,20 +29506,17 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796761866,
-"GrackleHQ": 1796760973,
-"Remote OK": 1796759230
+"GrackleHQ": 1796762780,
+"Remote OK": 1796762949
 },
-"pending": [
-{
-"title": "New Business Sales Representative",
-"company": "Rocket Science",
-"location": "Austin, TX",
-"url": "https://devquest.gg/job/ashby-rocketsciencegg-e55d6390-3e75-4f17-8c45-25820140fe63",
-"why": "keyword solo nella descrizione, livello Mid (Entry-Level) - DevQuest"
-}
-],
-"last_digest": 1796759297
+"pending": [],
+"last_digest": 1796763025
 }
