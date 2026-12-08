@@ -6196,6 +6196,7 @@
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Director-Global-Legal-Response-Operations-at-Discord": "2026-12-03",
 "https://gamejobs.co/Director-Marketing-Creative-Direction-Unpublished-R-D-Product-at-Riot-Games-8021": "2026-12-03",
+"https://gamejobs.co/Director-Strategy-Operations-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Director-Technology-Sourcing-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Embedded-QA-at-Gameloft-2853": "2026-12-07",
 "https://gamejobs.co/Employee-Relations-Partner-at-Sony-Playstation-7757": "2026-12-07",
@@ -6307,6 +6308,7 @@
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
 "https://gamejobs.co/Senior-3C-Game-Designer-Tom-Clancy-s-The-Division-3-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Senior-AI-Scientist-Motion-Biomechanics-at-Ubisoft": "2026-12-04",
+"https://gamejobs.co/Senior-Android-Engineer-at-Side": "2026-12-08",
 "https://gamejobs.co/Senior-Animator-Cinematics-Facial-CONTRACT-at-Insomniac-Games": "2026-12-04",
 "https://gamejobs.co/Senior-Associate-Assistant-Manager-Product-Management-at-Garena-5422": "2026-12-07",
 "https://gamejobs.co/Senior-Automation-Engineer-Device-Farms-at-Supercell": "2026-12-07",
@@ -6352,6 +6354,7 @@
 "https://gamejobs.co/Senior-Principal-AI-Platform-Engineer-Foundation-AI-at-Roblox": "2026-12-07",
 "https://gamejobs.co/Senior-Privacy-Compliance-Operations-Specialist-at-Lucky-VR": "2026-12-03",
 "https://gamejobs.co/Senior-Producer-Central-Production-Services-at-Absurd-Ventures": "2026-12-03",
+"https://gamejobs.co/Senior-Producer-Interactive-Experiences-at-X-Studios": "2026-12-08",
 "https://gamejobs.co/Senior-Producer-at-Azra-Games-1552": "2026-12-08",
 "https://gamejobs.co/Senior-Product-Manager-Amazon-Games-at-Amazon-3004": "2026-12-03",
 "https://gamejobs.co/Senior-Product-Manager-Discovery-Personalization-Amazon-Games-at-Amazon": "2026-12-03",
@@ -7419,7 +7422,8 @@
 "8447875": "2026-12-05",
 "8447898": "2026-12-04",
 "8448466": "2026-12-06",
-"8456855": "2026-12-07"
+"8456855": "2026-12-07",
+"8457757": "2026-12-08"
 },
 "Rockstar Games (studio)": {
 "7617658003": "2026-12-03",
@@ -29168,7 +29172,7 @@
 "last_run": {
 "DevQuest": 1796689864,
 "GrackleHQ": 1796689907,
-"Remote OK": 1796687211
+"Remote OK": 1796690820
 },
 "pending": [],
 "last_digest": 1796669304
