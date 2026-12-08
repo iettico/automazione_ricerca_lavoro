@@ -269,7 +269,8 @@
 "744000165263714": "2026-12-04",
 "744000165752213": "2026-12-07",
 "744000165817079": "2026-12-07",
-"744000166047700": "2026-12-08"
+"744000166047700": "2026-12-08",
+"744000166076444": "2026-12-08"
 },
 "DevQuest": {
 "ashby-Pocket Worlds-70b93eb4-0689-479a-bd3b-0b5902cd86e9": "2026-12-03",
@@ -29537,25 +29538,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 3,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796769071,
-"GrackleHQ": 1796768180,
+"GrackleHQ": 1796770911,
 "Remote OK": 1796770022
 },
-"pending": [
-{
-"title": "New Business Sales Representative",
-"company": "Rocket Science Group",
-"location": "Austin, TX",
-"url": "https://gamejobs.co/New-Business-Sales-Representative-at-Rocket-Science-Group",
-"why": "keyword solo nella descrizione (Entry-Level) - GameJobs.co"
-}
-],
-"last_digest": 1796767430
+"pending": [],
+"last_digest": 1796771026
 }
