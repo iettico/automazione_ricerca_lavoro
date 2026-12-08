@@ -658,6 +658,8 @@
 "av-ea-215922": "2026-12-03",
 "av-ea-215926": "2026-12-03",
 "av-ea-215937": "2026-12-03",
+"av-ea-215951": "2026-12-08",
+"av-ea-215955": "2026-12-08",
 "av-ea-215987": "2026-12-03",
 "av-ea-215998": "2026-12-03",
 "av-ea-216012": "2026-12-07",
@@ -905,6 +907,7 @@
 "av-ea-216877": "2026-12-03",
 "av-ea-216927": "2026-12-04",
 "av-ea-216932": "2026-12-07",
+"av-ea-216962": "2026-12-08",
 "az-amazon-10432891": "2026-12-03",
 "az-amazon-10525077": "2026-12-03",
 "az-amazon-10543738": "2026-12-03",
@@ -11410,6 +11413,15 @@
 "DevQuest",
 "2026-12-03"
 ],
+"easports|experiencedesignintern": [
+"DevQuest",
+"2026-12-08",
+[
+"kuala",
+"lumpur",
+"malaysia"
+]
+],
 "easports|fullstackengineer": [
 "DevQuest",
 "2026-12-03"
@@ -11421,6 +11433,15 @@
 "easports|gamedesignerliveserviceeasports": [
 "DevQuest",
 "2026-12-03"
+],
+"easports|gamedesignintern": [
+"DevQuest",
+"2026-12-08",
+[
+"kuala",
+"lumpur",
+"malaysia"
+]
 ],
 "easports|gameplaydesignereasportsfc": [
 "DevQuest",
@@ -29258,13 +29279,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 3,
+"failures": 4,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1796711465,
-"GrackleHQ": 1796713306,
+"DevQuest": 1796715067,
+"GrackleHQ": 1796715129,
 "Remote OK": 1796712419
 },
 "pending": [],
