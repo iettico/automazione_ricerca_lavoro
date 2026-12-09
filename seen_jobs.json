@@ -6329,6 +6329,7 @@
 "https://gamejobs.co/Art-Director-Collectibility-at-Hasbro-9748": "2026-12-07",
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
+"https://gamejobs.co/Artiste-3D-Mod%c3%a9lisation-organique-Organic-3D-Artist-F-H-NB-at-Quantic-Dream": "2026-12-09",
 "https://gamejobs.co/Artiste-technique-Principal-e-Personnages-Unreal-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Asset-Manager-at-Take-Two-Interactive": "2026-12-04",
 "https://gamejobs.co/Assistant-Manager-GIP-MD-Business-Operation-at-Square-Enix": "2026-12-08",
@@ -6559,6 +6560,7 @@
 "https://gamejobs.co/REMOTE-Social-Media-Content-Manager-at-CrazyGames": "2026-12-09",
 "https://gamejobs.co/RTS-Game-Designer-at-The-Artistocrats": "2026-12-03",
 "https://gamejobs.co/RealityKit-OS-Integration-Platform-Rendering-Software-Engineer-Vision-Products-Software-at-Apple": "2026-12-03",
+"https://gamejobs.co/Research-Engineer-Rendering-Graphics-at-Sony-Playstation": "2026-12-09",
 "https://gamejobs.co/Responsable-n%c3%a9gociations-collectives-H-F-NB-at-Ubisoft-1257": "2026-12-09",
 "https://gamejobs.co/Retail-Development-Manager-Contract-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
@@ -6725,6 +6727,7 @@
 "https://gamejobs.co/Technical-Lead-at-Frontier": "2026-12-08",
 "https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
 "https://gamejobs.co/Technical-Team-Lead-STFC-at-Scopely": "2026-12-09",
+"https://gamejobs.co/Technical-UI-Designer-at-Rebellion-9944": "2026-12-09",
 "https://gamejobs.co/Technical-UX-Designer-6-Month-Freelance-Fixed-Term-Contract-Electric-Square-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Test-Analyst-III-at-2K": "2026-12-04",
 "https://gamejobs.co/Testeur-Analyste-de-Jeux-Video-Mirabel-at-Keywords-Studios": "2026-12-09",
@@ -19280,6 +19283,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"rebellion|technicaluidesigner": [
+"GameJobs.co",
+"2026-12-09",
+[
+"oxford"
+]
+],
 "relicentertainment|helpdesksupportspecialistfixedterm12months": [
 "DevQuest",
 "2026-12-03"
@@ -23424,6 +23434,13 @@
 "sonyplaystation|directortechnologysourcing": [
 "GameJobs.co",
 "2026-12-03"
+],
+"sonyplaystation|researchengineerrenderinggraphics": [
+"GameJobs.co",
+"2026-12-09",
+[
+"london"
+]
 ],
 "sonyplaystation|sdetcontractor": [
 "GrackleHQ",
@@ -29799,8 +29816,23 @@
 "last_run": {
 "DevQuest": 1796833871,
 "GrackleHQ": 1796833941,
-"Remote OK": 1796831360
+"Remote OK": 1796834831
 },
-"pending": [],
+"pending": [
+{
+"title": "Technical UI Designer",
+"company": "Rebellion",
+"location": "Oxford, United Kingdom",
+"url": "https://gamejobs.co/Technical-UI-Designer-at-Rebellion-9944",
+"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
+},
+{
+"title": "Research Engineer (Rendering/Graphics)",
+"company": "Sony Playstation",
+"location": "London, United Kingdom",
+"url": "https://gamejobs.co/Research-Engineer-Rendering-Graphics-at-Sony-Playstation",
+"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
+}
+],
 "last_digest": 1796834181
 }
