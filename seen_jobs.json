@@ -6450,6 +6450,7 @@
 "https://gamejobs.co/Prop-Technical-Artist-at-Naughty-Dog": "2026-12-03",
 "https://gamejobs.co/Public-Relations-Associate-at-Skillz": "2026-12-04",
 "https://gamejobs.co/QA-Analyst-at-East-Side-Games-5867": "2026-12-08",
+"https://gamejobs.co/QA-Analyst-at-MobilityWare-6053": "2026-12-09",
 "https://gamejobs.co/QA-Engineer-at-Aristocrat-3844": "2026-12-08",
 "https://gamejobs.co/QA-Lead-Space-Engineers-franchise-at-Keen-Software-House": "2026-12-03",
 "https://gamejobs.co/QA-Lead-at-Nexon-2535": "2026-12-05",
@@ -29571,11 +29572,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796776276,
-"GrackleHQ": 1796775369,
-"Remote OK": 1796773616
+"GrackleHQ": 1796777177,
+"Remote OK": 1796777343
 },
 "pending": [],
 "last_digest": 1796774623
