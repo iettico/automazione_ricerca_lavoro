@@ -6251,9 +6251,11 @@
 "https://gamejobs.co/%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%83%9d%e3%82%b8%e3%82%b7%e3%83%a7%e3%83%b3-%e9%9a%9c-%e3%81%8c-%e3%81%84-%e8%80%85-%e6%8e%a1-%e7%94%a8-%e3%81%ae-%e3%81%94-%e6%a1%88-%e5%86%85-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/%e6%b8%b8-%e6%88%8f-%e7%ad%96-%e5%88%92-Game-Designer-at-Virtuos-4733": "2026-12-07",
 "https://gamejobs.co/%eb%84%a4%ec%98%a4%ec%9c%84%ec%a6%88-%ec%b4%9d%eb%ac%b4-%eb%8b%b4%eb%8b%b9%ec%9e%90-Employee-Experience-%ea%b3%84%ec%95%bd%ec%a7%81-at-Neowiz": "2026-12-08",
+"https://gamejobs.co/3D-Animator-Middle-Senior-at-Gameloft-8079": "2026-12-09",
 "https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive": "2026-12-04",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-1965": "2026-12-03",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
+"https://gamejobs.co/AI-Engineer-Intern-Project-Talking-Toy-at-Gameloft-3225": "2026-12-09",
 "https://gamejobs.co/AI-Game-Designer-at-Vira-Games": "2026-12-04",
 "https://gamejobs.co/Account-Executive-at-Aristocrat-1377": "2026-12-08",
 "https://gamejobs.co/Accounting-Financial-Specialist-at-Aristocrat": "2026-12-05",
@@ -29591,15 +29593,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796787070,
-"GrackleHQ": 1796787131,
+"GrackleHQ": 1796789772,
 "Remote OK": 1796788032
 },
 "pending": [],
