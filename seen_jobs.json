@@ -910,6 +910,7 @@
 "av-ea-216794": "2026-12-03",
 "av-ea-216795": "2026-12-03",
 "av-ea-216797": "2026-12-07",
+"av-ea-216805": "2026-12-09",
 "av-ea-216807": "2026-12-04",
 "av-ea-216808": "2026-12-04",
 "av-ea-216815": "2026-12-03",
@@ -1395,6 +1396,7 @@
 "gh-2k-7989583003": "2026-12-04",
 "gh-2k-7994799003": "2026-12-03",
 "gh-2k-7994804003": "2026-12-03",
+"gh-2k-7997338003": "2026-12-09",
 "gh-2k-7997350003": "2026-12-03",
 "gh-2k-7999672003": "2026-12-03",
 "gh-2k-8001589003": "2026-12-03",
@@ -1497,6 +1499,7 @@
 "gh-bungie-6223718004": "2026-12-03",
 "gh-bungie-6276433004": "2026-12-04",
 "gh-bungie-6280121004": "2026-12-08",
+"gh-bungie-6284200004": "2026-12-09",
 "gh-cloudchamberen-7655936003": "2026-12-03",
 "gh-cloudchamberen-7660289003": "2026-12-03",
 "gh-cloudchamberen-7720901003": "2026-12-03",
@@ -1754,6 +1757,7 @@
 "gh-highdive-5267838007": "2026-12-03",
 "gh-highdive-5273976007": "2026-12-03",
 "gh-highdive-5287493007": "2026-12-03",
+"gh-highdive-5290121007": "2026-12-09",
 "gh-highdive-5294638007": "2026-12-03",
 "gh-highdive-5300405007": "2026-12-09",
 "gh-highdive-5300532007": "2026-12-03",
@@ -4686,6 +4690,7 @@
 "ph-king-R028393": "2026-12-03",
 "ph-king-R028429": "2026-12-03",
 "ph-king-R028430": "2026-12-03",
+"ph-king-R028462": "2026-12-09",
 "ph-wbgames-R000104758": "2026-12-03",
 "ph-wbgames-R000106329": "2026-12-03",
 "ph-wbgames-R000106740": "2026-12-03",
@@ -29815,25 +29820,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1796833871,
+"DevQuest": 1796837464,
 "GrackleHQ": 1796836568,
 "Remote OK": 1796834831
 },
-"pending": [
-{
-"title": "Technical UI Designer",
-"company": "Rebellion",
-"location": "Oxford, United Kingdom",
-"url": "https://gamejobs.co/Technical-UI-Designer-at-Rebellion-9944",
-"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
-},
-{
-"title": "Research Engineer (Rendering/Graphics)",
-"company": "Sony Playstation",
-"location": "London, United Kingdom",
-"url": "https://gamejobs.co/Research-Engineer-Rendering-Graphics-at-Sony-Playstation",
-"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
-}
-],
-"last_digest": 1796834181
+"pending": [],
+"last_digest": 1796837651
 }
