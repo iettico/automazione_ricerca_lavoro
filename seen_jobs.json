@@ -6947,6 +6947,7 @@
 "https://ingamejob.com/en/job/affiliate-manager-latam": "2026-12-03",
 "https://ingamejob.com/en/job/affiliate-manager-sri-lanka-pakistan-philippines": "2026-12-07",
 "https://ingamejob.com/en/job/ai-engineer-ai-pipelines-automation": "2026-12-03",
+"https://ingamejob.com/en/job/ai-game-builder": "2026-12-09",
 "https://ingamejob.com/en/job/art-director-95": "2026-12-03",
 "https://ingamejob.com/en/job/art-director-99": "2026-12-04",
 "https://ingamejob.com/en/job/art-director-generalist": "2026-12-03",
@@ -7957,7 +7958,9 @@
 "5502044008": "2026-12-08",
 "5502926008": "2026-12-04",
 "5502933008": "2026-12-04",
-"5506279008": "2026-12-09"
+"5506238008": "2026-12-09",
+"5506279008": "2026-12-09",
+"5506383008": "2026-12-09"
 },
 "Supercell (studio)": {
 "02a78110-9325-467a-aa3f-cb0519d6adf4": "2026-12-03",
@@ -29684,10 +29687,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1796823074,
-"GrackleHQ": 1796823140,
+"GrackleHQ": 1796825775,
 "Remote OK": 1796824029
 },
 "pending": [],
