@@ -6136,12 +6136,16 @@
 "wk-vertigogames-739132AFBC": "2026-12-03",
 "wk-vertigogames-77A44EED91": "2026-12-03",
 "wk-vertigogames-77FF768A19": "2026-12-03",
+"wk-vertigogames-86747C10A5": "2026-12-09",
 "wk-vertigogames-8F54874E05": "2026-12-03",
 "wk-vertigogames-8F9D37DAAF": "2026-12-03",
 "wk-vertigogames-9A0A9C2A43": "2026-12-03",
+"wk-vertigogames-A43E5AD009": "2026-12-09",
 "wk-vertigogames-B296AEC18B": "2026-12-03",
 "wk-vertigogames-B3EC0EE20D": "2026-12-03",
+"wk-vertigogames-DA40CA51C0": "2026-12-09",
 "wk-vertigogames-E855C29DEA": "2026-12-03",
+"wk-vertigogames-EA3C98F44E": "2026-12-09",
 "wk-vertigogames-FACACCFB80": "2026-12-03",
 "wk-zeptolab-4BB602E1A6": "2026-12-03"
 },
@@ -29816,13 +29820,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 7,
-"alerted": false
+"failures": 8,
+"alerted": true
 }
 },
 "last_run": {
-"DevQuest": 1796837464,
-"GrackleHQ": 1796838377,
+"DevQuest": 1796841068,
+"GrackleHQ": 1796841134,
 "Remote OK": 1796838548
 },
 "pending": [],
