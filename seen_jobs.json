@@ -1011,7 +1011,9 @@
 "bamboo-inibuilds-35": "2026-12-03",
 "bamboo-innersloth-35": "2026-12-03",
 "bamboo-innersloth-36": "2026-12-03",
+"bamboo-ludia-100": "2026-12-09",
 "bamboo-ludia-29": "2026-12-03",
+"bamboo-ludia-60": "2026-12-09",
 "bamboo-ludia-70": "2026-12-03",
 "bamboo-ludia-99": "2026-12-03",
 "bamboo-megazebragmbh-127": "2026-12-03",
@@ -3105,6 +3107,7 @@
 "gh-tripledotstudios-5049731101": "2026-12-03",
 "gh-tripledotstudios-5051928101": "2026-12-03",
 "gh-tripledotstudios-5053853101": "2026-12-03",
+"gh-tripledotstudios-5053855101": "2026-12-09",
 "gh-tripledotstudios-5055469101": "2026-12-03",
 "gh-tripledotstudios-5055982101": "2026-12-03",
 "gh-tripledotstudios-5055984101": "2026-12-03",
@@ -7758,6 +7761,7 @@
 "8283711": "2026-12-03",
 "8284037": "2026-12-03",
 "8286666": "2026-12-03",
+"8286836": "2026-12-09",
 "8287516": "2026-12-03",
 "8287614": "2026-12-03",
 "8287825": "2026-12-03",
@@ -16809,6 +16813,14 @@
 "ludia|seniorproductmanagercheffedeproduitseniore": [
 "DevQuest",
 "2026-12-03"
+],
+"ludia|vfxmotiondesignerconcepteurtricedevfxmotion": [
+"DevQuest",
+"2026-12-09",
+[
+"montréal",
+"quebec"
+]
 ],
 "ludorobotics|ludoroboticsaimlresearchengineerrobotics2": [
 "DevQuest",
@@ -29855,10 +29867,18 @@
 }
 },
 "last_run": {
-"DevQuest": 1796844665,
-"GrackleHQ": 1796846500,
+"DevQuest": 1796848267,
+"GrackleHQ": 1796848336,
 "Remote OK": 1796845632
 },
-"pending": [],
+"pending": [
+{
+"title": "VFX & Motion Designer / Concepteur.trice de VFX & Motion",
+"company": "Ludia",
+"location": "MONTRÉAL, Quebec",
+"url": "https://devquest.gg/job/bamboo-ludia-60",
+"why": "livello Mid (VFX) - DevQuest"
+}
+],
 "last_digest": 1796845704
 }
