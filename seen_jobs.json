@@ -6260,6 +6260,7 @@
 "https://gamejobs.co/AI-Engineer-Intern-Project-Talking-Toy-at-Gameloft-3225": "2026-12-09",
 "https://gamejobs.co/AI-Game-Designer-at-Vira-Games": "2026-12-04",
 "https://gamejobs.co/Account-Executive-at-Aristocrat-1377": "2026-12-08",
+"https://gamejobs.co/Accountant-at-Aristocrat-3888": "2026-12-09",
 "https://gamejobs.co/Accounting-Financial-Specialist-at-Aristocrat": "2026-12-05",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Administrateur-syst%c3%a8me-linux-F-H-X-at-Ubisoft": "2026-12-04",
@@ -6275,6 +6276,7 @@
 "https://gamejobs.co/Associate-Backend-Engineer-at-Rushdown-Studios": "2026-12-07",
 "https://gamejobs.co/Associate-Creative-Producer-Digital-Licensing-Mobile-Gaming-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
+"https://gamejobs.co/Associate-Games-Designer-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Associate-Technical-Product-Owner-at-Aristocrat-3577": "2026-12-08",
 "https://gamejobs.co/Audio-Director-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Audio-Engineer-Part-Time-On-Call-Los-Angeles-at-Side": "2026-12-08",
@@ -6345,6 +6347,7 @@
 "https://gamejobs.co/Facilities-Procurement-Specialist-at-Side": "2026-12-03",
 "https://gamejobs.co/Faculty-Sportscasting-Course-Director-at-Full-Sail-University": "2026-12-08",
 "https://gamejobs.co/Faculty-User-Experience-Course-Director-at-Full-Sail-University": "2026-12-05",
+"https://gamejobs.co/Field-Engineering-Supervisor-at-Aristocrat-7411": "2026-12-09",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-4235": "2026-12-03",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/Financial-Reporting-Accountant-UK-France-at-Side": "2026-12-05",
@@ -6407,6 +6410,7 @@
 "https://gamejobs.co/Manager-ITSM-at-Take-Two-Interactive": "2026-12-07",
 "https://gamejobs.co/Manager-Sr-Manager-Partnerships-Japan-at-Xsolla": "2026-12-04",
 "https://gamejobs.co/Manager-Test-at-2K": "2026-12-04",
+"https://gamejobs.co/Manufacturing-Engineer-at-Aristocrat-1742": "2026-12-09",
 "https://gamejobs.co/Marketing-BI-Developer-at-SciPlay-3463": "2026-12-03",
 "https://gamejobs.co/Marketing-Coordinator-at-GungHo-Online-Entertainment-5208": "2026-12-08",
 "https://gamejobs.co/Marketing-Creative-Director-III-at-Riot-Games": "2026-12-03",
@@ -6554,6 +6558,8 @@
 "https://gamejobs.co/Senior-Software-Engineer-IAM-at-Roblox": "2026-12-03",
 "https://gamejobs.co/Senior-Software-Engineer-Publishing-Platform-Payments-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Software-Engineer-Rust-C-at-Sony-Playstation-7067": "2026-12-08",
+"https://gamejobs.co/Senior-Software-Engineer-at-Aristocrat-3713": "2026-12-09",
+"https://gamejobs.co/Senior-Tax-Analyst-Transfer-Pricing-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Senior-Technical-3D-Designer-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Senior-Technical-Artist-at-LightSpeed-Studios-2853": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Artist-at-Lucid-Games-4133": "2026-12-03",
@@ -9245,6 +9251,13 @@
 "aresinteractive|visualandmotiondesignermarketingdesignercontract": [
 "DevQuest",
 "2026-12-03"
+],
+"aristocrat|associategamesdesigner": [
+"GameJobs.co",
+"2026-12-09",
+[
+"reno"
+]
 ],
 "aristocrat|associatetechnicalproductowner": [
 "GameJobs.co",
