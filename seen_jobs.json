@@ -194,7 +194,10 @@
 "30034": "2026-12-03",
 "30037": "2026-12-03",
 "30039": "2026-12-03",
+"30041": "2026-12-09",
+"30046": "2026-12-09",
 "30049": "2026-12-07",
+"30050": "2026-12-09",
 "30053": "2026-12-07",
 "30054": "2026-12-07",
 "30056": "2026-12-08",
@@ -16460,6 +16463,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"lofigames|environmentartistterrainspecialist": [
+"ArtStation Jobs",
+"2026-12-09",
+[
+"bristol",
+"eng"
+]
+],
 "longduegames|narrativewriter": [
 "DevQuest",
 "2026-12-03"
@@ -29569,21 +29580,6 @@
 "GrackleHQ": 1796772758,
 "Remote OK": 1796773616
 },
-"pending": [
-{
-"title": "QA Analyst",
-"company": "MobilityWare",
-"location": "Irvine, Ca",
-"url": "https://devquest.gg/job/gh-mobilityware-8460899",
-"why": "livello Mid (Unity) - DevQuest"
-},
-{
-"title": "Designer, Unreal (Gameplay / Level)",
-"company": "Devoted Studios",
-"location": "Montreal, Quebec, Canada",
-"url": "https://devquest.gg/job/wk-devoted-studios-1-452D9DB0AA",
-"why": "livello Mid (Unreal) - DevQuest"
-}
-],
-"last_digest": 1796771026
+"pending": [],
+"last_digest": 1796774623
 }
