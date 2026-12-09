@@ -6378,6 +6378,7 @@
 "https://gamejobs.co/Communications-Expert-at-Outfit7": "2026-12-03",
 "https://gamejobs.co/Community-Experience-CXT-Tech-Support-CONTRACT-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Community-Hub-Product-Lead-Community-Tech-at-Supercell": "2026-12-03",
+"https://gamejobs.co/Community-Manager-at-Raw-Fury-8884": "2026-12-09",
 "https://gamejobs.co/Compliance-Tester-at-Sony-Playstation-5772": "2026-12-04",
 "https://gamejobs.co/Concepteur-trice-de-niveau-technique-Technical-Level-Designer-at-People-Can-Fly-4201": "2026-12-04",
 "https://gamejobs.co/Concepteur-trice-de-voix-Far-Cry-at-Ubisoft": "2026-12-08",
@@ -6418,6 +6419,7 @@
 "https://gamejobs.co/Director-Marketing-Creative-Direction-Unpublished-R-D-Product-at-Riot-Games-8021": "2026-12-03",
 "https://gamejobs.co/Director-Strategy-Operations-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Director-Technology-Sourcing-at-Sony-Playstation": "2026-12-03",
+"https://gamejobs.co/Electrical-Engineer-at-Hasbro": "2026-12-09",
 "https://gamejobs.co/Embedded-QA-at-Gameloft-2853": "2026-12-07",
 "https://gamejobs.co/Employee-Relations-Partner-at-Sony-Playstation-7757": "2026-12-07",
 "https://gamejobs.co/Engine-Programmer-at-Larian-Studios-9653": "2026-12-04",
@@ -6439,6 +6441,7 @@
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-4235": "2026-12-03",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/Financial-Reporting-Accountant-UK-France-at-Side": "2026-12-05",
+"https://gamejobs.co/Forward-Deployed-Marketer-Embodied-AI-at-Niantic": "2026-12-09",
 "https://gamejobs.co/Freelance-Flame-Los-Angeles-at-Framestore-VR-Studio": "2026-12-03",
 "https://gamejobs.co/Freelance-Translators-Onsite-Temp-project-2027-EN-into-ES-FR-DE-IT-NL-PL-RU-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Full-Stack-Developer-PHP-Unity-gaming-experience-Game-of-Thrones-Slots-at-Zynga": "2026-12-09",
@@ -6711,6 +6714,7 @@
 "https://gamejobs.co/Software-Engineer-I-Ads-at-Twitch": "2026-12-04",
 "https://gamejobs.co/Software-Engineer-Systems-at-Kabam": "2026-12-03",
 "https://gamejobs.co/Software-QA-Tester-with-Basic-Programming-experience-at-Side-1248": "2026-12-04",
+"https://gamejobs.co/Solutions-Engineer-Embodied-AI-at-Niantic": "2026-12-09",
 "https://gamejobs.co/Sp%c3%a9cialiste-Fiabilit%c3%a9-outils-et-infrastructures-TGQF-at-Ubisoft-8028": "2026-12-08",
 "https://gamejobs.co/Sp%c3%a9cialiste-en-fiabilit%c3%a9-des-sites-et-en-s%c3%a9curit%c3%a9-at-Ubisoft-5374": "2026-12-09",
 "https://gamejobs.co/Sp%c3%a9cialiste-s%c3%a9curit%c3%a9-at-Ubisoft-6697": "2026-12-09",
@@ -6733,6 +6737,7 @@
 "https://gamejobs.co/Student-TA-ART-2050-C-Visual-Development-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-ART-251-Character-Design-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-DES-220-System-Design-I-Vanover-S27-at-Digipen": "2026-12-07",
+"https://gamejobs.co/Student-TA-GAM-120-Cecci-S27-at-Digipen": "2026-12-09",
 "https://gamejobs.co/Student-TA-MAT-140-Young-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-MAT-250-Hanson-S27-at-Digipen": "2026-12-08",
 "https://gamejobs.co/Student-TA-MUS-331-Advanced-Composition-II-Dixon-S27-at-Digipen": "2026-12-03",
@@ -17826,6 +17831,14 @@
 "nex|workplaceexperiencespecialist12monthfixedtermcontract": [
 "DevQuest",
 "2026-12-03"
+],
+"niantic|solutionsengineerembodiedai": [
+"GameJobs.co",
+"2026-12-09",
+[
+"francisco",
+"san"
+]
 ],
 "nintendoofeuropese|associatedesigncoordinatormfd": [
 "Games-Career",
@@ -29843,8 +29856,8 @@
 "last_run": {
 "DevQuest": 1796844665,
 "GrackleHQ": 1796843779,
-"Remote OK": 1796842008
+"Remote OK": 1796845632
 },
 "pending": [],
-"last_digest": 1796837651
+"last_digest": 1796845704
 }
