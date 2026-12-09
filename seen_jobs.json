@@ -7019,6 +7019,7 @@
 "https://ingamejob.com/en/job/unreal-developer-6": "2026-12-03",
 "https://ingamejob.com/en/job/user-acquisition-manager-107": "2026-12-07",
 "https://ingamejob.com/en/job/user-acquisition-manager-122": "2026-12-03",
+"https://ingamejob.com/en/job/uxui-designer-40": "2026-12-09",
 "https://ingamejob.com/en/job/vfx-artist-105": "2026-12-03",
 "https://ingamejob.com/en/job/vfx-artist-unreal-engine": "2026-12-03",
 "https://ingamejob.com/en/job/vice-president-of-product": "2026-12-03"
@@ -29695,14 +29696,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796826665,
-"GrackleHQ": 1796825775,
-"Remote OK": 1796824029
+"GrackleHQ": 1796827576,
+"Remote OK": 1796827746
 },
 "pending": [],
 "last_digest": 1796774623
