@@ -1752,6 +1752,7 @@
 "gh-highdive-5273976007": "2026-12-03",
 "gh-highdive-5287493007": "2026-12-03",
 "gh-highdive-5294638007": "2026-12-03",
+"gh-highdive-5300405007": "2026-12-09",
 "gh-highdive-5300532007": "2026-12-03",
 "gh-housemarque-5528948004": "2026-12-03",
 "gh-housemarque-5833135004": "2026-12-03",
@@ -2168,6 +2169,7 @@
 "gh-riotgames-8334513": "2026-12-03",
 "gh-riotgames-8335850": "2026-12-03",
 "gh-riotgames-8338268": "2026-12-03",
+"gh-riotgames-8348367": "2026-12-09",
 "gh-riotgames-8348369": "2026-12-03",
 "gh-riotgames-8348724": "2026-12-03",
 "gh-riotgames-8351148": "2026-12-03",
@@ -4967,6 +4969,7 @@
 "sr-CDPROJEKTRED-744000166224529": "2026-12-09",
 "sr-CDPROJEKTRED-744000166227669": "2026-12-09",
 "sr-CDPROJEKTRED-744000166231054": "2026-12-09",
+"sr-CDPROJEKTRED-744000166245144": "2026-12-09",
 "sr-DONTNOD-743999960623744": "2026-12-03",
 "sr-DONTNOD-744000056999405": "2026-12-03",
 "sr-DONTNOD-744000056999494": "2026-12-03",
@@ -5330,6 +5333,8 @@
 "sr-Ubisoft2-744000166046629": "2026-12-08",
 "sr-Ubisoft2-744000166073299": "2026-12-08",
 "sr-Ubisoft2-744000166217974": "2026-12-09",
+"sr-Ubisoft2-744000166246339": "2026-12-09",
+"sr-Ubisoft2-744000166246754": "2026-12-09",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -5982,6 +5987,7 @@
 "wk-rebellion-131683F142": "2026-12-03",
 "wk-rebellion-16E47C04EE": "2026-12-03",
 "wk-rebellion-211E332232": "2026-12-03",
+"wk-rebellion-21A746E658": "2026-12-09",
 "wk-rebellion-336E965FE5": "2026-12-03",
 "wk-rebellion-449E2573F0": "2026-12-03",
 "wk-rebellion-510668DF1F": "2026-12-03",
@@ -25881,6 +25887,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"ubisoftreflections|associatemanagercommunityteam": [
+"DevQuest",
+"2026-12-09",
+[
+"newcastle"
+]
+],
 "ubisoftreflections|problemmanagementspecialist": [
 "DevQuest",
 "2026-12-03"
@@ -29712,7 +29725,7 @@
 }
 },
 "last_run": {
-"DevQuest": 1796826665,
+"DevQuest": 1796830268,
 "GrackleHQ": 1796829376,
 "Remote OK": 1796827746
 },
