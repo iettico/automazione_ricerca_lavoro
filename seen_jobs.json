@@ -4408,6 +4408,7 @@
 "moka-seasungames-e4237146-5381-47ab-bff0-7e09bb563d0a": "2026-12-03",
 "moka-seasungames-e65a1ea5-1ca6-44ce-aa60-30bf042bb79d": "2026-12-03",
 "moka-seasungames-f4543746-1fdf-45ba-aafe-5791b15f5453": "2026-12-03",
+"mscareers-1970393557021741": "2026-12-09",
 "mscareers-1970393557041533": "2026-12-03",
 "mscareers-1970393557041535": "2026-12-03",
 "mscareers-1970393557048157": "2026-12-04",
@@ -6299,6 +6300,7 @@
 "https://gamejobs.co/Character-Animator-w-m-d-at-Weltenbauer": "2026-12-07",
 "https://gamejobs.co/Character-Artist-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
 "https://gamejobs.co/Character-Concept-Artist-Ember-at-Supercell": "2026-12-09",
+"https://gamejobs.co/Character-Concept-Artist-Unannounced-Game-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Chinese-English-Customer-Support-Agent-Gaming-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Client-Partner-Business-Development-Analyst-or-Sr-Analyst-at-AppLovin": "2026-12-08",
 "https://gamejobs.co/Client-Partner-Sales-Media-Video-Solutions-at-Roblox-4702": "2026-12-04",
@@ -6495,6 +6497,7 @@
 "https://gamejobs.co/Senior-Android-Engineer-at-Side-5136": "2026-12-08",
 "https://gamejobs.co/Senior-Animator-Cinematics-Facial-CONTRACT-at-Insomniac-Games": "2026-12-04",
 "https://gamejobs.co/Senior-Animator-Ember-at-Supercell": "2026-12-09",
+"https://gamejobs.co/Senior-Animator-Unannounced-Game-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Senior-Associate-Assistant-Manager-Product-Management-at-Garena-5422": "2026-12-07",
 "https://gamejobs.co/Senior-Automation-Engineer-Device-Farms-at-Supercell": "2026-12-07",
 "https://gamejobs.co/Senior-Back-End-Engineer-NET-at-Innovecs-Games": "2026-12-03",
@@ -6539,11 +6542,13 @@
 "https://gamejobs.co/Senior-Merchandise-Manager-at-Jagex": "2026-12-04",
 "https://gamejobs.co/Senior-Mission-Designer-STARCRAFT-at-Blizzard-Entertainment": "2026-12-07",
 "https://gamejobs.co/Senior-Narrative-Designer-Ember-at-Supercell": "2026-12-09",
+"https://gamejobs.co/Senior-Narrative-Designer-Unannounced-Game-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Senior-Network-Engineer-AI-Infra-at-Roblox": "2026-12-07",
 "https://gamejobs.co/Senior-Network-Engineer-Backbone-Edge-Network-at-Roblox": "2026-12-06",
 "https://gamejobs.co/Senior-Network-Engineer-Backbone-Edge-Network-at-Roblox-125": "2026-12-06",
 "https://gamejobs.co/Senior-Network-Engineer-at-Kabam": "2026-12-03",
 "https://gamejobs.co/Senior-Performance-Manager-Unity-Ads-at-Unity": "2026-12-04",
+"https://gamejobs.co/Senior-Power-BI-Developer-at-CD-Projekt": "2026-12-09",
 "https://gamejobs.co/Senior-Previz-Artist-at-CD-Projekt-4127": "2026-12-08",
 "https://gamejobs.co/Senior-Principal-AI-Platform-Engineer-Foundation-AI-at-Roblox": "2026-12-07",
 "https://gamejobs.co/Senior-Privacy-Compliance-Operations-Specialist-at-Lucky-VR": "2026-12-03",
@@ -6573,6 +6578,7 @@
 "https://gamejobs.co/Senior-Software-Engineer-Publishing-Platform-Payments-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Software-Engineer-Rust-C-at-Sony-Playstation-7067": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-at-Aristocrat-3713": "2026-12-09",
+"https://gamejobs.co/Senior-Software-Engineer-at-LAI-Games": "2026-12-09",
 "https://gamejobs.co/Senior-Tax-Analyst-Transfer-Pricing-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Senior-Technical-3D-Designer-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Senior-Technical-Artist-at-LightSpeed-Studios-2853": "2026-12-04",
@@ -6585,6 +6591,8 @@
 "https://gamejobs.co/Senior-Technical-Support-Specialist-Store-Systems-at-Sandbox-VR": "2026-12-08",
 "https://gamejobs.co/Senior-UI-Arist-at-CD-Projekt": "2026-12-07",
 "https://gamejobs.co/Senior-User-Experience-Designer-Unpublished-R-D-Product-at-Riot-Games-8325": "2026-12-08",
+"https://gamejobs.co/Senior-VFX-Artist-at-Keywords-Studios-2963": "2026-12-09",
+"https://gamejobs.co/Senior-VFX-Artist-at-Keywords-Studios-833": "2026-12-09",
 "https://gamejobs.co/Senior-Web-Engineer-at-Side": "2026-12-07",
 "https://gamejobs.co/Senior-Workplace-Coordinator-at-Rockstar-7187": "2026-12-08",
 "https://gamejobs.co/Senior-World-Designer-at-Madfinger-Games": "2026-12-03",
@@ -29637,10 +29645,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1796808669,
-"GrackleHQ": 1796809582,
+"DevQuest": 1796812267,
+"GrackleHQ": 1796812332,
 "Remote OK": 1796809629
 },
 "pending": [],
