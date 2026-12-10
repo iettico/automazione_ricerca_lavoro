@@ -29945,16 +29945,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796877068,
 "GrackleHQ": 1796877130,
-"Remote OK": 1796874420
+"Remote OK": 1796878017
 },
 "pending": [],
 "last_digest": 1796868337
