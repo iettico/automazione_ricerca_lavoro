@@ -2716,6 +2716,7 @@
 "gh-scopely-5494711008": "2026-12-09",
 "gh-scopely-5494713008": "2026-12-03",
 "gh-scopely-5494828008": "2026-12-07",
+"gh-scopely-5495176008": "2026-12-10",
 "gh-scopely-5495361008": "2026-12-03",
 "gh-scopely-5495367008": "2026-12-03",
 "gh-scopely-5495387008": "2026-12-03",
@@ -4347,6 +4348,7 @@
 "lever-xsolla-e0947a37-15e7-493f-917d-d1d8358ac6c3": "2026-12-03",
 "lever-xsolla-e0cee92b-d327-4f37-a148-310de5a35350": "2026-12-03",
 "lever-xsolla-e19028e0-787b-4d98-8d05-d2d4293351d5": "2026-12-03",
+"lever-xsolla-e1904eb5-af87-4150-b929-b154143a906c": "2026-12-10",
 "lever-xsolla-e1df010e-ee4f-42dc-b1ab-07b1cfe7e180": "2026-12-03",
 "lever-xsolla-e2339928-2061-414f-9a9b-b14c5c84385f": "2026-12-03",
 "lever-xsolla-e4a4a1a0-1411-44a2-9457-0460348a89dd": "2026-12-03",
@@ -29954,10 +29956,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1796880667,
-"GrackleHQ": 1796881575,
+"DevQuest": 1796884272,
+"GrackleHQ": 1796884335,
 "Remote OK": 1796881633
 },
 "pending": [],
