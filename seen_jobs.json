@@ -3239,6 +3239,7 @@
 "gh-zyngacareers-6272489004": "2026-12-03",
 "gh-zyngacareers-6279730004": "2026-12-09",
 "gh-zyngacareers-6281605004": "2026-12-07",
+"gh-zyngaearlycareers-6226383004": "2026-12-10",
 "gh-zyngaearlycareers-6255119004": "2026-12-03",
 "gh-zyngaearlycareers-6255459004": "2026-12-03",
 "gh-zyngaearlycareers-6255460004": "2026-12-03",
@@ -6615,6 +6616,7 @@
 "https://gamejobs.co/REMOTE-Social-Media-Content-Manager-at-CrazyGames": "2026-12-09",
 "https://gamejobs.co/RTS-Game-Designer-at-The-Artistocrats": "2026-12-03",
 "https://gamejobs.co/RealityKit-OS-Integration-Platform-Rendering-Software-Engineer-Vision-Products-Software-at-Apple": "2026-12-03",
+"https://gamejobs.co/Regional-Director-People-Partnering-EMEA-at-Aristocrat": "2026-12-10",
 "https://gamejobs.co/Research-Engineer-Rendering-Graphics-at-Sony-Playstation": "2026-12-09",
 "https://gamejobs.co/Responsable-n%c3%a9gociations-collectives-H-F-NB-at-Ubisoft-1257": "2026-12-09",
 "https://gamejobs.co/Retail-Development-Manager-Contract-at-Hasbro": "2026-12-07",
@@ -6695,6 +6697,7 @@
 "https://gamejobs.co/Senior-Previz-Artist-at-CD-Projekt-4127": "2026-12-08",
 "https://gamejobs.co/Senior-Principal-AI-Platform-Engineer-Foundation-AI-at-Roblox": "2026-12-07",
 "https://gamejobs.co/Senior-Principal-Concept-Artist-at-Rebel-Wolves": "2026-12-09",
+"https://gamejobs.co/Senior-Principal-Loyalty-Rewards-Program-at-Aristocrat": "2026-12-10",
 "https://gamejobs.co/Senior-Privacy-Compliance-Operations-Specialist-at-Lucky-VR": "2026-12-03",
 "https://gamejobs.co/Senior-Producer-Central-Production-Services-at-Absurd-Ventures": "2026-12-03",
 "https://gamejobs.co/Senior-Producer-Interactive-Experiences-at-X-Studios": "2026-12-08",
@@ -6729,6 +6732,7 @@
 "https://gamejobs.co/Senior-Software-Engineer-Rust-C-at-Sony-Playstation-7067": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-at-Aristocrat-3713": "2026-12-09",
 "https://gamejobs.co/Senior-Software-Engineer-at-LAI-Games": "2026-12-09",
+"https://gamejobs.co/Senior-Systems-Engineer-at-Aristocrat-7101": "2026-12-10",
 "https://gamejobs.co/Senior-Tax-Analyst-Transfer-Pricing-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Senior-Technical-3D-Designer-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Senior-Technical-Artist-at-LightSpeed-Studios-2853": "2026-12-04",
@@ -6736,6 +6740,7 @@
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely-8997": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Program-Manager-AGS-Central-Tech-at-Amazon": "2026-12-03",
+"https://gamejobs.co/Senior-Technical-Program-Manager-at-Aristocrat": "2026-12-10",
 "https://gamejobs.co/Senior-Technical-Recruiter-at-Roblox-6824": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Support-Engineer-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Senior-Technical-Support-Specialist-Store-Systems-at-Sandbox-VR": "2026-12-08",
@@ -6747,6 +6752,8 @@
 "https://gamejobs.co/Senior-Workday-Engineer-at-Roblox-5459": "2026-12-09",
 "https://gamejobs.co/Senior-Workplace-Coordinator-at-Rockstar-7187": "2026-12-08",
 "https://gamejobs.co/Senior-World-Designer-at-Madfinger-Games": "2026-12-03",
+"https://gamejobs.co/Service-Operations-Engineer-at-Aristocrat-8150": "2026-12-10",
+"https://gamejobs.co/Service-Operations-Engineer-at-Aristocrat-9812": "2026-12-10",
 "https://gamejobs.co/Site-Reliability-Engineer-II-at-Sony-Playstation-3037": "2026-12-07",
 "https://gamejobs.co/Slot-Game-Designer-at-Stepico-Games": "2026-12-04",
 "https://gamejobs.co/Social-Community-Manager-at-Zynga-9674": "2026-12-04",
@@ -29826,6 +29833,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"zynga|mathematicianintern": [
+"DevQuest",
+"2026-12-10",
+[
+"bengaluru"
+]
+],
 "zynga|principalgameartistgramgames": [
 "DevQuest",
 "2026-12-03"
@@ -29976,9 +29990,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796884272,
-"GrackleHQ": 1796886972,
-"Remote OK": 1796885228
+"DevQuest": 1796888748,
+"GrackleHQ": 1796888817,
+"Remote OK": 1796888861
 },
 "pending": [],
 "last_digest": 1796868337
