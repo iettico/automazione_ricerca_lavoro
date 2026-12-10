@@ -491,6 +491,7 @@
 "ashby-thatgamecompany-e452d895-1efa-4d8f-b7b7-b60d1f73c4a6": "2026-12-03",
 "ashby-thatgamecompany-ea25d496-8b12-4dbd-9be4-daa4abdd12d8": "2026-12-03",
 "ashby-thatgamecompany-ea5b0730-cb40-4e87-a0dd-f9d43f96ec3f": "2026-12-03",
+"ashby-thatgamecompany-f961c284-8866-4f98-8c1b-61964c0f6e6e": "2026-12-10",
 "ashby-thatgamecompany-fe8d60f0-d85a-452f-8bfa-bbf14a849469": "2026-12-03",
 "ashby-thatgamecompany-ff5cd7cb-ed3e-4741-b863-d34b194333cd": "2026-12-03",
 "ashby-voldex-2c906f19-b928-4d5f-b7e6-2042270368bd": "2026-12-03",
@@ -1125,6 +1126,7 @@
 "cygames-0000091": "2026-12-03",
 "cygames-0000099": "2026-12-03",
 "cygames-0000106": "2026-12-03",
+"cygames-0000107": "2026-12-10",
 "cygames-0000108": "2026-12-03",
 "cygames-0000109": "2026-12-03",
 "cygames-0000112": "2026-12-03",
@@ -4050,6 +4052,7 @@
 "lever-kwalee-eb282339-71f0-4317-9922-9c9fcdf908e8": "2026-12-03",
 "lever-kwalee-f45a1e78-68b8-4e32-aa34-e475b081e82f": "2026-12-03",
 "lever-kwalee-f6861723-d42c-4676-8cae-7367be150513": "2026-12-03",
+"lever-kwalee-f82367ea-8f65-4792-89ea-ca4e2973574e": "2026-12-10",
 "lever-kwalee-fc5b8fb9-c4d3-49cc-b6f3-661972d80cfb": "2026-12-03",
 "lever-larian-04cb183c-c7a0-42a5-93f9-8782b9b198a9": "2026-12-03",
 "lever-larian-09bd74d9-6abc-44cf-af96-7236b7fc64ee": "2026-12-03",
@@ -4842,6 +4845,7 @@
 "segac-sports-interactive-senior-software-engineer-match-ai-simulation": "2026-12-03",
 "segac-sports-interactive-senior-uiux-designer": "2026-12-03",
 "segac-sports-interactive-uiux-designer": "2026-12-03",
+"segac-two-point-studios-senior-artist": "2026-12-10",
 "sg-2930": "2026-12-03",
 "sg-3185": "2026-12-03",
 "sg-3186": "2026-12-03",
@@ -5016,6 +5020,7 @@
 "sr-CDPROJEKTRED-744000166227669": "2026-12-09",
 "sr-CDPROJEKTRED-744000166231054": "2026-12-09",
 "sr-CDPROJEKTRED-744000166245144": "2026-12-09",
+"sr-CDPROJEKTRED-744000166408689": "2026-12-10",
 "sr-DONTNOD-743999960623744": "2026-12-03",
 "sr-DONTNOD-744000056999405": "2026-12-03",
 "sr-DONTNOD-744000056999494": "2026-12-03",
@@ -5746,6 +5751,7 @@
 "wd-sega-JR100232": "2026-12-03",
 "wd-sega-JR100234": "2026-12-03",
 "wd-sega-JR100235": "2026-12-03",
+"wd-sega-JR100237": "2026-12-10",
 "wd-unity-JOBREQ-2514972": "2026-12-03",
 "wd-unity-JOBREQ-2515085": "2026-12-03",
 "wd-unity-JOBREQ-2615595": "2026-12-03",
@@ -30026,9 +30032,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1796895950,
+"DevQuest": 1796899562,
 "GrackleHQ": 1796898686,
-"Remote OK": 1796896188
+"Remote OK": 1796899669
 },
 "pending": [],
 "last_digest": 1796868337
