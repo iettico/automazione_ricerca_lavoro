@@ -6418,6 +6418,7 @@
 "https://gamejobs.co/Account-Executive-at-Aristocrat-1377": "2026-12-08",
 "https://gamejobs.co/Accountant-at-Aristocrat-3888": "2026-12-09",
 "https://gamejobs.co/Accounting-Financial-Specialist-at-Aristocrat": "2026-12-05",
+"https://gamejobs.co/Activision-2027-Summer-Internships-Tech-Animation-at-Activision": "2026-12-10",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Administrateur-syst%c3%a8me-linux-F-H-X-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
@@ -9285,6 +9286,14 @@
 "activisionhq|seniorlightingartistravenmiddletonwi": [
 "DevQuest",
 "2026-12-03"
+],
+"activision|activision2027summerinternshipstechanimation": [
+"GameJobs.co",
+"2026-12-10",
+[
+"hills",
+"woodland"
+]
 ],
 "advantstudio|artistgeneralist3d": [
 "InGame Job",
@@ -30231,5 +30240,5 @@
 "Remote OK": 1796939385
 },
 "pending": [],
-"last_digest": 1796934949
+"last_digest": 1796940225
 }
