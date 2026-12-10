@@ -4460,6 +4460,7 @@
 "mscareers-1970393557041535": "2026-12-03",
 "mscareers-1970393557048157": "2026-12-04",
 "mscareers-1970393557113747": "2026-12-04",
+"mscareers-1970393557114622": "2026-12-10",
 "nc-154": "2026-12-03",
 "nc-1900": "2026-12-03",
 "nc-2899": "2026-12-03",
@@ -7062,7 +7063,30 @@
 "https://gracklehq.com/rd/385703": "2026-12-09",
 "https://gracklehq.com/rd/385704": "2026-12-09",
 "https://gracklehq.com/rd/385705": "2026-12-09",
-"https://gracklehq.com/rd/385706": "2026-12-09"
+"https://gracklehq.com/rd/385706": "2026-12-09",
+"https://gracklehq.com/rd/385707": "2026-12-10",
+"https://gracklehq.com/rd/385708": "2026-12-10",
+"https://gracklehq.com/rd/385709": "2026-12-10",
+"https://gracklehq.com/rd/385710": "2026-12-10",
+"https://gracklehq.com/rd/385711": "2026-12-10",
+"https://gracklehq.com/rd/385712": "2026-12-10",
+"https://gracklehq.com/rd/385713": "2026-12-10",
+"https://gracklehq.com/rd/385714": "2026-12-10",
+"https://gracklehq.com/rd/385715": "2026-12-10",
+"https://gracklehq.com/rd/385716": "2026-12-10",
+"https://gracklehq.com/rd/385717": "2026-12-10",
+"https://gracklehq.com/rd/385718": "2026-12-10",
+"https://gracklehq.com/rd/385719": "2026-12-10",
+"https://gracklehq.com/rd/385720": "2026-12-10",
+"https://gracklehq.com/rd/385721": "2026-12-10",
+"https://gracklehq.com/rd/385722": "2026-12-10",
+"https://gracklehq.com/rd/385723": "2026-12-10",
+"https://gracklehq.com/rd/385724": "2026-12-10",
+"https://gracklehq.com/rd/385725": "2026-12-10",
+"https://gracklehq.com/rd/385726": "2026-12-10",
+"https://gracklehq.com/rd/385727": "2026-12-10",
+"https://gracklehq.com/rd/385728": "2026-12-10",
+"https://gracklehq.com/rd/385729": "2026-12-10"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-03",
@@ -29919,15 +29943,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 8,
-"alerted": true
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1796866270,
-"GrackleHQ": 1796868099,
+"DevQuest": 1796869868,
+"GrackleHQ": 1796869935,
 "Remote OK": 1796867224
 },
 "pending": [],
