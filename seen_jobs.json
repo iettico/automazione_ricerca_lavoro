@@ -935,6 +935,8 @@
 "av-ea-216860": "2026-12-07",
 "av-ea-216865": "2026-12-07",
 "av-ea-216877": "2026-12-03",
+"av-ea-216922": "2026-12-10",
+"av-ea-216923": "2026-12-10",
 "av-ea-216924": "2026-12-08",
 "av-ea-216927": "2026-12-04",
 "av-ea-216928": "2026-12-09",
@@ -944,6 +946,7 @@
 "av-ea-216934": "2026-12-08",
 "av-ea-216955": "2026-12-08",
 "av-ea-216962": "2026-12-08",
+"av-ea-216963": "2026-12-10",
 "av-ea-216964": "2026-12-08",
 "av-ea-216971": "2026-12-09",
 "az-amazon-10432891": "2026-12-03",
@@ -2247,6 +2250,7 @@
 "gh-riotgames-8415160": "2026-12-03",
 "gh-riotgames-8415169": "2026-12-03",
 "gh-riotgames-8416254": "2026-12-08",
+"gh-riotgames-8438885": "2026-12-10",
 "gh-riotgames-8440473": "2026-12-04",
 "gh-riotgames-8469680": "2026-12-10",
 "gh-roblox-7309267": "2026-12-03",
@@ -5391,6 +5395,8 @@
 "sr-Ubisoft2-744000166266279": "2026-12-09",
 "sr-Ubisoft2-744000166296139": "2026-12-09",
 "sr-Ubisoft2-744000166296729": "2026-12-09",
+"sr-Ubisoft2-744000166392699": "2026-12-10",
+"sr-Ubisoft2-744000166397616": "2026-12-10",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -7193,6 +7199,7 @@
 "https://ingamejob.com/en/job/seniormiddle-3d-modeler-unity": "2026-12-03",
 "https://ingamejob.com/en/job/smm-manager-24": "2026-12-03",
 "https://ingamejob.com/en/job/software-tester-ubisoft-connect": "2026-12-03",
+"https://ingamejob.com/en/job/stereoscopic-vr-video-editor-medical-remote": "2026-12-10",
 "https://ingamejob.com/en/job/streamer-gaming-content-creator": "2026-12-03",
 "https://ingamejob.com/en/job/sublead-level-artist": "2026-12-03",
 "https://ingamejob.com/en/job/traffic-monitoring-specialist": "2026-12-03",
@@ -30011,14 +30018,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1796892353,
-"GrackleHQ": 1796893305,
-"Remote OK": 1796892472
+"DevQuest": 1796895950,
+"GrackleHQ": 1796896017,
+"Remote OK": 1796896188
 },
 "pending": [],
 "last_digest": 1796868337
