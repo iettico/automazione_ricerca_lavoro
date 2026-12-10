@@ -1040,6 +1040,7 @@
 "bamboo-owi-199": "2026-12-03",
 "bamboo-owi-207": "2026-12-03",
 "bamboo-owi-208": "2026-12-03",
+"bamboo-owi-209": "2026-12-10",
 "bamboo-pixeltoysltd-116": "2026-12-03",
 "bamboo-pixeltoysltd-118": "2026-12-03",
 "bamboo-pixeltoysltd-119": "2026-12-03",
@@ -2048,6 +2049,7 @@
 "gh-pokemoncareers-8210770003": "2026-12-03",
 "gh-pokemoncareers-8214343003": "2026-12-03",
 "gh-pokemoncareers-8219777003": "2026-12-03",
+"gh-pokemoncareers-8231185003": "2026-12-10",
 "gh-ravenwakegames-8381898002": "2026-12-03",
 "gh-ravenwakegames-8499516002": "2026-12-03",
 "gh-ravenwakegames-8845291002": "2026-12-03",
@@ -2255,6 +2257,7 @@
 "gh-riotgames-8394524": "2026-12-03",
 "gh-riotgames-8394772": "2026-12-03",
 "gh-riotgames-8394988": "2026-12-03",
+"gh-riotgames-8397811": "2026-12-10",
 "gh-riotgames-8398161": "2026-12-03",
 "gh-riotgames-8400949": "2026-12-03",
 "gh-riotgames-8401280": "2026-12-03",
@@ -4188,6 +4191,7 @@
 "lever-peakgames-cfaf2251-1472-4e73-b0a3-e3e88df7aa91": "2026-12-03",
 "lever-peakgames-f300e29b-bddf-493e-a64d-e72abe4d7d92": "2026-12-03",
 "lever-quanticdream-4999bf50-8009-40d7-b1e3-1b238fd040a4": "2026-12-10",
+"lever-quanticdream-5b9ef369-e3f3-4ebe-86a6-979f53ddfc4a": "2026-12-10",
 "lever-quanticdream-cc1dacb2-01b7-47c0-b827-9b9b786d1dd7": "2026-12-03",
 "lever-quanticdream-cd146889-1f17-4bfe-b306-f891792af9b2": "2026-12-09",
 "lever-rovio-2-2afbd420-9eb4-4f43-b6e1-17212c74be64": "2026-12-03",
@@ -5107,6 +5111,7 @@
 "sr-Gameloft-744000166117894": "2026-12-09",
 "sr-Gameloft-744000166452679": "2026-12-10",
 "sr-Gameloft-744000166492467": "2026-12-10",
+"sr-Gameloft-744000166548399": "2026-12-10",
 "sr-HoYoverse-743999885477621": "2026-12-03",
 "sr-HoYoverse-743999885480356": "2026-12-03",
 "sr-HoYoverse-743999885480613": "2026-12-03",
@@ -30258,9 +30263,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796942762,
-"GrackleHQ": 1796943711,
-"Remote OK": 1796942878
+"DevQuest": 1796946355,
+"GrackleHQ": 1796946430,
+"Remote OK": 1796946491
 },
 "pending": [
 {
