@@ -3262,6 +3262,7 @@
 "gh-zyngaearlycareers-6264895004": "2026-12-03",
 "gh-zyngaearlycareers-6266006004": "2026-12-03",
 "gh-zyngaearlycareers-6273135004": "2026-12-09",
+"gh-zyngaearlycareers-6275160004": "2026-12-10",
 "gh-zyngaearlycareers-6277217004": "2026-12-03",
 "hellogames-build-engineer": "2026-12-03",
 "hellogames-experienced-artist": "2026-12-03",
@@ -5406,6 +5407,7 @@
 "sr-Ubisoft2-744000166296729": "2026-12-09",
 "sr-Ubisoft2-744000166392699": "2026-12-10",
 "sr-Ubisoft2-744000166397616": "2026-12-10",
+"sr-Ubisoft2-744000166424648": "2026-12-10",
 "sr-WetaWorkshop-744000038934955": "2026-12-03",
 "sr-WetaWorkshop-744000057470185": "2026-12-03",
 "sr-frimastudio-744000089730414": "2026-12-03",
@@ -30045,7 +30047,10 @@
 ],
 "zynga|technicalartistintern": [
 "DevQuest",
-"2026-12-03"
+"2026-12-10",
+[
+"bengaluru"
+]
 ],
 "zynga|uamanagersocialpoint": [
 "DevQuest",
@@ -30067,9 +30072,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1796903159,
+"DevQuest": 1796906756,
 "GrackleHQ": 1796905894,
-"Remote OK": 1796903275
+"Remote OK": 1796906884
 },
 "pending": [],
 "last_digest": 1796903345
