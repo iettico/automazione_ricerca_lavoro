@@ -1037,6 +1037,7 @@
 "bamboo-pixeltoysltd-136": "2026-12-03",
 "bamboo-relicentertainment-43": "2026-12-03",
 "bamboo-seismicsquirrel-65": "2026-12-03",
+"bamboo-soulassembly-95": "2026-12-10",
 "bamboo-stardock-28": "2026-12-03",
 "bamboo-studiowildcard-66": "2026-12-03",
 "bamboo-studiowildcard-68": "2026-12-03",
@@ -5022,6 +5023,7 @@
 "sr-CDPROJEKTRED-744000166231054": "2026-12-09",
 "sr-CDPROJEKTRED-744000166245144": "2026-12-09",
 "sr-CDPROJEKTRED-744000166408689": "2026-12-10",
+"sr-CDPROJEKTRED-744000166423149": "2026-12-10",
 "sr-DONTNOD-743999960623744": "2026-12-03",
 "sr-DONTNOD-744000056999405": "2026-12-03",
 "sr-DONTNOD-744000056999494": "2026-12-03",
@@ -6925,6 +6927,7 @@
 "https://www.games-career.com/Joboffer/33791_Associate-Design-Specialist-mfd_Nintendo-of-Europe-SE": "2026-12-03",
 "https://www.games-career.com/Joboffer/33792_Associate-Translator-English-Dutch-mfd_Nintendo-of-Europe-SE": "2026-12-03",
 "https://www.games-career.com/Joboffer/33798_Senior-Game-Designer_InnoGames-GmbH": "2026-12-03",
+"https://www.games-career.com/Joboffer/33799_Intern-Game-Design-mfd_XYRALITY-GMBH": "2026-12-10",
 "https://www.games-career.com/Joboffer/33807_Social-Media-Intern-mfd_Artex-Software-GmbH": "2026-12-03",
 "https://www.games-career.com/Joboffer/33814_Mission-Programmer_42-Bits-Entertainment-UG-haftungsbeschrnkt--Co.-KG": "2026-12-03",
 "https://www.games-career.com/Joboffer/33815_Character-Animator--MetaHuman-Dialogue--In-Game-Animation_gameXcite-GmbH": "2026-12-03",
@@ -23683,6 +23686,15 @@
 "GrackleHQ",
 "2026-12-03"
 ],
+"soulassembly|principle3dartist": [
+"DevQuest",
+"2026-12-10",
+[
+"leamington",
+"spa",
+"warwickshire"
+]
+],
 "sperasoft|3denvironmentartist": [
 "DevQuest",
 "2026-12-03"
@@ -30045,17 +30057,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 4,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1796899562,
-"GrackleHQ": 1796900510,
-"Remote OK": 1796899669
+"DevQuest": 1796903159,
+"GrackleHQ": 1796903224,
+"Remote OK": 1796903275
 },
 "pending": [],
-"last_digest": 1796868337
+"last_digest": 1796903345
 }
