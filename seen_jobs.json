@@ -7091,7 +7091,18 @@
 "https://gracklehq.com/rd/385726": "2026-12-10",
 "https://gracklehq.com/rd/385727": "2026-12-10",
 "https://gracklehq.com/rd/385728": "2026-12-10",
-"https://gracklehq.com/rd/385729": "2026-12-10"
+"https://gracklehq.com/rd/385729": "2026-12-10",
+"https://gracklehq.com/rd/385730": "2026-12-10",
+"https://gracklehq.com/rd/385731": "2026-12-10",
+"https://gracklehq.com/rd/385732": "2026-12-10",
+"https://gracklehq.com/rd/385733": "2026-12-10",
+"https://gracklehq.com/rd/385734": "2026-12-10",
+"https://gracklehq.com/rd/385735": "2026-12-10",
+"https://gracklehq.com/rd/385736": "2026-12-10",
+"https://gracklehq.com/rd/385737": "2026-12-10",
+"https://gracklehq.com/rd/385738": "2026-12-10",
+"https://gracklehq.com/rd/385739": "2026-12-10",
+"https://gracklehq.com/rd/385740": "2026-12-10"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-03",
@@ -26519,6 +26530,13 @@
 "Ubisoft (studio)",
 "2026-12-03"
 ],
+"ubisoft|executiveproducervfxbusinessdevelopmenthybride": [
+"GrackleHQ",
+"2026-12-10",
+[
+"montreal"
+]
+],
 "ubisoft|experttechnicalartistshaderfhnbaaaproject": [
 "Ubisoft (studio)",
 "2026-12-03"
@@ -29956,15 +29974,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796884272,
-"GrackleHQ": 1796884335,
+"GrackleHQ": 1796886972,
 "Remote OK": 1796885228
 },
 "pending": [],
