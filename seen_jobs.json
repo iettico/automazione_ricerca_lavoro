@@ -6509,6 +6509,7 @@
 "https://gamejobs.co/Digital-Project-Manager-SEA-Pakistan-at-Gameloft": "2026-12-04",
 "https://gamejobs.co/Digital-Project-Manager-SEA-Pakistan-at-Gameloft-8763": "2026-12-07",
 "https://gamejobs.co/Digital-Project-Manager-at-Gameloft-9145": "2026-12-10",
+"https://gamejobs.co/Director-Application-Owner-Product-Lifecycle-Management-at-Aristocrat-8764": "2026-12-10",
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Director-Content-Operations-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Director-Global-Legal-Response-Operations-at-Discord": "2026-12-03",
@@ -30230,13 +30231,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1796939151,
-"GrackleHQ": 1796939221,
+"GrackleHQ": 1796941893,
 "Remote OK": 1796939385
 },
 "pending": [],
