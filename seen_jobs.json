@@ -6434,6 +6434,7 @@
 "https://gamejobs.co/Art-QA-Lead-at-CD-Projekt": "2026-12-10",
 "https://gamejobs.co/Artiste-3D-Mod%c3%a9lisation-organique-Organic-3D-Artist-F-H-NB-at-Quantic-Dream": "2026-12-09",
 "https://gamejobs.co/Artiste-de-Capture-Capture-Artist-at-Gameloft-2819": "2026-12-10",
+"https://gamejobs.co/Artiste-de-Capture-Capture-Artist-at-Gameloft-3167": "2026-12-10",
 "https://gamejobs.co/Artiste-technique-Principal-e-Personnages-Unreal-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Asset-Manager-at-Take-Two-Interactive": "2026-12-04",
 "https://gamejobs.co/Assistant-Manager-GIP-MD-Business-Operation-at-Square-Enix": "2026-12-08",
@@ -6571,6 +6572,7 @@
 "https://gamejobs.co/HCM-FC-Mobile-Campaign-Marketing-at-Garena": "2026-12-08",
 "https://gamejobs.co/HCM-FC-Mobile-Senior-Marketing-at-Garena": "2026-12-08",
 "https://gamejobs.co/HCM-FC-Online-Product-Specialist-at-Garena": "2026-12-09",
+"https://gamejobs.co/HR-Business-Partner-at-Quantic-Dream": "2026-12-10",
 "https://gamejobs.co/Head-of-Creative-Services-at-Story-Toys": "2026-12-08",
 "https://gamejobs.co/Head-of-Data-Driven-Insights-at-Square-Enix-4832": "2026-12-03",
 "https://gamejobs.co/Head-of-Finance-at-Shapefarm": "2026-12-08",
@@ -6588,6 +6590,7 @@
 "https://gamejobs.co/Intern-Artist-3D-Environment-Art-m-f-d-at-Envision-Entertainment": "2026-12-08",
 "https://gamejobs.co/Intern-PR-DACH-at-Nintendo": "2026-12-07",
 "https://gamejobs.co/Intern-QA-Engineer-Royal-Lounge-Casino-at-Scopely": "2026-12-08",
+"https://gamejobs.co/Internal-Auditor-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Internal-Chef-d-%c3%a9quipe-adjoint-en-AQF-FQA-Associate-Test-Lead-at-Keywords-Studios": "2026-12-03",
 "https://gamejobs.co/International-Media-Manager-North-America-at-Sony-Playstation": "2026-12-08",
 "https://gamejobs.co/Internship-Character-Animation-with-Neural-Networks-at-Apple": "2026-12-07",
@@ -6615,6 +6618,7 @@
 "https://gamejobs.co/Lead-UI-Artist-at-Cloud-Chamber": "2026-12-04",
 "https://gamejobs.co/Lead-UI-Designer-at-Scopely": "2026-12-04",
 "https://gamejobs.co/Lead-UI-Designer-at-Scopely-5157": "2026-12-04",
+"https://gamejobs.co/Lease-Project-Administrator-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Leave-Specialist-at-Hasbro": "2026-12-03",
 "https://gamejobs.co/Legal-Counsel-Contracts-Distribution-Partnerships-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Level-Designer-at-Ubisoft-2435": "2026-12-10",
@@ -6644,6 +6648,7 @@
 "https://gamejobs.co/Operations-Coordinator-at-Aristocrat": "2026-12-05",
 "https://gamejobs.co/Outreach-Events-Manager-at-Full-Sail-University": "2026-12-08",
 "https://gamejobs.co/Part-time-Community-Manager-with-Brazilian-Portuguese-Gaming-at-Keywords-Studios": "2026-12-10",
+"https://gamejobs.co/Partenaire-Ressources-Humaines-at-Quantic-Dream": "2026-12-10",
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Player-Experience-Interactions-Specialist-12-months-contract-at-Ubisoft": "2026-12-09",
@@ -6990,7 +6995,8 @@
 "744000166105761": "2026-12-09",
 "744000166117894": "2026-12-09",
 "744000166452679": "2026-12-10",
-"744000166492467": "2026-12-10"
+"744000166492467": "2026-12-10",
+"744000166548399": "2026-12-10"
 },
 "Games-Career": {
 "https://www.games-career.com/Joboffer/33757_Ausbildung-zumr-Fachinformatikerin-Anwendungsentwicklung-in-der-Spieleentwicklung-2027_InnoGames-GmbH": "2026-12-03",
@@ -14761,6 +14767,11 @@
 "hasbro|categorylicensingmanagercontract": [
 "GameJobs.co",
 "2026-12-03"
+],
+"hasbro|internalauditor": [
+"GameJobs.co",
+"2026-12-10",
+[]
 ],
 "hasbro|leavespecialist": [
 "GameJobs.co",
@@ -30238,5 +30249,5 @@
 "Remote OK": 1796942878
 },
 "pending": [],
-"last_digest": 1796940225
+"last_digest": 1796944706
 }
