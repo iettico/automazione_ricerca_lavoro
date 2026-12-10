@@ -2169,6 +2169,7 @@
 "gh-riotgames-8293709": "2026-12-03",
 "gh-riotgames-8293711": "2026-12-03",
 "gh-riotgames-8300083": "2026-12-03",
+"gh-riotgames-8302213": "2026-12-10",
 "gh-riotgames-8302215": "2026-12-03",
 "gh-riotgames-8302239": "2026-12-03",
 "gh-riotgames-8302320": "2026-12-03",
@@ -2247,6 +2248,7 @@
 "gh-riotgames-8415169": "2026-12-03",
 "gh-riotgames-8416254": "2026-12-08",
 "gh-riotgames-8440473": "2026-12-04",
+"gh-riotgames-8469680": "2026-12-10",
 "gh-roblox-7309267": "2026-12-03",
 "gh-roblox-7332473": "2026-12-03",
 "gh-roblox-7351220": "2026-12-03",
@@ -3127,6 +3129,7 @@
 "gh-tripledotstudios-5055985101": "2026-12-03",
 "gh-tripledotstudios-5056386101": "2026-12-03",
 "gh-tripledotstudios-5056412101": "2026-12-03",
+"gh-tripledotstudios-5074033101": "2026-12-10",
 "gh-turtlerockstudios-4748553005": "2026-12-03",
 "gh-turtlerockstudios-4752042005": "2026-12-03",
 "gh-turtlerockstudios-4753283005": "2026-12-03",
@@ -4174,6 +4177,7 @@
 "lever-spyke-games-5ed2a2e8-c2f3-48e7-a6b7-8de049055960": "2026-12-03",
 "lever-spyke-games-8e5d6d79-2056-4c83-9c68-4de94e2a8890": "2026-12-03",
 "lever-sunstudio-3710caec-00bf-4a8b-acbc-d1511c300421": "2026-12-07",
+"lever-sunstudio-457d7b10-16c6-4e51-b893-3a6cbae3a930": "2026-12-10",
 "lever-sunstudio-4cc072a0-4b62-4c2e-8d23-ed23e85e3dba": "2026-12-03",
 "lever-sunstudio-7c8e4f56-86ea-40ee-8d84-4813160c0d39": "2026-12-03",
 "lever-sunstudio-7ecbca6f-dd02-4b55-901d-cc44bbbed073": "2026-12-03",
@@ -4907,6 +4911,7 @@
 "sg-6309": "2026-12-07",
 "sg-6310": "2026-12-08",
 "sg-6311": "2026-12-08",
+"sg-6314": "2026-12-10",
 "shiftup-1043nrw": "2026-12-03",
 "shiftup-13r2oyh": "2026-12-03",
 "shiftup-1684ud2": "2026-12-03",
@@ -7666,6 +7671,7 @@
 "8415160": "2026-12-03",
 "8415169": "2026-12-03",
 "8416254": "2026-12-08",
+"8438885": "2026-12-10",
 "8440473": "2026-12-04",
 "8469680": "2026-12-10"
 },
@@ -25149,6 +25155,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"tripledotstudios|juniorleveldesigner": [
+"DevQuest",
+"2026-12-10",
+[
+"jakarta"
+]
+],
 "tripledotstudios|leadadmonetizationmanager": [
 "DevQuest",
 "2026-12-03"
@@ -29997,9 +30010,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796888748,
+"DevQuest": 1796892353,
 "GrackleHQ": 1796891495,
-"Remote OK": 1796888861
+"Remote OK": 1796892472
 },
 "pending": [],
 "last_digest": 1796868337
