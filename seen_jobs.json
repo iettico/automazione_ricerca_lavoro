@@ -6546,6 +6546,7 @@
 "https://gamejobs.co/Game-Designer-Contract-Temporary-D-D-Universes-Beyond-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/Game-Designer-at-Ubisoft-2647": "2026-12-10",
 "https://gamejobs.co/Game-Designer-at-Zimad": "2026-12-03",
+"https://gamejobs.co/Game-Developer-at-Playpack": "2026-12-10",
 "https://gamejobs.co/Game-Economy-Analyst-at-SciPlay": "2026-12-03",
 "https://gamejobs.co/Game-Economy-Designer-at-Ubisoft-290": "2026-12-03",
 "https://gamejobs.co/Game-Engineer-at-LightSpeed-Studios": "2026-12-06",
@@ -6641,6 +6642,7 @@
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Player-Experience-Interactions-Specialist-12-months-contract-at-Ubisoft": "2026-12-09",
+"https://gamejobs.co/Player-Support-Specialist-at-Artifex-Mundi": "2026-12-10",
 "https://gamejobs.co/Principal-Business-Strategist-Central-Technology-Anti-Cheat-at-Riot-Games": "2026-12-04",
 "https://gamejobs.co/Principal-Communications-Strategist-at-Riot-Games": "2026-12-04",
 "https://gamejobs.co/Principal-Compliance-Engineer-at-Aristocrat": "2026-12-08",
@@ -8623,6 +8625,7 @@
 "https://www.workwithindies.com/careers/angry-mob-games-social-media-manager": "2026-12-03",
 "https://www.workwithindies.com/careers/arc-forge-animator": "2026-12-03",
 "https://www.workwithindies.com/careers/beck-interactive-partners-game-scout": "2026-12-03",
+"https://www.workwithindies.com/careers/blank-house-character-artist": "2026-12-10",
 "https://www.workwithindies.com/careers/brainfruit-creator-social-media-manager": "2026-12-03",
 "https://www.workwithindies.com/careers/checkered-crown-game-software-engineer-pwr": "2026-12-03",
 "https://www.workwithindies.com/careers/cm-immersive-product-marketing-specialist": "2026-12-03",
@@ -8675,6 +8678,7 @@
 "https://www.workwithindies.com/careers/mysteria-studio-unreal-cinematic-designer": "2026-12-03",
 "https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator": "2026-12-03",
 "https://www.workwithindies.com/careers/papercraft-games-2d-artist": "2026-12-03",
+"https://www.workwithindies.com/careers/perfect-garbage-marketing-community-manager": "2026-12-10",
 "https://www.workwithindies.com/careers/plumeria-studio-game-designer": "2026-12-08",
 "https://www.workwithindies.com/careers/ride-the-lion-studios-environment-artist-ue4": "2026-12-03",
 "https://www.workwithindies.com/careers/ride-the-lion-studios-lighting-artist-ue4": "2026-12-03",
@@ -10297,6 +10301,13 @@
 "bladeworkgames|lightingartist": [
 "ArtStation Jobs",
 "2026-12-03"
+],
+"blankhouse|characterartist": [
+"Work With Indies",
+"2026-12-10",
+[
+"anywhere"
+]
 ],
 "blazinggriffin|freelancersubmissionsgames": [
 "DevQuest",
