@@ -6775,6 +6775,8 @@
 "https://gamejobs.co/Staff-Hardware-Engineer-at-Sony-Playstation-5240": "2026-12-08",
 "https://gamejobs.co/Staff-Scaled-Abuse-Scientist-at-Discord": "2026-12-03",
 "https://gamejobs.co/Statutory-Accountant-at-Kepler-Interactive": "2026-12-08",
+"https://gamejobs.co/Student-TA-ANI-1000-Daly-S27-at-Digipen": "2026-12-10",
+"https://gamejobs.co/Student-TA-ANI-3503-3D-Animation-III-Daly-S27-at-Digipen": "2026-12-10",
 "https://gamejobs.co/Student-TA-ART-2050-C-Visual-Development-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-ART-251-Character-Design-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-DES-220-System-Design-I-Vanover-S27-at-Digipen": "2026-12-07",
@@ -11423,6 +11425,13 @@
 "dicestudios|gamedesigner": [
 "PocketGamer.biz Jobs",
 "2026-12-03"
+],
+"digipen|studenttaani1000dalys27": [
+"GameJobs.co",
+"2026-12-10",
+[
+"redmond"
+]
 ],
 "digipen|studenttaart2050cvisualdevelopmentpattens27": [
 "GameJobs.co",
@@ -29918,9 +29927,9 @@
 },
 "last_run": {
 "DevQuest": 1796866270,
-"GrackleHQ": 1796865386,
+"GrackleHQ": 1796868099,
 "Remote OK": 1796867224
 },
 "pending": [],
-"last_digest": 1796849292
+"last_digest": 1796868337
 }
