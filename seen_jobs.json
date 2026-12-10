@@ -6445,6 +6445,7 @@
 "https://gamejobs.co/Associate-Manager-Community-Team-at-Ubisoft-344": "2026-12-09",
 "https://gamejobs.co/Associate-Product-Marketing-Manager-at-Kwalee": "2026-12-10",
 "https://gamejobs.co/Associate-Technical-Product-Owner-at-Aristocrat-3577": "2026-12-08",
+"https://gamejobs.co/Audio-Designer-at-Offworld-Industries": "2026-12-10",
 "https://gamejobs.co/Audio-Director-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Audio-Engineer-Part-Time-On-Call-Los-Angeles-at-Side": "2026-12-08",
 "https://gamejobs.co/Brand-Manager-Japan-Market-at-thatgamecompany-4190": "2026-12-04",
@@ -6785,6 +6786,7 @@
 "https://gamejobs.co/Senior-Manager-Global-Telco-Commercial-Planning-at-Sony-Playstation-8352": "2026-12-07",
 "https://gamejobs.co/Senior-Manager-Product-Marketing-at-Blizzard-Entertainment": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-Store-Promotions-Strategy-at-Sony-Playstation": "2026-12-04",
+"https://gamejobs.co/Senior-Manager-Worldwide-Mobile-Platform-Partnerships-at-Blizzard-Entertainment": "2026-12-10",
 "https://gamejobs.co/Senior-Manual-Software-Tester-Remote-at-Side": "2026-12-10",
 "https://gamejobs.co/Senior-Merchandise-Manager-at-Jagex": "2026-12-04",
 "https://gamejobs.co/Senior-Mission-Designer-STARCRAFT-at-Blizzard-Entertainment": "2026-12-07",
@@ -6996,7 +6998,8 @@
 "744000166117894": "2026-12-09",
 "744000166452679": "2026-12-10",
 "744000166492467": "2026-12-10",
-"744000166548399": "2026-12-10"
+"744000166548399": "2026-12-10",
+"744000166548929": "2026-12-10"
 },
 "Games-Career": {
 "https://www.games-career.com/Joboffer/33757_Ausbildung-zumr-Fachinformatikerin-Anwendungsentwicklung-in-der-Spieleentwicklung-2027_InnoGames-GmbH": "2026-12-03",
@@ -7788,6 +7791,7 @@
 "8394524": "2026-12-03",
 "8394772": "2026-12-03",
 "8394988": "2026-12-03",
+"8397811": "2026-12-10",
 "8398161": "2026-12-03",
 "8400949": "2026-12-03",
 "8401280": "2026-12-03",
@@ -18572,6 +18576,16 @@
 "offworldindustries|3dcharacterartist": [
 "DevQuest",
 "2026-12-03"
+],
+"offworldindustries|audiodesigner": [
+"GameJobs.co",
+"2026-12-10",
+[
+"british",
+"columbia",
+"new",
+"westminster"
+]
 ],
 "offworldindustries|communitymanager": [
 "DevQuest",
@@ -30248,6 +30262,14 @@
 "GrackleHQ": 1796943711,
 "Remote OK": 1796942878
 },
-"pending": [],
+"pending": [
+{
+"title": "Audio Designer",
+"company": "Offworld Industries",
+"location": "New Westminster, British Columbia",
+"url": "https://gamejobs.co/Audio-Designer-at-Offworld-Industries",
+"why": "keyword solo nella descrizione (Unreal) - GameJobs.co"
+}
+],
 "last_digest": 1796944706
 }
