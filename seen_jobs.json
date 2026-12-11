@@ -2795,6 +2795,7 @@
 "gh-scopely-5500836008": "2026-12-04",
 "gh-scopely-5500865008": "2026-12-08",
 "gh-scopely-5501436008": "2026-12-04",
+"gh-scopely-5501992008": "2026-12-11",
 "gh-scopely-5502044008": "2026-12-08",
 "gh-scopely-5502926008": "2026-12-04",
 "gh-scopely-5502933008": "2026-12-04",
@@ -5494,6 +5495,7 @@
 "sr-Ubisoft2-744000166437029": "2026-12-10",
 "sr-Ubisoft2-744000166446089": "2026-12-10",
 "sr-Ubisoft2-744000166453320": "2026-12-10",
+"sr-Ubisoft2-744000166617955": "2026-12-11",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -5618,6 +5620,7 @@
 "tt-dashystudios-3382522": "2026-12-11",
 "tt-dashystudios-4824953": "2026-12-11",
 "tt-dashystudios-4825128": "2026-12-11",
+"tt-dashystudios-8870606": "2026-12-11",
 "tt-embark-7869495": "2026-12-03",
 "tt-embark-8103563": "2026-12-03",
 "tt-embark-8269074": "2026-12-11",
@@ -6589,6 +6592,7 @@
 "https://gamejobs.co/Engine-Programmer-at-Larian-Studios-9653": "2026-12-04",
 "https://gamejobs.co/Engineering-Manager-Gameplay-at-CD-Projekt-6570": "2026-12-03",
 "https://gamejobs.co/Environment-Artist-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
+"https://gamejobs.co/Esports-Marketing-Specialist-at-Garena": "2026-12-11",
 "https://gamejobs.co/Esports-Web-Developer-Rainbow-Six-Siege-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Executive-Assistant-at-Stillfront-Group": "2026-12-08",
 "https://gamejobs.co/Executive-Business-Partner-Data-Science-and-Analytics-at-Roblox": "2026-12-05",
@@ -6694,6 +6698,7 @@
 "https://gamejobs.co/Lease-Project-Administrator-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Leave-Specialist-at-Hasbro": "2026-12-03",
 "https://gamejobs.co/Legal-Counsel-Contracts-Distribution-Partnerships-at-Ubisoft": "2026-12-03",
+"https://gamejobs.co/Level-Designer-Assassin-s-Creed-Franchise-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Level-Designer-at-Ubisoft-2435": "2026-12-10",
 "https://gamejobs.co/Licensing-Specialist-at-Aristocrat-388": "2026-12-04",
 "https://gamejobs.co/Local-IT-Technician-CDD-9-mois-F-H-NB-at-Ubisoft": "2026-12-10",
@@ -6755,7 +6760,9 @@
 "https://gamejobs.co/Producer-Stumble-Guys-at-Scopely-7340": "2026-12-09",
 "https://gamejobs.co/Producer-at-Nex": "2026-12-03",
 "https://gamejobs.co/Product-Manager-Account-Access-Controls-at-Roblox": "2026-12-03",
+"https://gamejobs.co/Product-Manager-Game-Discovery-at-CrazyGames": "2026-12-11",
 "https://gamejobs.co/Product-Manager-Game-Sales-at-Aristocrat": "2026-12-08",
+"https://gamejobs.co/Product-Manager-Monetization-at-CrazyGames": "2026-12-11",
 "https://gamejobs.co/Product-Manager-at-Aristocrat-8116": "2026-12-08",
 "https://gamejobs.co/Product-Market-Intelligence-Analyst-Games-at-Scopely": "2026-12-10",
 "https://gamejobs.co/Product-Specialist-Performance-Marketing-at-Dream-Games": "2026-12-03",
@@ -7406,6 +7413,7 @@
 "https://ingamejob.com/en/job/legal-counsel-product-privacy": "2026-12-11",
 "https://ingamejob.com/en/job/level-designer-190": "2026-12-11",
 "https://ingamejob.com/en/job/level-designer-3d": "2026-12-11",
+"https://ingamejob.com/en/job/level-designer-assassins-creed-franchise": "2026-12-11",
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
 "https://ingamejob.com/en/job/middle-level": "2026-12-08",
 "https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-07",
@@ -11665,6 +11673,11 @@
 "dashystudios|fullstackengineer": [
 "DevQuest",
 "2026-12-03"
+],
+"dashystudios|marketinginternfulltimeparttime": [
+"DevQuest",
+"2026-12-11",
+[]
 ],
 "daybreakgamecompany|creativedirector": [
 "DevQuest",
@@ -30398,9 +30411,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796982350,
+"DevQuest": 1796985956,
 "GrackleHQ": 1796985088,
-"Remote OK": 1796982463
+"Remote OK": 1796986094
 },
 "pending": [],
 "last_digest": 1796978931
