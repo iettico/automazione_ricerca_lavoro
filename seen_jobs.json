@@ -30461,25 +30461,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796993149,
 "GrackleHQ": 1796994104,
 "Remote OK": 1796993284
 },
-"pending": [
-{
-"title": "VFX Artist - Agency Contract",
-"company": "Playground Games",
-"location": "Leamington Spa, UK",
-"url": "https://devquest.gg/job/pg-playground-769",
-"why": "livello Mid (VFX) - DevQuest"
-}
-],
-"last_digest": 1796992477
+"pending": [],
+"last_digest": 1796996005
 }
