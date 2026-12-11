@@ -297,7 +297,8 @@
 "744000166245144": "2026-12-09",
 "744000166408689": "2026-12-10",
 "744000166423149": "2026-12-10",
-"744000166460289": "2026-12-10"
+"744000166460289": "2026-12-10",
+"744000166744809": "2026-12-11"
 },
 "DevQuest": {
 "ashby-Pocket Worlds-70b93eb4-0689-479a-bd3b-0b5902cd86e9": "2026-12-11",
@@ -2326,6 +2327,7 @@
 "gh-riotgames-8440473": "2026-12-04",
 "gh-riotgames-8461106": "2026-12-10",
 "gh-riotgames-8469680": "2026-12-10",
+"gh-riotgames-8471352": "2026-12-11",
 "gh-roblox-7309267": "2026-12-11",
 "gh-roblox-7332473": "2026-12-11",
 "gh-roblox-7351220": "2026-12-11",
@@ -3041,6 +3043,7 @@
 "gh-sonyinteractiveentertainmentglobal-6279002004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-6279420004": "2026-12-07",
 "gh-sonyinteractiveentertainmentglobal-6281685004": "2026-12-09",
+"gh-sonyinteractiveentertainmentglobal-6281691004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-6281693004": "2026-12-07",
 "gh-sonyinteractiveentertainmentglobal-6281695004": "2026-12-08",
 "gh-sonyinteractiveentertainmentglobal-6282010004": "2026-12-07",
@@ -30668,18 +30671,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797021952,
+"DevQuest": 1797025551,
 "GrackleHQ": 1797024764,
-"Remote OK": 1797022097
+"Remote OK": 1797025671
 },
-"pending": [
-{
-"title": "People & Recruitment Specialist",
-"company": "4A Games",
-"location": "Malta",
-"url": "https://gamejobs.co/People-Recruitment-Specialist-at-4A-Games",
-"why": "keyword solo nella descrizione (Junior) - GameJobs.co"
-}
-],
-"last_digest": 1797022173
+"pending": [],
+"last_digest": 1797025745
 }
