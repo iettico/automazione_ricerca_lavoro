@@ -4486,6 +4486,7 @@
 "lov-senior-technical-animator": "2026-12-11",
 "lov-senior-technical-artist": "2026-12-03",
 "lov-senior-ui-ux-designer": "2026-12-11",
+"madhead-gameplay-programmer-cmEo": "2026-12-11",
 "manatal-tinybuild-3W79R3R8": "2026-12-11",
 "manatal-tinybuild-4R4933X7": "2026-12-11",
 "manatal-tinybuild-7X56YXY5": "2026-12-11",
@@ -4688,10 +4689,13 @@
 "pg-playground-765": "2026-12-11",
 "pg-playground-766": "2026-12-11",
 "pg-playground-769": "2026-12-11",
+"pg-playground-770": "2026-12-11",
 "pg-playground-771": "2026-12-11",
 "pg-playground-774": "2026-12-11",
 "pg-playground-775": "2026-12-11",
+"pg-playground-776": "2026-12-11",
 "pg-playground-777": "2026-12-11",
+"pg-playground-778": "2026-12-11",
 "pg-playground-780": "2026-12-11",
 "ph-activision-R025769": "2026-12-11",
 "ph-activision-R026708": "2026-12-11",
@@ -5988,6 +5992,7 @@
 "wd-unity-JOBREQ-2616819": "2026-12-11",
 "wd-unity-JOBREQ-2616825": "2026-12-04",
 "wd-unity-JOBREQ-2616830": "2026-12-04",
+"wd-unity-JOBREQ-2616831": "2026-12-11",
 "wd-unity-JOBREQ-2616832": "2026-12-11",
 "wd-unity-JOBREQ-2616833": "2026-12-11",
 "wd-unity-JOBREQ-2616837": "2026-12-07",
@@ -6541,6 +6546,7 @@
 "https://gamejobs.co/Character-Artist-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
 "https://gamejobs.co/Character-Concept-Artist-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Character-Concept-Artist-Unannounced-Game-at-Supercell": "2026-12-09",
+"https://gamejobs.co/Chef-fe-d-%c3%a9quipe-S%c3%a9curit%c3%a9-Solution-Int%c3%a9gration-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Chinese-English-Customer-Support-Agent-Gaming-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Cinematic-Designer-Fixed-Term-Contract-at-Fool-s-Theory": "2026-12-09",
 "https://gamejobs.co/Client-Partner-Business-Development-Analyst-or-Sr-Analyst-at-AppLovin": "2026-12-08",
@@ -6659,6 +6665,7 @@
 "https://gamejobs.co/HCM-FC-Mobile-Campaign-Marketing-at-Garena": "2026-12-08",
 "https://gamejobs.co/HCM-FC-Mobile-Senior-Marketing-at-Garena": "2026-12-08",
 "https://gamejobs.co/HCM-FC-Online-Product-Specialist-at-Garena": "2026-12-09",
+"https://gamejobs.co/HN-Free-Fire-Senior-Graphic-Designer-at-Garena": "2026-12-11",
 "https://gamejobs.co/HR-Business-Partner-at-Quantic-Dream": "2026-12-10",
 "https://gamejobs.co/Head-of-Creative-Services-at-Story-Toys": "2026-12-08",
 "https://gamejobs.co/Head-of-Data-Driven-Insights-at-Square-Enix-4832": "2026-12-03",
@@ -6773,6 +6780,7 @@
 "https://gamejobs.co/Principal-UX-Designer-MONOPOLY-GO-at-Scopely-3216": "2026-12-10",
 "https://gamejobs.co/Principal-UX-Designer-at-Scopely-3490": "2026-12-04",
 "https://gamejobs.co/Principal-UX-Designer-at-Scopely-7977": "2026-12-04",
+"https://gamejobs.co/Privacy-Compliance-Legal-Counsel-at-Gaijin-Entertainment": "2026-12-11",
 "https://gamejobs.co/Producent-at-Warhorse-Studios": "2026-12-07",
 "https://gamejobs.co/Producer-Indie-PC-Console-at-Yodo1": "2026-12-08",
 "https://gamejobs.co/Producer-New-Markets-Hybride-at-Ubisoft": "2026-12-09",
@@ -7027,6 +7035,7 @@
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation": "2026-12-07",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation-5440": "2026-12-07",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
+"https://gamejobs.co/Team-Lead-Solutions-Integration-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Tech-Manager-at-Anshar-Studios": "2026-12-08",
 "https://gamejobs.co/Tech-QA-Lead-at-CD-Projekt-3440": "2026-12-03",
 "https://gamejobs.co/Tech-Support-Engineer-I-at-Keywords-Studios": "2026-12-08",
@@ -8757,7 +8766,9 @@
 "744000166437029": "2026-12-10",
 "744000166446089": "2026-12-10",
 "744000166453320": "2026-12-10",
-"744000166617955": "2026-12-11"
+"744000166617955": "2026-12-11",
+"744000166655723": "2026-12-11",
+"744000166657419": "2026-12-11"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -27762,6 +27773,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"unity|performancemanager": [
+"DevQuest",
+"2026-12-11",
+[
+"london"
+]
+],
 "unity|principalengineerenterpriseaitechnicalfellowoffice": [
 "DevQuest",
 "2026-12-03"
@@ -30461,12 +30479,25 @@
 "2026-12-03"
 ]
 },
-"health": {},
-"last_run": {
-"DevQuest": 1796993149,
-"GrackleHQ": 1796994104,
-"Remote OK": 1796993284
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
 },
-"pending": [],
+"last_run": {
+"DevQuest": 1796996750,
+"GrackleHQ": 1796996831,
+"Remote OK": 1796996998
+},
+"pending": [
+{
+"title": "Performance Manager",
+"company": "Unity",
+"location": "London, United Kingdom",
+"url": "https://devquest.gg/job/wd-unity-JOBREQ-2616831",
+"why": "keyword solo nella descrizione, livello Mid (Unity, 3D) - DevQuest"
+}
+],
 "last_digest": 1796996005
 }
