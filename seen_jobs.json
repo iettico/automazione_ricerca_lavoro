@@ -7390,6 +7390,7 @@
 "https://ingamejob.com/en/job/game-director": "2026-12-03",
 "https://ingamejob.com/en/job/game-economist-1": "2026-12-03",
 "https://ingamejob.com/en/job/game-producer-97": "2026-12-03",
+"https://ingamejob.com/en/job/game-producer-liveops-1": "2026-12-11",
 "https://ingamejob.com/en/job/graphic-programmer-render-developer": "2026-12-11",
 "https://ingamejob.com/en/job/head-of-crmretention": "2026-12-07",
 "https://ingamejob.com/en/job/head-of-product-3": "2026-12-11",
@@ -7403,6 +7404,7 @@
 "https://ingamejob.com/en/job/lead-level-artist-2": "2026-12-10",
 "https://ingamejob.com/en/job/lead-qa-18": "2026-12-11",
 "https://ingamejob.com/en/job/legal-counsel-product-privacy": "2026-12-11",
+"https://ingamejob.com/en/job/level-designer-190": "2026-12-11",
 "https://ingamejob.com/en/job/level-designer-3d": "2026-12-11",
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
 "https://ingamejob.com/en/job/middle-level": "2026-12-08",
@@ -30394,18 +30396,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796975153,
+"DevQuest": 1796978749,
 "GrackleHQ": 1796977891,
-"Remote OK": 1796975396
+"Remote OK": 1796978856
 },
-"pending": [
-{
-"title": "Developer Support Engineer",
-"company": "Sony Playstation",
-"location": "San Mateo, CA",
-"url": "https://gamejobs.co/Developer-Support-Engineer-at-Sony-Playstation-614",
-"why": "keyword solo nella descrizione (Junior) - GameJobs.co"
-}
-],
-"last_digest": 1796975470
+"pending": [],
+"last_digest": 1796978931
 }
