@@ -1002,6 +1002,7 @@
 "az-amazon-10619131": "2026-12-11",
 "az-amazon-10620492": "2026-12-11",
 "az-amazon-10620493": "2026-12-11",
+"az-amazon-10627340": "2026-12-11",
 "bamboo-1010games-105": "2026-12-11",
 "bamboo-beamdog-168": "2026-12-11",
 "bamboo-betadwarfaps-28": "2026-12-11",
@@ -5144,6 +5145,7 @@
 "sr-CDPROJEKTRED-744000166408689": "2026-12-10",
 "sr-CDPROJEKTRED-744000166423149": "2026-12-10",
 "sr-CDPROJEKTRED-744000166460289": "2026-12-10",
+"sr-CDPROJEKTRED-744000166744809": "2026-12-11",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -6094,6 +6096,7 @@
 "wk-crazymaplestudio-B780A35D5F": "2026-12-11",
 "wk-crazymaplestudio-E0C76EB812": "2026-12-11",
 "wk-crazymaplestudio-F530FD023F": "2026-12-11",
+"wk-devoted-studios-1-0A9448346A": "2026-12-11",
 "wk-devoted-studios-1-2A6D734694": "2026-12-11",
 "wk-devoted-studios-1-32BBFF57D7": "2026-12-03",
 "wk-devoted-studios-1-452D9DB0AA": "2026-12-08",
@@ -6101,6 +6104,7 @@
 "wk-devoted-studios-1-9FA9A5D7CA": "2026-12-03",
 "wk-devoted-studios-1-BF8BE13399": "2026-12-11",
 "wk-devoted-studios-1-D7FDB8C95A": "2026-12-11",
+"wk-devoted-studios-1-DA11AEDBA3": "2026-12-11",
 "wk-double-eleven-75808FA5F5": "2026-12-11",
 "wk-double-eleven-8A9F50BEF5": "2026-12-11",
 "wk-double-eleven-99F32D8BF0": "2026-12-11",
@@ -11905,6 +11909,14 @@
 "demonware|seniorsoftwareengineerclientdemonwarevancouverbc": [
 "DevQuest",
 "2026-12-03"
+],
+"devotedstudios|concepteurunrealgameplayniveau": [
+"DevQuest",
+"2026-12-11",
+[
+"montreal",
+"quebec"
+]
 ],
 "devotedstudios|designerunrealgameplaylevel": [
 "DevQuest",
@@ -30687,25 +30699,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1797025551,
-"GrackleHQ": 1797027372,
-"Remote OK": 1797025671
+"DevQuest": 1797029154,
+"GrackleHQ": 1797029228,
+"Remote OK": 1797029275
 },
-"pending": [
-{
-"title": "Activision 2027 Summer Internships - Physical Health & Safety Data Analytics",
-"company": "Activision",
-"location": "Irvine, CA",
-"url": "https://gamejobs.co/Activision-2027-Summer-Internships-Physical-Health-Safety-Data-Analytics-at-Activision",
-"why": "keyword solo nella descrizione (Internship) - GameJobs.co"
-}
-],
-"last_digest": 1797025745
+"pending": [],
+"last_digest": 1797029344
 }
