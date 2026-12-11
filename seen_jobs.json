@@ -4514,6 +4514,7 @@
 "miniclip-1870": "2026-12-11",
 "miniclip-1871": "2026-12-11",
 "miniclip-1873": "2026-12-11",
+"miniclip-1879": "2026-12-11",
 "moka-firstfun-02901c51-4786-4242-87da-9bcb6039c506": "2026-12-11",
 "moka-firstfun-40ba83b6-aa9b-4f58-91c7-170e00ed1a45": "2026-12-11",
 "moka-firstfun-4153c0c7-cd56-438c-8b97-5aeda8fac9a6": "2026-12-11",
@@ -4686,6 +4687,12 @@
 "pg-playground-764": "2026-12-11",
 "pg-playground-765": "2026-12-11",
 "pg-playground-766": "2026-12-11",
+"pg-playground-769": "2026-12-11",
+"pg-playground-771": "2026-12-11",
+"pg-playground-774": "2026-12-11",
+"pg-playground-775": "2026-12-11",
+"pg-playground-777": "2026-12-11",
+"pg-playground-780": "2026-12-11",
 "ph-activision-R025769": "2026-12-11",
 "ph-activision-R026708": "2026-12-11",
 "ph-activision-R026825": "2026-12-11",
@@ -5545,7 +5552,9 @@
 "superplay-3F.263": "2026-12-11",
 "superplay-5C.47F": "2026-12-11",
 "superplay-63.672": "2026-12-09",
+"superplay-68.67E": "2026-12-11",
 "superplay-78.576": "2026-12-11",
+"superplay-78.673": "2026-12-11",
 "superplay-7D.A6B": "2026-12-11",
 "superplay-85.079": "2026-12-11",
 "superplay-88.E47": "2026-12-11",
@@ -6113,6 +6122,7 @@
 "wk-lighthousegames-45148B2878": "2026-12-11",
 "wk-lighthousegames-4BED14CF76": "2026-12-11",
 "wk-lighthousegames-743584F2A2": "2026-12-11",
+"wk-lighthousegames-78F588D1D8": "2026-12-11",
 "wk-lighthousegames-7B3E5467FE": "2026-12-07",
 "wk-lighthousegames-85421424F8": "2026-12-11",
 "wk-lighthousegames-9715F9A25F": "2026-12-11",
@@ -19370,7 +19380,11 @@
 ],
 "playgroundgames|vfxartistagencycontract": [
 "DevQuest",
-"2026-12-03"
+"2026-12-11",
+[
+"leamington",
+"spa"
+]
 ],
 "playofbattle|marketingdirectorheadofmarketing": [
 "GamesIndustry.biz Jobs",
@@ -30449,10 +30463,18 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1796989548,
+"DevQuest": 1796993149,
 "GrackleHQ": 1796992301,
-"Remote OK": 1796989808
+"Remote OK": 1796993284
 },
-"pending": [],
+"pending": [
+{
+"title": "VFX Artist - Agency Contract",
+"company": "Playground Games",
+"location": "Leamington Spa, UK",
+"url": "https://devquest.gg/job/pg-playground-769",
+"why": "livello Mid (VFX) - DevQuest"
+}
+],
 "last_digest": 1796992477
 }
