@@ -8056,6 +8056,7 @@
 "8364312": "2026-12-11",
 "8366921": "2026-12-11",
 "8374430": "2026-12-03",
+"8379556": "2026-12-11",
 "8383956": "2026-12-04",
 "8383958": "2026-12-11",
 "8384073": "2026-12-11",
@@ -20711,6 +20712,14 @@
 "Roblox (studio)",
 "2026-12-03"
 ],
+"roblox|2027datascientistphdearlycareereconomy": [
+"Roblox (studio)",
+"2026-12-11",
+[
+"mateo",
+"san"
+]
+],
 "roblox|2027datascientistphdearlycareersafety": [
 "Roblox (studio)",
 "2026-12-03"
@@ -30266,9 +30275,17 @@
 "health": {},
 "last_run": {
 "DevQuest": 1796949953,
-"GrackleHQ": 1796949094,
+"GrackleHQ": 1796950910,
 "Remote OK": 1796950060
 },
-"pending": [],
+"pending": [
+{
+"title": "[2027] Data Scientist - PhD Early Career - Economy",
+"company": "Roblox",
+"location": "San Mateo, CA, United States",
+"url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+"why": "keyword solo nella descrizione (3D) - Roblox (studio)"
+}
+],
 "last_digest": 1796948288
 }
