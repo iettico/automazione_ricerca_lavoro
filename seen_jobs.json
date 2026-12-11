@@ -7389,7 +7389,11 @@
 "https://gracklehq.com/rd/385770": "2026-12-11",
 "https://gracklehq.com/rd/385771": "2026-12-11",
 "https://gracklehq.com/rd/385772": "2026-12-11",
-"https://gracklehq.com/rd/385773": "2026-12-11"
+"https://gracklehq.com/rd/385773": "2026-12-11",
+"https://gracklehq.com/rd/385774": "2026-12-11",
+"https://gracklehq.com/rd/385775": "2026-12-11",
+"https://gracklehq.com/rd/385776": "2026-12-11",
+"https://gracklehq.com/rd/385777": "2026-12-11"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -30484,25 +30488,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796996750,
-"GrackleHQ": 1796996831,
+"GrackleHQ": 1796999493,
 "Remote OK": 1796996998
 },
-"pending": [
-{
-"title": "Performance Manager",
-"company": "Unity",
-"location": "London, United Kingdom",
-"url": "https://devquest.gg/job/wd-unity-JOBREQ-2616831",
-"why": "keyword solo nella descrizione, livello Mid (Unity, 3D) - DevQuest"
-}
-],
-"last_digest": 1796996005
+"pending": [],
+"last_digest": 1796999645
 }
