@@ -4688,10 +4688,13 @@
 "pg-playground-764": "2026-12-11",
 "pg-playground-765": "2026-12-11",
 "pg-playground-766": "2026-12-11",
+"pg-playground-767": "2026-12-11",
+"pg-playground-768": "2026-12-11",
 "pg-playground-769": "2026-12-11",
 "pg-playground-770": "2026-12-11",
 "pg-playground-771": "2026-12-11",
 "pg-playground-772": "2026-12-11",
+"pg-playground-773": "2026-12-11",
 "pg-playground-774": "2026-12-11",
 "pg-playground-775": "2026-12-11",
 "pg-playground-776": "2026-12-11",
@@ -30513,11 +30516,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797000364,
-"GrackleHQ": 1797001311,
-"Remote OK": 1797000505
+"DevQuest": 1797003952,
+"GrackleHQ": 1797004032,
+"Remote OK": 1797004084
 },
 "pending": [],
 "last_digest": 1797003192
