@@ -6469,6 +6469,7 @@
 "https://gamejobs.co/%e6%b8%b8-%e6%88%8f-%e7%ad%96-%e5%88%92-Game-Designer-at-Virtuos-4733": "2026-12-07",
 "https://gamejobs.co/%eb%84%a4%ec%98%a4%ec%9c%84%ec%a6%88-%ec%b4%9d%eb%ac%b4-%eb%8b%b4%eb%8b%b9%ec%9e%90-Employee-Experience-%ea%b3%84%ec%95%bd%ec%a7%81-at-Neowiz": "2026-12-08",
 "https://gamejobs.co/2027-Data-Scientist-PhD-Early-Career-Economy-at-Roblox": "2026-12-11",
+"https://gamejobs.co/2D-Animator-at-Dynamite-Games": "2026-12-11",
 "https://gamejobs.co/2D-Animator-at-Playrix": "2026-12-11",
 "https://gamejobs.co/3D-Animator-Middle-Senior-at-Gameloft-8079": "2026-12-09",
 "https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive": "2026-12-04",
@@ -6925,6 +6926,7 @@
 "https://gamejobs.co/Senior-Software-Engineer-Notifications-at-Roblox-1453": "2026-12-09",
 "https://gamejobs.co/Senior-Software-Engineer-Publishing-Platform-Payments-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Senior-Software-Engineer-Rust-C-at-Sony-Playstation-7067": "2026-12-08",
+"https://gamejobs.co/Senior-Software-Engineer-Web-Full-Stack-at-Scopely": "2026-12-11",
 "https://gamejobs.co/Senior-Software-Engineer-at-Aristocrat-3713": "2026-12-09",
 "https://gamejobs.co/Senior-Software-Engineer-at-LAI-Games": "2026-12-09",
 "https://gamejobs.co/Senior-Systems-Engineer-at-Aristocrat-7101": "2026-12-10",
@@ -12103,6 +12105,15 @@
 "drinkboxstudios|qaspecialist": [
 "Work With Indies",
 "2026-12-03"
+],
+"dynamitegames|2danimator": [
+"GameJobs.co",
+"2026-12-11",
+[
+"kuala",
+"lumpur",
+"malaysia"
+]
 ],
 "easports|advanceddevopsengineereasportstechnology": [
 "DevQuest",
@@ -30416,5 +30427,5 @@
 "Remote OK": 1796986094
 },
 "pending": [],
-"last_digest": 1796978931
+"last_digest": 1796988829
 }
