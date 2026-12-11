@@ -30447,32 +30447,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1796989548,
-"GrackleHQ": 1796989629,
+"GrackleHQ": 1796992301,
 "Remote OK": 1796989808
 },
-"pending": [
-{
-"title": "Unity Game Developer",
-"company": "Tripledot Studios",
-"location": "Minsk",
-"url": "https://devquest.gg/job/gh-tripledotstudios-5074366101",
-"why": "livello Mid (Unity) - DevQuest"
-},
-{
-"title": "2D/UI Artist - Midcore Game",
-"company": "Voodoo",
-"location": "Barcelona, Spain",
-"url": "https://gamejobs.co/2D-UI-Artist-Midcore-Game-at-Voodoo",
-"why": "keyword solo nella descrizione (Unity, 3D) - GameJobs.co"
-}
-],
-"last_digest": 1796988829
+"pending": [],
+"last_digest": 1796992477
 }
