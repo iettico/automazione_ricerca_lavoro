@@ -2247,7 +2247,7 @@
 "gh-riotgames-8300083": "2026-12-11",
 "gh-riotgames-8302213": "2026-12-10",
 "gh-riotgames-8302215": "2026-12-11",
-"gh-riotgames-8302239": "2026-12-03",
+"gh-riotgames-8302239": "2026-12-12",
 "gh-riotgames-8302320": "2026-12-11",
 "gh-riotgames-8302342": "2026-12-11",
 "gh-riotgames-8302365": "2026-12-11",
@@ -4750,6 +4750,7 @@
 "ph-activision-R028050": "2026-12-11",
 "ph-activision-R028051": "2026-12-11",
 "ph-activision-R028052": "2026-12-11",
+"ph-activision-R028072": "2026-12-12",
 "ph-activision-R028074": "2026-12-11",
 "ph-activision-R028075": "2026-12-11",
 "ph-activision-R028078": "2026-12-11",
@@ -30728,11 +30729,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797036350,
+"DevQuest": 1797039947,
 "GrackleHQ": 1797039080,
-"Remote OK": 1797036456
+"Remote OK": 1797040060
 },
 "pending": [],
 "last_digest": 1797029344
