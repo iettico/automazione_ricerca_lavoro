@@ -1518,6 +1518,7 @@
 "gh-2k-8217300003": "2026-12-11",
 "gh-2k-8217342003": "2026-12-11",
 "gh-2k-8217343003": "2026-12-11",
+"gh-2k-8225674003": "2026-12-12",
 "gh-2k-8225685003": "2026-12-11",
 "gh-2k-8226894003": "2026-12-11",
 "gh-2k-8226895003": "2026-12-11",
@@ -2355,6 +2356,8 @@
 "gh-riotgames-8416254": "2026-12-08",
 "gh-riotgames-8438885": "2026-12-10",
 "gh-riotgames-8440473": "2026-12-12",
+"gh-riotgames-8440571": "2026-12-12",
+"gh-riotgames-8440605": "2026-12-12",
 "gh-riotgames-8461106": "2026-12-10",
 "gh-riotgames-8469680": "2026-12-10",
 "gh-riotgames-8471352": "2026-12-11",
@@ -4991,6 +4994,7 @@
 "rec-rocketwerkz-2834527": "2026-12-11",
 "rec-tensquaregames-1463095": "2026-12-12",
 "rec-tensquaregames-1616603": "2026-12-12",
+"rec-tensquaregames-1924291": "2026-12-12",
 "rec-tensquaregames-2020020": "2026-12-12",
 "rip-ares-interactive-careers-f9430f9d-71d7-4260-9cfa-3364aff92825": "2026-12-11",
 "rip-kinetic-games-careers-3b54788a-8fa0-4f27-b968-f13af1cd2391": "2026-12-11",
@@ -5874,6 +5878,9 @@
 "tt-viragames-8788374": "2026-12-11",
 "tt-viragames-8795035": "2026-12-11",
 "tt-volka-8681664": "2026-12-12",
+"tt-volka-8683610": "2026-12-12",
+"tt-volka-8688450": "2026-12-12",
+"tt-volka-8696058": "2026-12-12",
 "tt-volka-8776008": "2026-12-12",
 "tt-yodo1-7665031": "2026-12-11",
 "tt-yodo1-7665720": "2026-12-11",
@@ -5921,6 +5928,9 @@
 "wd-cig-JR101620": "2026-12-12",
 "wd-cig-JR101624": "2026-12-12",
 "wd-cig-JR101627": "2026-12-12",
+"wd-cig-JR101635": "2026-12-12",
+"wd-cig-JR101638": "2026-12-12",
+"wd-cig-JR101639": "2026-12-12",
 "wd-cig-JR101643": "2026-12-12",
 "wd-lightspeed-R104366": "2026-12-11",
 "wd-lightspeed-R104426": "2026-12-11",
@@ -25496,6 +25506,13 @@
 "ArtStation Jobs",
 "2026-12-03"
 ],
+"tensquaregames|juniorproductmanagerrotationalprogram": [
+"DevQuest",
+"2026-12-12",
+[
+"wrocław"
+]
+],
 "terradactylltd|manualqatestercontract": [
 "GamesIndustry.biz Jobs",
 "2026-12-03"
@@ -29022,7 +29039,28 @@
 "2026-12-10",
 []
 ],
+"volka|junior2dartistcolouring": [
+"DevQuest",
+"2026-12-12",
+[
+"marketing"
+]
+],
 "volka|juniorgameuidesigner": [
+"DevQuest",
+"2026-12-12",
+[
+"marketing"
+]
+],
+"volka|juniorisometric2dartist": [
+"DevQuest",
+"2026-12-12",
+[
+"marketing"
+]
+],
+"volka|marketingcreativeproducerjuniormiddle": [
 "DevQuest",
 "2026-12-12",
 [
@@ -30917,9 +30955,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797043548,
-"GrackleHQ": 1797045374,
-"Remote OK": 1797043680
+"DevQuest": 1797047163,
+"GrackleHQ": 1797047254,
+"Remote OK": 1797047301
 },
 "pending": [],
 "last_digest": 1797043755
