@@ -6848,6 +6848,7 @@
 "https://gamejobs.co/Internship-Character-Animation-with-Neural-Networks-at-Apple": "2026-12-07",
 "https://gamejobs.co/Junior-3D-Artist-at-Side": "2026-12-10",
 "https://gamejobs.co/Junior-Audio-Programmer-at-Techland-4457": "2026-12-08",
+"https://gamejobs.co/Junior-Game-Capture-Artist-at-2K": "2026-12-12",
 "https://gamejobs.co/Junior-Game-Designer-Casual-Puzzle-at-Sun-Studio": "2026-12-07",
 "https://gamejobs.co/Junior-Game-Producer-at-Twin-Harbour-Interactive": "2026-12-11",
 "https://gamejobs.co/Junior-HR-Technology-Analyst-at-Take-Two-Interactive-2290": "2026-12-04",
@@ -7005,6 +7006,7 @@
 "https://gamejobs.co/SCI123-Community-Creator-Manager-at-Steel-City-Interactive": "2026-12-11",
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
 "https://gamejobs.co/SMM-Specialist-at-RetroStyle-Games": "2026-12-08",
+"https://gamejobs.co/Sales-Operations-Specialist-at-Aristocrat-7427": "2026-12-12",
 "https://gamejobs.co/Security-Site-Reliability-Specialist-at-Ubisoft-3679": "2026-12-09",
 "https://gamejobs.co/Security-Specialist-Digital-Fraud-at-Ubisoft-6799": "2026-12-11",
 "https://gamejobs.co/Security-Specialist-at-Ubisoft-3385": "2026-12-09",
@@ -30957,10 +30959,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797050747,
-"GrackleHQ": 1797049885,
+"GrackleHQ": 1797051700,
 "Remote OK": 1797050871
 },
 "pending": [],
