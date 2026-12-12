@@ -7995,6 +7995,8 @@
 "https://remotegamejobs.com/jobs/void-interactive-animation-director-unannounced-project-remote-job-6668e43a-abed-4780-8faa-c265111becf6": "2026-12-10",
 "https://remotegamejobs.com/jobs/void-interactive-lead-engineer-unreal-remote-job": "2026-12-10",
 "https://remotegamejobs.com/jobs/void-interactive-senior-live-service-growth-manager-remote-job-7ec4ccaa-df0a-4643-a062-4c6c29419834": "2026-12-10",
+"https://remotegamejobs.com/jobs/warforge-studio-backend-engineer-remote-job": "2026-12-12",
+"https://remotegamejobs.com/jobs/warforge-studio-senior-game-designer-balance-and-economy-remote-job": "2026-12-12",
 "https://remotegamejobs.com/jobs/warforge-studio-user-acquisition-manager-remote-job": "2026-12-12"
 },
 "Remote OK": {
@@ -29539,6 +29541,11 @@
 "GameJobs.co",
 "2026-12-03"
 ],
+"warforgestudio|backendengineer": [
+"Remote Game Jobs",
+"2026-12-12",
+[]
+],
 "wargaming|2dartleadworldoftankspcmfi": [
 "PocketGamer.biz Jobs",
 "2026-12-03"
@@ -30987,12 +30994,17 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797079554,
-"GrackleHQ": 1797079634,
+"GrackleHQ": 1797082292,
 "Remote OK": 1797079683
 },
 "pending": [],
-"last_digest": 1797043755
+"last_digest": 1797082524
 }
