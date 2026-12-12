@@ -7160,6 +7160,7 @@
 "https://gamejobs.co/Senior-Technical-Artist-Rigging-Unpublished-R-D-Product-at-Riot-Games": "2026-12-11",
 "https://gamejobs.co/Senior-Technical-Artist-at-LightSpeed-Studios-2853": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Artist-at-Lucid-Games-4133": "2026-12-03",
+"https://gamejobs.co/Senior-Technical-Designer-at-2K-4297": "2026-12-12",
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely-8997": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Program-Manager-AGS-Central-Tech-at-Amazon": "2026-12-03",
@@ -30987,13 +30988,17 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797072358,
-"GrackleHQ": 1797071487,
+"GrackleHQ": 1797073305,
 "Remote OK": 1797072493
 },
 "pending": [],
