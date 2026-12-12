@@ -5928,6 +5928,7 @@
 "wd-cig-JR101575": "2026-12-12",
 "wd-cig-JR101591": "2026-12-12",
 "wd-cig-JR101599": "2026-12-12",
+"wd-cig-JR101611": "2026-12-12",
 "wd-cig-JR101612": "2026-12-12",
 "wd-cig-JR101617": "2026-12-12",
 "wd-cig-JR101620": "2026-12-12",
@@ -7632,7 +7633,19 @@
 "https://gracklehq.com/rd/385808": "2026-12-12",
 "https://gracklehq.com/rd/385809": "2026-12-12",
 "https://gracklehq.com/rd/385810": "2026-12-12",
-"https://gracklehq.com/rd/385811": "2026-12-12"
+"https://gracklehq.com/rd/385811": "2026-12-12",
+"https://gracklehq.com/rd/385812": "2026-12-12",
+"https://gracklehq.com/rd/385813": "2026-12-12",
+"https://gracklehq.com/rd/385814": "2026-12-12",
+"https://gracklehq.com/rd/385815": "2026-12-12",
+"https://gracklehq.com/rd/385816": "2026-12-12",
+"https://gracklehq.com/rd/385817": "2026-12-12",
+"https://gracklehq.com/rd/385818": "2026-12-12",
+"https://gracklehq.com/rd/385819": "2026-12-12",
+"https://gracklehq.com/rd/385820": "2026-12-12",
+"https://gracklehq.com/rd/385821": "2026-12-12",
+"https://gracklehq.com/rd/385822": "2026-12-12",
+"https://gracklehq.com/rd/385823": "2026-12-12"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -9199,6 +9212,13 @@
 "11bitstudios|seniorgameplayprogrammerunannouncedproject": [
 "DevQuest",
 "2026-12-03"
+],
+"2kgames|juniorgamecaptureartist": [
+"GrackleHQ",
+"2026-12-12",
+[
+"novato"
+]
 ],
 "2kgames|leadlevelartist": [
 "GrackleHQ",
@@ -30965,9 +30985,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797057955,
-"GrackleHQ": 1797058895,
-"Remote OK": 1797058084
+"DevQuest": 1797061548,
+"GrackleHQ": 1797061626,
+"Remote OK": 1797061674
 },
 "pending": [],
 "last_digest": 1797043755
