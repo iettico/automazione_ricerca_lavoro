@@ -7526,7 +7526,15 @@
 "https://gracklehq.com/rd/385799": "2026-12-11",
 "https://gracklehq.com/rd/385800": "2026-12-11",
 "https://gracklehq.com/rd/385801": "2026-12-11",
-"https://gracklehq.com/rd/385802": "2026-12-11"
+"https://gracklehq.com/rd/385802": "2026-12-11",
+"https://gracklehq.com/rd/385803": "2026-12-12",
+"https://gracklehq.com/rd/385804": "2026-12-12",
+"https://gracklehq.com/rd/385805": "2026-12-12",
+"https://gracklehq.com/rd/385806": "2026-12-12",
+"https://gracklehq.com/rd/385807": "2026-12-12",
+"https://gracklehq.com/rd/385808": "2026-12-12",
+"https://gracklehq.com/rd/385809": "2026-12-12",
+"https://gracklehq.com/rd/385810": "2026-12-12"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -30723,7 +30731,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1797036350,
-"GrackleHQ": 1797036413,
+"GrackleHQ": 1797039080,
 "Remote OK": 1797036456
 },
 "pending": [],
