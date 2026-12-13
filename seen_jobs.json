@@ -31006,12 +31006,16 @@
 "GrackleHQ": {
 "failures": 4,
 "alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797162351,
+"DevQuest": 1797165948,
 "GrackleHQ": 1797165083,
-"Remote OK": 1797162590
+"Remote OK": 1797166072
 },
 "pending": [],
 "last_digest": 1797082524
