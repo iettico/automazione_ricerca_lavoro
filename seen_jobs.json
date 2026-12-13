@@ -31002,11 +31002,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797180351,
-"GrackleHQ": 1797181302,
-"Remote OK": 1797180476
+"DevQuest": 1797183956,
+"GrackleHQ": 1797184042,
+"Remote OK": 1797184225
 },
 "pending": [],
 "last_digest": 1797082524
