@@ -31001,7 +31001,12 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797126354,
 "GrackleHQ": 1797126431,
