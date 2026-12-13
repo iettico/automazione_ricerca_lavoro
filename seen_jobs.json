@@ -7033,6 +7033,7 @@
 "https://gamejobs.co/Senior-Animator-Cinematics-Facial-CONTRACT-at-Insomniac-Games": "2026-12-04",
 "https://gamejobs.co/Senior-Animator-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Senior-Animator-Unannounced-Game-at-Supercell": "2026-12-09",
+"https://gamejobs.co/Senior-Artist-at-Sega": "2026-12-13",
 "https://gamejobs.co/Senior-Associate-Assistant-Manager-Product-Management-at-Garena-5422": "2026-12-07",
 "https://gamejobs.co/Senior-Audio-Designer-at-Highdive": "2026-12-09",
 "https://gamejobs.co/Senior-Automation-Engineer-Device-Farms-at-Supercell": "2026-12-07",
@@ -31002,11 +31003,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797183956,
+"DevQuest": 1797187553,
 "GrackleHQ": 1797186695,
-"Remote OK": 1797184225
+"Remote OK": 1797187671
 },
 "pending": [],
 "last_digest": 1797082524
