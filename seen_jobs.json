@@ -31006,6 +31006,10 @@
 "GrackleHQ": {
 "failures": 6,
 "alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
