@@ -31003,15 +31003,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797187553,
-"GrackleHQ": 1797186695,
+"GrackleHQ": 1797188495,
 "Remote OK": 1797187671
 },
 "pending": [],
