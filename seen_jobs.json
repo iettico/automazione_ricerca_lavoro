@@ -7237,6 +7237,7 @@
 "https://gamejobs.co/Student-TA-CS-350-Spatial-Data-Structures-Karnick-S27-at-Digipen": "2026-12-11",
 "https://gamejobs.co/Student-TA-DES-220-System-Design-I-Vanover-S27-at-Digipen": "2026-12-07",
 "https://gamejobs.co/Student-TA-FLM-115-History-of-Film-Animation-Mosio-S27-at-Digipen": "2026-12-11",
+"https://gamejobs.co/Student-TA-FLM-201-Cinematography-Mosio-S27-at-Digipen": "2026-12-13",
 "https://gamejobs.co/Student-TA-GAM-120-Cecci-S27-at-Digipen": "2026-12-09",
 "https://gamejobs.co/Student-TA-MAT-140-Young-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-MAT-250-Hanson-S27-at-Digipen": "2026-12-08",
@@ -31010,15 +31011,15 @@
 ]
 },
 "health": {
-"GrackleHQ": {
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797194748,
-"GrackleHQ": 1797195704,
-"Remote OK": 1797194872
+"DevQuest": 1797198356,
+"GrackleHQ": 1797198444,
+"Remote OK": 1797198493
 },
 "pending": [],
 "last_digest": 1797195957
