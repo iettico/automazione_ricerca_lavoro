@@ -6728,6 +6728,7 @@
 "https://gamejobs.co/Administrative-Facilities-Assistant-Assistant-e-%c3%a0-l-administration-et-aux-installations-at-Larian-Studios": "2026-12-03",
 "https://gamejobs.co/Analyst-Data-Governance-Analytics-Process-Technology-at-Hasbro": "2026-12-09",
 "https://gamejobs.co/Analyste-de-donn%c3%a9es-at-Ubisoft-8319": "2026-12-09",
+"https://gamejobs.co/Animation-Lead-at-Gardens": "2026-12-14",
 "https://gamejobs.co/Animator-at-DrivenArts": "2026-12-13",
 "https://gamejobs.co/Apple-Arcade-Content-Acquisition-Reprsentative-at-Apple": "2026-12-14",
 "https://gamejobs.co/Apple-Arcade-Content-Acquisition-Reprsentative-at-Apple-7124": "2026-12-14",
@@ -6774,6 +6775,7 @@
 "https://gamejobs.co/Category-Manager-Facilities-and-Professional-Services-at-Ubisoft-7902": "2026-12-10",
 "https://gamejobs.co/Character-Animator-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
 "https://gamejobs.co/Character-Animator-w-m-d-at-Weltenbauer": "2026-12-07",
+"https://gamejobs.co/Character-Art-Lead-at-Gardens": "2026-12-14",
 "https://gamejobs.co/Character-Artist-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
 "https://gamejobs.co/Character-Concept-Artist-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Character-Concept-Artist-Unannounced-Game-at-Supercell": "2026-12-09",
@@ -7786,7 +7788,13 @@
 "https://gracklehq.com/rd/385835": "2026-12-14",
 "https://gracklehq.com/rd/385836": "2026-12-14",
 "https://gracklehq.com/rd/385837": "2026-12-14",
-"https://gracklehq.com/rd/385838": "2026-12-14"
+"https://gracklehq.com/rd/385838": "2026-12-14",
+"https://gracklehq.com/rd/385839": "2026-12-14",
+"https://gracklehq.com/rd/385840": "2026-12-14",
+"https://gracklehq.com/rd/385841": "2026-12-14",
+"https://gracklehq.com/rd/385842": "2026-12-14",
+"https://gracklehq.com/rd/385843": "2026-12-14",
+"https://gracklehq.com/rd/385844": "2026-12-14"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -8672,7 +8680,8 @@
 "7862721003": "2026-12-11",
 "8009072003": "2026-12-11",
 "8014479003": "2026-12-11",
-"8228632003": "2026-12-08"
+"8228632003": "2026-12-08",
+"8229627003": "2026-12-14"
 },
 "SGDA Svizzera": {},
 "Scopely (studio)": {
@@ -31211,15 +31220,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 3,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797281152,
-"GrackleHQ": 1797280288,
+"GrackleHQ": 1797282104,
 "Remote OK": 1797281292
 },
 "pending": [],
