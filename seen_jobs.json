@@ -5628,6 +5628,7 @@
 "sr-Ubisoft2-744000166929994": "2026-12-14",
 "sr-Ubisoft2-744000166952608": "2026-12-14",
 "sr-Ubisoft2-744000166953439": "2026-12-14",
+"sr-Ubisoft2-744000166965229": "2026-12-14",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -6037,6 +6038,7 @@
 "wd-sega-JR100234": "2026-12-03",
 "wd-sega-JR100235": "2026-12-11",
 "wd-sega-JR100237": "2026-12-10",
+"wd-sega-JR100239": "2026-12-14",
 "wd-unity-JOBREQ-2514972": "2026-12-11",
 "wd-unity-JOBREQ-2515085": "2026-12-11",
 "wd-unity-JOBREQ-2615595": "2026-12-03",
@@ -6170,6 +6172,7 @@
 "wd-unity-JOBREQ-2616837": "2026-12-07",
 "wd-unity-JOBREQ-2616841": "2026-12-11",
 "wd-unity-JOBREQ-2616842": "2026-12-08",
+"wd-unity-JOBREQ-2616868": "2026-12-14",
 "welevel-ai-systems-engineer-m-f-d": "2026-12-11",
 "welevel-art-lead-m-f-d": "2026-12-11",
 "welevel-community-manager-m-f-d": "2026-12-11",
@@ -31098,11 +31101,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797259549,
-"GrackleHQ": 1797260501,
-"Remote OK": 1797259694
+"DevQuest": 1797263152,
+"GrackleHQ": 1797263236,
+"Remote OK": 1797263414
 },
 "pending": [],
 "last_digest": 1797252556
