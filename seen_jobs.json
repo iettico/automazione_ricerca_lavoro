@@ -1379,6 +1379,7 @@
 "garena-J02145119": "2026-12-11",
 "garena-J02145135": "2026-12-11",
 "garena-J02157633": "2026-12-11",
+"garena-J02159975": "2026-12-14",
 "garena-J02163763": "2026-12-11",
 "garena-J02165417": "2026-12-11",
 "garena-J02165905": "2026-12-11",
@@ -5691,6 +5692,7 @@
 "tl-quest-designer-28": "2026-12-11",
 "tl-senior-business-development-manager-digital-sales-55": "2026-12-11",
 "tl-senior-cinematic-animator-66": "2026-12-11",
+"tl-web-growth-engineer": "2026-12-14",
 "tl-writer-native-polish-34": "2026-12-11",
 "traffit-anshar-2211384fa285": "2026-12-03",
 "traffit-anshar-8e304794de4a": "2026-12-11",
@@ -7710,7 +7712,9 @@
 "https://gracklehq.com/rd/385833": "2026-12-14",
 "https://gracklehq.com/rd/385834": "2026-12-14",
 "https://gracklehq.com/rd/385835": "2026-12-14",
-"https://gracklehq.com/rd/385836": "2026-12-14"
+"https://gracklehq.com/rd/385836": "2026-12-14",
+"https://gracklehq.com/rd/385837": "2026-12-14",
+"https://gracklehq.com/rd/385838": "2026-12-14"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -31076,9 +31080,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797252348,
-"GrackleHQ": 1797253298,
-"Remote OK": 1797252478
+"DevQuest": 1797255952,
+"GrackleHQ": 1797256038,
+"Remote OK": 1797256096
 },
 "pending": [],
 "last_digest": 1797252556
