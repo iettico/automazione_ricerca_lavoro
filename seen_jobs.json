@@ -391,6 +391,7 @@
 "ashby-hyperhug-49668c23-bc49-4923-8fc2-c9d14cb8fb61": "2026-12-11",
 "ashby-hyperhug-5470c42c-1502-42aa-a3de-3ce213fb62d8": "2026-12-11",
 "ashby-hyperhug-8b40b18d-d98f-4927-8362-69aaf1c845ae": "2026-12-11",
+"ashby-hyperhug-a5c0399d-d4c0-4532-b7a1-9e51c996a8d6": "2026-12-14",
 "ashby-hyperhug-b8956252-6d26-400e-971e-f1b68c7fa860": "2026-12-11",
 "ashby-hyperhug-bd5519f4-95f9-4c0b-90f2-b191e290b1af": "2026-12-11",
 "ashby-hyperhug-ddb3a453-09ad-4adb-a79f-ae492057131d": "2026-12-11",
@@ -3795,6 +3796,7 @@
 "jazz-gamedistrict-HFOdNS4lvI": "2026-12-11",
 "jazz-gamedistrict-IlT90a8cBj": "2026-12-03",
 "jazz-gamedistrict-Rrlji3Rq3n": "2026-12-08",
+"jazz-gamedistrict-SsA7TyAbPq": "2026-12-14",
 "jazz-gamedistrict-Y63IRKqA9W": "2026-12-11",
 "jazz-gamedistrict-ZopAZDd9Ax": "2026-12-11",
 "jazz-gamedistrict-bBFVg8XNVW": "2026-12-03",
@@ -5616,6 +5618,7 @@
 "sr-Ubisoft2-744000166716554": "2026-12-11",
 "sr-Ubisoft2-744000166718669": "2026-12-11",
 "sr-Ubisoft2-744000166724359": "2026-12-11",
+"sr-Ubisoft2-744000166915615": "2026-12-14",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -6836,6 +6839,7 @@
 "https://gamejobs.co/Gameplay-Engineer-at-2K-1244": "2026-12-11",
 "https://gamejobs.co/Gameplay-Engineer-at-2K-1798": "2026-12-11",
 "https://gamejobs.co/Gaming-Talent-Pool-2027-Manila-Philippines-at-Universally-Speaking": "2026-12-04",
+"https://gamejobs.co/Generalist-Game-Designer-at-Hyperhug": "2026-12-14",
 "https://gamejobs.co/German-Lead-Linguist-at-Universally-Speaking-6389": "2026-12-09",
 "https://gamejobs.co/Gestionnaire-de-projet-Conception-et-construction-Project-Manager-Design-and-Construction-at-Unity": "2026-12-06",
 "https://gamejobs.co/Gift-Card-Expansion-Lead-APAC-at-Xsolla": "2026-12-10",
@@ -7274,6 +7278,7 @@
 "https://gamejobs.co/Supply-Chain-Services-Facilitator-at-Nintendo": "2026-12-03",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation": "2026-12-07",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation-5440": "2026-12-07",
+"https://gamejobs.co/Team-Lead-Comptable-Fournisseur-F-H-NB-at-Ubisoft": "2026-12-14",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
 "https://gamejobs.co/Team-Lead-Solutions-Integration-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Tech-Manager-at-Anshar-Studios": "2026-12-08",
@@ -14466,6 +14471,14 @@
 "gamedistrict|leaddataengineer": [
 "DevQuest",
 "2026-12-03"
+],
+"gamedistrict|productintern": [
+"DevQuest",
+"2026-12-14",
+[
+"lahore",
+"pakistan"
+]
 ],
 "gamedistrict|projectmanager": [
 "DevQuest",
@@ -31047,16 +31060,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1797245153,
-"GrackleHQ": 1797246108,
-"Remote OK": 1797245271
+"DevQuest": 1797248750,
+"GrackleHQ": 1797248838,
+"Remote OK": 1797248895
 },
 "pending": [],
 "last_digest": 1797195957
