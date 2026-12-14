@@ -3274,6 +3274,8 @@
 "gh-tripledotstudios-5056412101": "2026-12-11",
 "gh-tripledotstudios-5074033101": "2026-12-10",
 "gh-tripledotstudios-5074366101": "2026-12-11",
+"gh-tripledotstudios-5078018101": "2026-12-14",
+"gh-tripledotstudios-5078022101": "2026-12-14",
 "gh-turtlerockstudios-4748553005": "2026-12-11",
 "gh-turtlerockstudios-4752042005": "2026-12-11",
 "gh-turtlerockstudios-4753283005": "2026-12-03",
@@ -3791,6 +3793,7 @@
 "jazz-certainaffinityinc-lcpDuaTK38": "2026-12-11",
 "jazz-certainaffinityinc-xVqZX08qCD": "2026-12-11",
 "jazz-gamedistrict-0UGJisBy3p": "2026-12-11",
+"jazz-gamedistrict-3MSmxuD0j1": "2026-12-14",
 "jazz-gamedistrict-3W7y4BZt1P": "2026-12-03",
 "jazz-gamedistrict-DpaPLPaNO5": "2026-12-11",
 "jazz-gamedistrict-HFOdNS4lvI": "2026-12-11",
@@ -4595,6 +4598,7 @@
 "miniclip-1871": "2026-12-11",
 "miniclip-1873": "2026-12-11",
 "miniclip-1879": "2026-12-11",
+"miniclip-1880": "2026-12-14",
 "moka-firstfun-02901c51-4786-4242-87da-9bcb6039c506": "2026-12-11",
 "moka-firstfun-40ba83b6-aa9b-4f58-91c7-170e00ed1a45": "2026-12-11",
 "moka-firstfun-4153c0c7-cd56-438c-8b97-5aeda8fac9a6": "2026-12-11",
@@ -4973,6 +4977,7 @@
 "rec-11bitstudios-2820402": "2026-12-11",
 "rec-11bitstudios-2820939": "2026-12-11",
 "rec-11bitstudios-2821049": "2026-12-11",
+"rec-11bitstudios-2870545": "2026-12-14",
 "rec-cipsoft-2337274": "2026-12-11",
 "rec-cipsoft-2668016": "2026-12-11",
 "rec-companiongroupltd-2222398": "2026-12-11",
@@ -5619,6 +5624,7 @@
 "sr-Ubisoft2-744000166718669": "2026-12-11",
 "sr-Ubisoft2-744000166724359": "2026-12-11",
 "sr-Ubisoft2-744000166915615": "2026-12-14",
+"sr-Ubisoft2-744000166929994": "2026-12-14",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -26272,13 +26278,14 @@
 "2026-12-03"
 ],
 "tripledotstudios|unitygamedeveloper": [
-"GameJobs.co",
-"2026-12-11",
+"DevQuest",
+"2026-12-14",
 [
 "borough",
 "lion",
 "minsk",
-"red"
+"red",
+"turkey"
 ]
 ],
 "tripledotstudios|unitysoftwareengineer": [
@@ -31063,10 +31070,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797248750,
+"DevQuest": 1797252348,
 "GrackleHQ": 1797251492,
-"Remote OK": 1797248895
+"Remote OK": 1797252478
 },
 "pending": [],
-"last_digest": 1797195957
+"last_digest": 1797252556
 }
