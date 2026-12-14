@@ -7726,6 +7726,7 @@
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
 "https://ingamejob.com/en/job/2d-animator-after-effects-freelance": "2026-12-03",
+"https://ingamejob.com/en/job/2d-animator-spine-slot-games-remote": "2026-12-14",
 "https://ingamejob.com/en/job/2d-middle-animator-spine": "2026-12-11",
 "https://ingamejob.com/en/job/3d-animator-175": "2026-12-11",
 "https://ingamejob.com/en/job/3d-artist-176": "2026-12-11",
@@ -31089,15 +31090,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797259549,
-"GrackleHQ": 1797258692,
+"GrackleHQ": 1797260501,
 "Remote OK": 1797259694
 },
 "pending": [],
