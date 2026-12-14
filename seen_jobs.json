@@ -7357,6 +7357,7 @@
 "https://gamejobs.co/Team-Lead-Comptable-Fournisseur-F-H-NB-at-Ubisoft": "2026-12-14",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
 "https://gamejobs.co/Team-Lead-Solutions-Integration-at-Ubisoft": "2026-12-11",
+"https://gamejobs.co/Tech-Lead-Engine-at-Star-Stable-Entertainment": "2026-12-14",
 "https://gamejobs.co/Tech-Manager-at-Anshar-Studios": "2026-12-08",
 "https://gamejobs.co/Tech-QA-Lead-at-CD-Projekt-3440": "2026-12-03",
 "https://gamejobs.co/Tech-Support-Engineer-I-at-Keywords-Studios": "2026-12-08",
@@ -31209,13 +31210,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797277551,
-"GrackleHQ": 1797277629,
+"GrackleHQ": 1797280288,
 "Remote OK": 1797277692
 },
 "pending": [],
