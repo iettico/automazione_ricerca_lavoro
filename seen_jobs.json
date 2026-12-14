@@ -3095,6 +3095,7 @@
 "gh-sonyinteractiveentertainmentglobal-6281695004": "2026-12-08",
 "gh-sonyinteractiveentertainmentglobal-6282010004": "2026-12-07",
 "gh-sonyinteractiveentertainmentglobal-6282401004": "2026-12-07",
+"gh-sonyinteractiveentertainmentglobal-6284008004": "2026-12-14",
 "gh-sonyinteractiveentertainmentglobal-6288445004": "2026-12-10",
 "gh-tactilegames-4319957101": "2026-12-11",
 "gh-tactilegames-5000613101": "2026-12-03",
@@ -3347,6 +3348,7 @@
 "gh-zyngacareers-5814544004": "2026-12-11",
 "gh-zyngacareers-6119743004": "2026-12-11",
 "gh-zyngacareers-6133275004": "2026-12-11",
+"gh-zyngacareers-6173340004": "2026-12-14",
 "gh-zyngacareers-6192261004": "2026-12-03",
 "gh-zyngacareers-6192513004": "2026-12-11",
 "gh-zyngacareers-6199607004": "2026-12-11",
@@ -9090,7 +9092,8 @@
 "744000166693129": "2026-12-11",
 "744000166716554": "2026-12-11",
 "744000166718669": "2026-12-11",
-"744000166724359": "2026-12-11"
+"744000166724359": "2026-12-11",
+"744000166915615": "2026-12-14"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -31046,9 +31049,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797241551,
+"DevQuest": 1797245153,
 "GrackleHQ": 1797244287,
-"Remote OK": 1797241682
+"Remote OK": 1797245271
 },
 "pending": [],
 "last_digest": 1797195957
