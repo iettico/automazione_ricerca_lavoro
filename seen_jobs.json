@@ -778,7 +778,7 @@
 "av-ea-216286": "2026-12-11",
 "av-ea-216296": "2026-12-11",
 "av-ea-216297": "2026-12-11",
-"av-ea-216301": "2026-12-03",
+"av-ea-216301": "2026-12-14",
 "av-ea-216314": "2026-12-11",
 "av-ea-216318": "2026-12-11",
 "av-ea-216324": "2026-12-11",
@@ -1212,6 +1212,7 @@
 "cygames-0000158": "2026-12-11",
 "cygames-0000171": "2026-12-11",
 "cygames-0000176": "2026-12-11",
+"cygames-0000178": "2026-12-14",
 "cygames-0000180": "2026-12-11",
 "cygames-0000199": "2026-12-11",
 "cygames-0000203": "2026-12-11",
@@ -5207,6 +5208,7 @@
 "sr-CDPROJEKTRED-744000166423149": "2026-12-10",
 "sr-CDPROJEKTRED-744000166460289": "2026-12-10",
 "sr-CDPROJEKTRED-744000166744809": "2026-12-11",
+"sr-CDPROJEKTRED-744000166895352": "2026-12-14",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -7998,6 +8000,7 @@
 "8963196002": "2026-12-11"
 },
 "Remote Game Jobs": {
+"https://remotegamejobs.com/jobs/arenanet-senior-design-manager-remote-job": "2026-12-14",
 "https://remotegamejobs.com/jobs/believer-entertainment-game-capture-artist-unreal-remote-job-b70c267d-5bde-43af-8eab-cdf8b10e915f": "2026-12-03",
 "https://remotegamejobs.com/jobs/cosmographic-software-llc-technical-lead-remote-job": "2026-12-11",
 "https://remotegamejobs.com/jobs/envar-studio-project-manager-3d-tech-art-remote-job": "2026-12-11",
@@ -31037,11 +31040,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797237954,
-"GrackleHQ": 1797238899,
-"Remote OK": 1797238081
+"DevQuest": 1797241551,
+"GrackleHQ": 1797241638,
+"Remote OK": 1797241682
 },
 "pending": [],
 "last_digest": 1797195957
