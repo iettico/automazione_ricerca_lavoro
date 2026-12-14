@@ -3362,6 +3362,7 @@
 "gh-zyngacareers-5724174004": "2026-12-03",
 "gh-zyngacareers-5814544004": "2026-12-11",
 "gh-zyngacareers-6119743004": "2026-12-11",
+"gh-zyngacareers-6123790004": "2026-12-14",
 "gh-zyngacareers-6133275004": "2026-12-11",
 "gh-zyngacareers-6173340004": "2026-12-14",
 "gh-zyngacareers-6192261004": "2026-12-03",
@@ -4651,7 +4652,7 @@
 "mscareers-1970393557041533": "2026-12-11",
 "mscareers-1970393557041535": "2026-12-11",
 "mscareers-1970393557048157": "2026-12-12",
-"mscareers-1970393557113747": "2026-12-04",
+"mscareers-1970393557113747": "2026-12-14",
 "mscareers-1970393557114622": "2026-12-10",
 "mscareers-1970393557130783": "2026-12-10",
 "nc-154": "2026-12-11",
@@ -4888,6 +4889,7 @@
 "ph-blizzard-R028271": "2026-12-11",
 "ph-blizzard-R028273": "2026-12-11",
 "ph-blizzard-R028300": "2026-12-11",
+"ph-blizzard-R028301": "2026-12-14",
 "ph-blizzard-R028303": "2026-12-11",
 "ph-blizzard-R028307": "2026-12-11",
 "ph-blizzard-R028327": "2026-12-11",
@@ -4936,6 +4938,7 @@
 "ph-wbgames-R000107473": "2026-12-11",
 "ph-wbgames-R000107616": "2026-12-11",
 "ph-wbgames-R000108894": "2026-12-11",
+"ph-wbgames-R000108926": "2026-12-14",
 "ph-wbgames-R000109059": "2026-12-11",
 "ph-wbgames-R000109226": "2026-12-11",
 "ph-wbgames-R000109849": "2026-12-11",
@@ -6354,6 +6357,7 @@
 "wk-lockwood-F3F2151624": "2026-12-14",
 "wk-longdue-games-579DEF8A0C": "2026-12-12",
 "wk-longdue-games-E21B1FD069": "2026-12-11",
+"wk-mythwright-471CEF71FD": "2026-12-14",
 "wk-mythwright-8C03402C59": "2026-12-11",
 "wk-mythwright-B6A0852A04": "2026-12-11",
 "wk-pulsegames-22A0EC4E59": "2026-12-03",
@@ -6478,6 +6482,7 @@
 "wk-team-17-digital-D93B3223A5": "2026-12-11",
 "wk-velanstudios-05E75D2815": "2026-12-11",
 "wk-velanstudios-1A0B5B8671": "2026-12-11",
+"wk-velanstudios-23CA8C5A88": "2026-12-14",
 "wk-velanstudios-3422DBF1D7": "2026-12-11",
 "wk-velanstudios-4757718753": "2026-12-11",
 "wk-velanstudios-4C813036B1": "2026-12-11",
@@ -7100,6 +7105,7 @@
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
 "https://gamejobs.co/SMM-Specialist-at-RetroStyle-Games": "2026-12-08",
 "https://gamejobs.co/Sales-Operations-Specialist-at-Aristocrat-7427": "2026-12-12",
+"https://gamejobs.co/Scout-Lead-at-Raw-Fury": "2026-12-14",
 "https://gamejobs.co/Security-Site-Reliability-Specialist-at-Ubisoft-3679": "2026-12-09",
 "https://gamejobs.co/Security-Specialist-Digital-Fraud-at-Ubisoft-6799": "2026-12-11",
 "https://gamejobs.co/Security-Specialist-at-Ubisoft-3385": "2026-12-09",
@@ -31200,23 +31206,15 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797273951,
-"GrackleHQ": 1797274902,
-"Remote OK": 1797274072
+"DevQuest": 1797277551,
+"GrackleHQ": 1797277629,
+"Remote OK": 1797277692
 },
-"pending": [
-{
-"title": "Développeur back-end sénior, plateforme de serveurs dédiés",
-"company": "Epic Games",
-"location": "London, United Kingdom",
-"url": "https://gamejobs.co/D%c3%a9veloppeur-back-end-s%c3%a9nior-plateforme-de-serveurs-d%c3%a9di%c3%a9s-at-Epic-Games",
-"why": "keyword solo nella descrizione (Unreal, 3D) - GameJobs.co"
-}
-],
-"last_digest": 1797274160
+"pending": [],
+"last_digest": 1797277756
 }
