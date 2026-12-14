@@ -7263,6 +7263,7 @@
 "https://gamejobs.co/Sp%c3%a9cialiste-s%c3%a9curit%c3%a9-at-Ubisoft-6697": "2026-12-09",
 "https://gamejobs.co/Sp%c3%a9cialiste-s%c3%a9curit%c3%a9-at-Ubisoft-9061": "2026-12-11",
 "https://gamejobs.co/Sp%c3%a9cialiste-s%c3%a9curit%c3%a9-infonuagique-at-Ubisoft-9385": "2026-12-09",
+"https://gamejobs.co/Specialista-specialistka-u%c5%beivatelsk%c3%a9-podpory-at-Warhorse-Studios": "2026-12-14",
 "https://gamejobs.co/Sr-Analyst-Platform-Business-Strategy-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Sr-Data-Developer-at-Ubisoft-6861": "2026-12-03",
 "https://gamejobs.co/Sr-Data-Engineer-at-Unity": "2026-12-03",
@@ -7297,6 +7298,7 @@
 "https://gamejobs.co/Studio-Art-Director-at-Mob-Entertainment": "2026-12-11",
 "https://gamejobs.co/Studio-Coordinator-at-Keywords-Studios": "2026-12-03",
 "https://gamejobs.co/Studio-Production-Director-at-Virtuos-6472": "2026-12-07",
+"https://gamejobs.co/Supplemental-TA-PRJ-1000-Stachnik-and-Ganulin-S27-at-Digipen": "2026-12-14",
 "https://gamejobs.co/Supply-Chain-Services-Facilitator-at-Nintendo": "2026-12-03",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation": "2026-12-07",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation-5440": "2026-12-07",
@@ -7334,6 +7336,8 @@
 "https://gamejobs.co/Visual-Designer-Aeos-Films-at-Aeos-Games": "2026-12-11",
 "https://gamejobs.co/Voice-Designer-Far-Cry-at-Ubisoft-1691": "2026-12-08",
 "https://gamejobs.co/Volume-Recruiter-at-Side": "2026-12-07",
+"https://gamejobs.co/Web-Growth-Engineer-at-Techland": "2026-12-14",
+"https://gamejobs.co/Web-Growth-Engineer-at-Techland-129": "2026-12-14",
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Werkstudent-all-genders-Sales-Trade-Marketing-at-Plaion": "2026-12-10",
 "https://gamejobs.co/Wissenschaftsredakteur-in-Online-all-gender-at-btf-bildundtonfabrik": "2026-12-04",
@@ -12268,6 +12272,13 @@
 "digipen|studenttaprj1000introductiontoproductionstachnikganulins27": [
 "GameJobs.co",
 "2026-12-10",
+[
+"redmond"
+]
+],
+"digipen|supplementaltaprj1000stachnikandganulins27": [
+"GameJobs.co",
+"2026-12-14",
 [
 "redmond"
 ]
@@ -31105,10 +31116,6 @@
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
@@ -31117,5 +31124,5 @@
 "Remote OK": 1797263414
 },
 "pending": [],
-"last_digest": 1797252556
+"last_digest": 1797265119
 }
