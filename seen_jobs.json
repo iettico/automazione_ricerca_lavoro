@@ -5626,6 +5626,8 @@
 "sr-Ubisoft2-744000166724359": "2026-12-11",
 "sr-Ubisoft2-744000166915615": "2026-12-14",
 "sr-Ubisoft2-744000166929994": "2026-12-14",
+"sr-Ubisoft2-744000166952608": "2026-12-14",
+"sr-Ubisoft2-744000166953439": "2026-12-14",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -5677,6 +5679,7 @@
 "superplay-85.079": "2026-12-11",
 "superplay-88.E47": "2026-12-11",
 "superplay-9E.667": "2026-12-08",
+"superplay-C7.47D": "2026-12-14",
 "superplay-CC.374": "2026-12-11",
 "superplay-DB.47E": "2026-12-11",
 "superplay-ED.575": "2026-12-11",
@@ -6719,6 +6722,7 @@
 "https://gamejobs.co/Brand-Manager-Japan-Market-at-thatgamecompany-4190": "2026-12-04",
 "https://gamejobs.co/Build-Engineer-DevOps-at-CD-Projekt-5164": "2026-12-04",
 "https://gamejobs.co/Build-and-Release-Engineer-HSS-at-Apple": "2026-12-03",
+"https://gamejobs.co/Business-Development-Director-at-Sumo-Digital": "2026-12-14",
 "https://gamejobs.co/Business-Development-Manager-North-America-at-Supercell": "2026-12-03",
 "https://gamejobs.co/Business-Intelligence-Engineer-Amazon-Games-at-Amazon-9615": "2026-12-12",
 "https://gamejobs.co/C-%e6%b8%b8-%e6%88%8f-%e5%bc%80-%e5%8f%91-%e5%9f%b9-%e8%ae%ad-%e7%94%9f-at-Virtuos-3290": "2026-12-14",
@@ -6768,6 +6772,8 @@
 "https://gamejobs.co/Customer-Experience-Specialist-at-Sony-Playstation-5365": "2026-12-03",
 "https://gamejobs.co/D%c3%a9veloppeur-euse-de-Donn%c3%a9es-Senior-at-Ubisoft-7517": "2026-12-03",
 "https://gamejobs.co/D%c3%a9veloppeur-euse-logiciel-full-stack-S%c3%a9curit%c3%a9-applicative-AppSec-at-Ubisoft": "2026-12-11",
+"https://gamejobs.co/D%c3%a9veloppeur-euse-logiciel-full-stack-S%c3%a9curit%c3%a9-applicative-AppSec-at-Ubisoft-3643": "2026-12-14",
+"https://gamejobs.co/D%c3%a9veloppeur-euse-logiciel-full-stack-S%c3%a9curit%c3%a9-applicative-AppSec-at-Ubisoft-7400": "2026-12-14",
 "https://gamejobs.co/D%c3%a9veloppeur-infonuagique-at-Ubisoft": "2026-12-09",
 "https://gamejobs.co/D%c3%a9veloppeuse-D%c3%a9veloppeur-de-donn%c3%a9es-Bloomberg-TGQF-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/D%c3%a9veloppeuse-D%c3%a9veloppeur-de-donn%c3%a9es-TGQF-at-Ubisoft": "2026-12-09",
@@ -7152,6 +7158,7 @@
 "https://gamejobs.co/Senior-Network-Engineer-Backbone-Edge-Network-at-Roblox": "2026-12-06",
 "https://gamejobs.co/Senior-Network-Engineer-Backbone-Edge-Network-at-Roblox-125": "2026-12-06",
 "https://gamejobs.co/Senior-Network-Engineer-at-Kabam": "2026-12-03",
+"https://gamejobs.co/Senior-Online-Programmer-F-H-NB-at-Ubisoft": "2026-12-14",
 "https://gamejobs.co/Senior-Performance-Manager-Unity-Ads-at-Unity": "2026-12-04",
 "https://gamejobs.co/Senior-Power-BI-Developer-at-CD-Projekt": "2026-12-09",
 "https://gamejobs.co/Senior-Power-BI-Developer-at-CD-Projekt-110": "2026-12-10",
@@ -9118,7 +9125,8 @@
 "744000166915615": "2026-12-14",
 "744000166929994": "2026-12-14",
 "744000166952608": "2026-12-14",
-"744000166953439": "2026-12-14"
+"744000166953439": "2026-12-14",
+"744000166965229": "2026-12-14"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -31088,9 +31096,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797255952,
+"DevQuest": 1797259549,
 "GrackleHQ": 1797258692,
-"Remote OK": 1797256096
+"Remote OK": 1797259694
 },
 "pending": [],
 "last_digest": 1797252556
