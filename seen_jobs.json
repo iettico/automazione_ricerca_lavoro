@@ -31013,13 +31013,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797205556,
-"GrackleHQ": 1797205636,
+"GrackleHQ": 1797208289,
 "Remote OK": 1797205804
 },
 "pending": [],
