@@ -2366,6 +2366,7 @@
 "gh-riotgames-8461106": "2026-12-10",
 "gh-riotgames-8469680": "2026-12-10",
 "gh-riotgames-8471352": "2026-12-11",
+"gh-riotgames-8477821": "2026-12-14",
 "gh-roblox-7309267": "2026-12-11",
 "gh-roblox-7332473": "2026-12-11",
 "gh-roblox-7351220": "2026-12-11",
@@ -3728,6 +3729,7 @@
 "hrmos-square-enix-230100013": "2026-12-11",
 "hrmos-square-enix-230100014": "2026-12-11",
 "hrmos-square-enix-230100015": "2026-12-08",
+"hrmos-square-enix-230100016": "2026-12-14",
 "hrmos-square-enix-230100102": "2026-12-11",
 "hrmos-square-enix-810100001": "2026-12-11",
 "hrmos-square-enix-810100040": "2026-12-11",
@@ -31021,9 +31023,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797219957,
+"DevQuest": 1797223550,
 "GrackleHQ": 1797222685,
-"Remote OK": 1797220082
+"Remote OK": 1797223669
 },
 "pending": [],
 "last_digest": 1797195957
