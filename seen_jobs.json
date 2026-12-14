@@ -2390,6 +2390,7 @@
 "gh-riotgames-8469680": "2026-12-10",
 "gh-riotgames-8471352": "2026-12-11",
 "gh-riotgames-8477821": "2026-12-14",
+"gh-riotgames-8477972": "2026-12-14",
 "gh-roblox-7309267": "2026-12-11",
 "gh-roblox-7332473": "2026-12-11",
 "gh-roblox-7351220": "2026-12-11",
@@ -4174,6 +4175,7 @@
 "lever-jamcity-c24ab9d5-1161-4fe3-878c-08794e4592e0": "2026-12-11",
 "lever-jamcity-c9dc208a-6f1b-45af-8b34-e7ffad8c6da9": "2026-12-11",
 "lever-kabam-0f341ed2-d024-4f7e-801c-a744727ae160": "2026-12-11",
+"lever-kabam-10f1dba0-43e4-46a3-aa36-8497e9b1d277": "2026-12-14",
 "lever-kabam-1c709072-b282-4c55-a860-8cc44e28ba07": "2026-12-11",
 "lever-kabam-20523f91-a4e9-49f6-ae3b-d41b891ed8d4": "2026-12-03",
 "lever-kabam-2ad08d8e-ab01-42b2-81b4-13da45d75f20": "2026-12-11",
@@ -5857,10 +5859,11 @@
 "tt-plummygames-8291137": "2026-12-03",
 "tt-plummygames-8544480": "2026-12-03",
 "tt-plummygames-8788465": "2026-12-03",
-"tt-rawfury-7595576": "2026-12-03",
+"tt-rawfury-7595576": "2026-12-14",
 "tt-rawfury-8790778": "2026-12-11",
 "tt-rawfury-8857202": "2026-12-08",
 "tt-rawfury-8883610": "2026-12-14",
+"tt-rawfury-8885785": "2026-12-14",
 "tt-rawpowergames-5969751": "2026-12-11",
 "tt-sandboxinteractive-8381298": "2026-12-11",
 "tt-sandboxinteractive-8759334": "2026-12-11",
@@ -31251,11 +31254,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797288361,
-"GrackleHQ": 1797289302,
-"Remote OK": 1797288505
+"DevQuest": 1797291962,
+"GrackleHQ": 1797292047,
+"Remote OK": 1797292111
 },
 "pending": [],
 "last_digest": 1797286712
