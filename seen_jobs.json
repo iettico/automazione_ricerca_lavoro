@@ -8033,7 +8033,8 @@
 "8949452002": "2026-12-11",
 "8951587002": "2026-12-11",
 "8955888002": "2026-12-11",
-"8963196002": "2026-12-11"
+"8963196002": "2026-12-11",
+"8985344002": "2026-12-14"
 },
 "Remote Game Jobs": {
 "https://remotegamejobs.com/jobs/arenanet-senior-design-manager-remote-job": "2026-12-14",
@@ -20432,6 +20433,13 @@
 "remedy|pharmacytechniciansterilecompounding2535hour": [
 "Remedy (studio)",
 "2026-12-03"
+],
+"remedy|pharmacytechniciantechniciantrainee": [
+"Remedy (studio)",
+"2026-12-14",
+[
+"houston"
+]
 ],
 "remedy|seniorproductmanager": [
 "Remedy (studio)",
