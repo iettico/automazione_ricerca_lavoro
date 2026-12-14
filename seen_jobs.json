@@ -1000,6 +1000,7 @@
 "av-ea-216962": "2026-12-08",
 "av-ea-216963": "2026-12-10",
 "av-ea-216964": "2026-12-08",
+"av-ea-216967": "2026-12-14",
 "av-ea-216969": "2026-12-10",
 "av-ea-216970": "2026-12-10",
 "av-ea-216971": "2026-12-09",
@@ -3380,6 +3381,7 @@
 "gh-zyngacareers-6270418004": "2026-12-12",
 "gh-zyngacareers-6270839004": "2026-12-11",
 "gh-zyngacareers-6272489004": "2026-12-11",
+"gh-zyngacareers-6273369004": "2026-12-14",
 "gh-zyngacareers-6279730004": "2026-12-09",
 "gh-zyngacareers-6281605004": "2026-12-07",
 "gh-zyngacareers-6289723004": "2026-12-11",
@@ -4719,6 +4721,7 @@
 "ora-CX_1-2377": "2026-12-07",
 "ora-CX_1-2378": "2026-12-07",
 "ora-CX_1-2380": "2026-12-10",
+"ora-CX_1-2381": "2026-12-14",
 "ora-CX_1-791": "2026-12-11",
 "owlcat-202": "2026-12-11",
 "owlcat-251": "2026-12-03",
@@ -7671,7 +7674,16 @@
 "https://gracklehq.com/rd/385824": "2026-12-12",
 "https://gracklehq.com/rd/385825": "2026-12-12",
 "https://gracklehq.com/rd/385826": "2026-12-12",
-"https://gracklehq.com/rd/385827": "2026-12-13"
+"https://gracklehq.com/rd/385827": "2026-12-13",
+"https://gracklehq.com/rd/385828": "2026-12-14",
+"https://gracklehq.com/rd/385829": "2026-12-14",
+"https://gracklehq.com/rd/385830": "2026-12-14",
+"https://gracklehq.com/rd/385831": "2026-12-14",
+"https://gracklehq.com/rd/385832": "2026-12-14",
+"https://gracklehq.com/rd/385833": "2026-12-14",
+"https://gracklehq.com/rd/385834": "2026-12-14",
+"https://gracklehq.com/rd/385835": "2026-12-14",
+"https://gracklehq.com/rd/385836": "2026-12-14"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -31025,9 +31037,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797230752,
-"GrackleHQ": 1797231705,
-"Remote OK": 1797230879
+"DevQuest": 1797234353,
+"GrackleHQ": 1797234436,
+"Remote OK": 1797234493
 },
 "pending": [],
 "last_digest": 1797195957
