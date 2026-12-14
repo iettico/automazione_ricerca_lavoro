@@ -934,6 +934,7 @@
 "av-ea-216726": "2026-12-03",
 "av-ea-216727": "2026-12-03",
 "av-ea-216735": "2026-12-03",
+"av-ea-216736": "2026-12-14",
 "av-ea-216737": "2026-12-11",
 "av-ea-216738": "2026-12-11",
 "av-ea-216739": "2026-12-11",
@@ -1813,6 +1814,11 @@
 "gh-epicgames-6284373004": "2026-12-09",
 "gh-epicgames-6284375004": "2026-12-09",
 "gh-epicgames-6286042004": "2026-12-10",
+"gh-epicgames-6291555004": "2026-12-14",
+"gh-epicgames-6291589004": "2026-12-14",
+"gh-epicgames-6291761004": "2026-12-14",
+"gh-epicgames-6291825004": "2026-12-14",
+"gh-epicgames-6291841004": "2026-12-14",
 "gh-firaxis-6270031003": "2026-12-11",
 "gh-firesprite-6115299004": "2026-12-11",
 "gh-hangar13-7611930003": "2026-12-11",
@@ -2867,6 +2873,7 @@
 "gh-scopely-5502044008": "2026-12-08",
 "gh-scopely-5502926008": "2026-12-12",
 "gh-scopely-5502933008": "2026-12-12",
+"gh-scopely-5505908008": "2026-12-14",
 "gh-scopely-5505996008": "2026-12-10",
 "gh-scopely-5506238008": "2026-12-09",
 "gh-scopely-5506279008": "2026-12-09",
@@ -4762,6 +4769,7 @@
 "personio-remotecontrol-2842609": "2026-12-11",
 "personio-remotecontrol-2885818": "2026-12-11",
 "personio-remotecontrol-2926463": "2026-12-08",
+"personio-remotecontrol-2933844": "2026-12-14",
 "pg-playground-747": "2026-12-11",
 "pg-playground-748": "2026-12-11",
 "pg-playground-749": "2026-12-11",
@@ -5226,6 +5234,7 @@
 "sr-CDPROJEKTRED-744000166460289": "2026-12-10",
 "sr-CDPROJEKTRED-744000166744809": "2026-12-11",
 "sr-CDPROJEKTRED-744000166895352": "2026-12-14",
+"sr-CDPROJEKTRED-744000167010989": "2026-12-14",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -6279,6 +6288,7 @@
 "wk-homa-games-1FB4EAD7A6": "2026-12-11",
 "wk-homa-games-25E684DA8E": "2026-12-03",
 "wk-homa-games-26F5B5EA13": "2026-12-11",
+"wk-homa-games-2FBBFD7D2E": "2026-12-14",
 "wk-homa-games-4959AB03BD": "2026-12-11",
 "wk-homa-games-4C002B4690": "2026-12-11",
 "wk-homa-games-575F735176": "2026-12-11",
@@ -6471,6 +6481,7 @@
 "wk-velanstudios-3422DBF1D7": "2026-12-11",
 "wk-velanstudios-4757718753": "2026-12-11",
 "wk-velanstudios-4C813036B1": "2026-12-11",
+"wk-velanstudios-949FB5566B": "2026-12-14",
 "wk-velanstudios-D08889DCD2": "2026-12-11",
 "wk-vertigogames-0867451903": "2026-12-11",
 "wk-vertigogames-09D54B426E": "2026-12-11",
@@ -11654,6 +11665,17 @@
 "center"
 ]
 ],
+"chimeraentertainment|vfxartistfmd": [
+"DevQuest",
+"2026-12-14",
+[
+"advent",
+"business",
+"cebu",
+"center",
+"philippines"
+]
+],
 "cigames|openapplication": [
 "DevQuest",
 "2026-12-03"
@@ -13119,7 +13141,10 @@
 ],
 "electronicartshq|associatequalitydesigner": [
 "DevQuest",
-"2026-12-03"
+"2026-12-14",
+[
+"orlando"
+]
 ],
 "electronicartshq|associatequalitydesignerfrostbite12monthscontract": [
 "DevQuest",
@@ -31148,10 +31173,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797270351,
+"DevQuest": 1797273951,
 "GrackleHQ": 1797273096,
-"Remote OK": 1797270599
+"Remote OK": 1797274072
 },
 "pending": [],
-"last_digest": 1797270672
+"last_digest": 1797274160
 }
