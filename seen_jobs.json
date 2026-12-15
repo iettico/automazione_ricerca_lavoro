@@ -7971,7 +7971,13 @@
 "https://gracklehq.com/rd/385879": "2026-12-15",
 "https://gracklehq.com/rd/385880": "2026-12-15",
 "https://gracklehq.com/rd/385881": "2026-12-15",
-"https://gracklehq.com/rd/385882": "2026-12-15"
+"https://gracklehq.com/rd/385882": "2026-12-15",
+"https://gracklehq.com/rd/385883": "2026-12-15",
+"https://gracklehq.com/rd/385884": "2026-12-15",
+"https://gracklehq.com/rd/385885": "2026-12-15",
+"https://gracklehq.com/rd/385886": "2026-12-15",
+"https://gracklehq.com/rd/385887": "2026-12-15",
+"https://gracklehq.com/rd/385888": "2026-12-15"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -9068,7 +9074,8 @@
 "5506383008": "2026-12-09",
 "5507614008": "2026-12-10",
 "5511172008": "2026-12-15",
-"5511179008": "2026-12-15"
+"5511179008": "2026-12-15",
+"5511720008": "2026-12-15"
 },
 "Supercell (studio)": {
 "02a78110-9325-467a-aa3f-cb0519d6adf4": "2026-12-11",
@@ -31504,7 +31511,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1797360350,
-"GrackleHQ": 1797360435,
+"GrackleHQ": 1797363081,
 "Remote OK": 1797360484
 },
 "pending": [],
