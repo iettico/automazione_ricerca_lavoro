@@ -3836,6 +3836,7 @@
 "jazz-gamedistrict-ZopAZDd9Ax": "2026-12-11",
 "jazz-gamedistrict-bBFVg8XNVW": "2026-12-03",
 "jazz-gamedistrict-eT2Ud7KCCK": "2026-12-03",
+"jazz-gamedistrict-gnIn3EZqKD": "2026-12-15",
 "jazz-gamedistrict-heUkETIdgP": "2026-12-11",
 "jazz-gamedistrict-idM4x5aBQt": "2026-12-11",
 "jazz-gamedistrict-l5FbQXUtAB": "2026-12-11",
@@ -6223,6 +6224,7 @@
 "wd-unity-JOBREQ-2616837": "2026-12-15",
 "wd-unity-JOBREQ-2616841": "2026-12-11",
 "wd-unity-JOBREQ-2616842": "2026-12-08",
+"wd-unity-JOBREQ-2616863": "2026-12-15",
 "wd-unity-JOBREQ-2616868": "2026-12-14",
 "welevel-ai-systems-engineer-m-f-d": "2026-12-11",
 "welevel-art-lead-m-f-d": "2026-12-11",
@@ -6275,6 +6277,7 @@
 "wk-crazymaplestudio-3733EB942E": "2026-12-11",
 "wk-crazymaplestudio-682802AF76": "2026-12-11",
 "wk-crazymaplestudio-68BF539E85": "2026-12-11",
+"wk-crazymaplestudio-6B4CA1A11D": "2026-12-15",
 "wk-crazymaplestudio-76C42BBC3B": "2026-12-11",
 "wk-crazymaplestudio-B780A35D5F": "2026-12-11",
 "wk-crazymaplestudio-E0C76EB812": "2026-12-11",
@@ -14708,6 +14711,15 @@
 "gamedistrict|leaddataengineer": [
 "DevQuest",
 "2026-12-03"
+],
+"gamedistrict|liveopsintern": [
+"DevQuest",
+"2026-12-15",
+[
+"lahore",
+"pakistan",
+"punjab"
+]
 ],
 "gamedistrict|productintern": [
 "DevQuest",
@@ -31347,9 +31359,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797320751,
-"GrackleHQ": 1797321702,
-"Remote OK": 1797320890
+"DevQuest": 1797324352,
+"GrackleHQ": 1797324432,
+"Remote OK": 1797324489
 },
 "pending": [],
 "last_digest": 1797293032
