@@ -7216,6 +7216,7 @@
 "https://gamejobs.co/QA-Engineer-Unpublished-R-D-Product-at-Riot-Games-149": "2026-12-09",
 "https://gamejobs.co/QA-Engineer-at-Aristocrat-3844": "2026-12-08",
 "https://gamejobs.co/QA-Engineer-at-Artifex-Mundi": "2026-12-09",
+"https://gamejobs.co/QA-Engineer-at-Artifex-Mundi-4716": "2026-12-15",
 "https://gamejobs.co/QA-Lead-Space-Engineers-franchise-at-Keen-Software-House": "2026-12-03",
 "https://gamejobs.co/QA-Lead-at-Nexon-2535": "2026-12-05",
 "https://gamejobs.co/QA-Tester-at-Nexon-6622": "2026-12-05",
@@ -8586,6 +8587,7 @@
 "8415160": "2026-12-11",
 "8415169": "2026-12-11",
 "8416254": "2026-12-08",
+"8434994": "2026-12-15",
 "8438885": "2026-12-10",
 "8440473": "2026-12-12",
 "8440571": "2026-12-12",
@@ -10615,6 +10617,11 @@
 "artexsoftwaregmbh|socialmediainternmfd": [
 "Games-Career",
 "2026-12-03"
+],
+"artifexmundi|qaengineer": [
+"GameJobs.co",
+"2026-12-15",
+[]
 ],
 "artstudio|freelance2dartistwantedforslotgamesmultiplestyles": [
 "ArtStation Jobs",
@@ -31552,9 +31559,17 @@
 "health": {},
 "last_run": {
 "DevQuest": 1797367563,
-"GrackleHQ": 1797367648,
+"GrackleHQ": 1797370288,
 "Remote OK": 1797367704
 },
-"pending": [],
+"pending": [
+{
+"title": "QA Engineer",
+"company": "Artifex Mundi",
+"location": "Remote",
+"url": "https://gamejobs.co/QA-Engineer-at-Artifex-Mundi-4716",
+"why": "keyword solo nella descrizione (Unity) - GameJobs.co"
+}
+],
 "last_digest": 1797367777
 }
