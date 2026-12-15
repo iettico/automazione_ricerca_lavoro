@@ -1539,6 +1539,7 @@
 "gh-2k-8206165003": "2026-12-11",
 "gh-2k-8208872003": "2026-12-11",
 "gh-2k-8210708003": "2026-12-11",
+"gh-2k-8214466003": "2026-12-15",
 "gh-2k-8214468003": "2026-12-11",
 "gh-2k-8217300003": "2026-12-11",
 "gh-2k-8217342003": "2026-12-11",
@@ -2925,6 +2926,7 @@
 "gh-sonyinteractiveentertainmentglobal-5983553004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-5983598004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-5985221004": "2026-12-11",
+"gh-sonyinteractiveentertainmentglobal-5985600004": "2026-12-15",
 "gh-sonyinteractiveentertainmentglobal-5988338004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-5988572004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-5996147004": "2026-12-11",
@@ -6329,6 +6331,7 @@
 "wk-goliathgroup-BF695C574F": "2026-12-11",
 "wk-goliathgroup-D0FB42B120": "2026-12-03",
 "wk-goliathgroup-D1FE386575": "2026-12-11",
+"wk-goliathgroup-DB2B9F10CA": "2026-12-15",
 "wk-goliathgroup-DD63E3B041": "2026-12-03",
 "wk-goliathgroup-EDA8F0AEFC": "2026-12-11",
 "wk-goliathgroup-EF7B6A7CA5": "2026-12-11",
@@ -6408,6 +6411,7 @@
 "wk-longdue-games-E21B1FD069": "2026-12-11",
 "wk-mythwright-471CEF71FD": "2026-12-14",
 "wk-mythwright-6C24211C71": "2026-12-15",
+"wk-mythwright-6F450CDAEF": "2026-12-15",
 "wk-mythwright-8C03402C59": "2026-12-11",
 "wk-mythwright-B6A0852A04": "2026-12-11",
 "wk-pulsegames-22A0EC4E59": "2026-12-03",
@@ -6540,6 +6544,7 @@
 "wk-velanstudios-D08889DCD2": "2026-12-11",
 "wk-vertigogames-0867451903": "2026-12-11",
 "wk-vertigogames-09D54B426E": "2026-12-11",
+"wk-vertigogames-129F911A0F": "2026-12-15",
 "wk-vertigogames-137AC5D636": "2026-12-11",
 "wk-vertigogames-28A2D77598": "2026-12-11",
 "wk-vertigogames-2B5F012F37": "2026-12-11",
@@ -7918,7 +7923,18 @@
 "https://gracklehq.com/rd/385868": "2026-12-15",
 "https://gracklehq.com/rd/385869": "2026-12-15",
 "https://gracklehq.com/rd/385870": "2026-12-15",
-"https://gracklehq.com/rd/385871": "2026-12-15"
+"https://gracklehq.com/rd/385871": "2026-12-15",
+"https://gracklehq.com/rd/385872": "2026-12-15",
+"https://gracklehq.com/rd/385873": "2026-12-15",
+"https://gracklehq.com/rd/385874": "2026-12-15",
+"https://gracklehq.com/rd/385875": "2026-12-15",
+"https://gracklehq.com/rd/385876": "2026-12-15",
+"https://gracklehq.com/rd/385877": "2026-12-15",
+"https://gracklehq.com/rd/385878": "2026-12-15",
+"https://gracklehq.com/rd/385879": "2026-12-15",
+"https://gracklehq.com/rd/385880": "2026-12-15",
+"https://gracklehq.com/rd/385881": "2026-12-15",
+"https://gracklehq.com/rd/385882": "2026-12-15"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -8239,7 +8255,8 @@
 "8955888002": "2026-12-11",
 "8963196002": "2026-12-11",
 "8985344002": "2026-12-14",
-"8986634002": "2026-12-15"
+"8986634002": "2026-12-15",
+"8986648002": "2026-12-15"
 },
 "Remote Game Jobs": {
 "https://remotegamejobs.com/jobs/arenanet-senior-design-manager-remote-job": "2026-12-14",
@@ -18474,6 +18491,11 @@
 "mysteriastudio|unrealcinematicdesigner": [
 "Work With Indies",
 "2026-12-03"
+],
+"mythwright|3dhardsurfaceartist": [
+"DevQuest",
+"2026-12-15",
+[]
 ],
 "mythwright|growthmanagermarketing": [
 "DevQuest",
@@ -31413,20 +31435,16 @@
 ]
 },
 "health": {
-"GrackleHQ": {
-"failures": 8,
-"alerted": true
-},
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797342350,
-"GrackleHQ": 1797343304,
-"Remote OK": 1797342486
+"DevQuest": 1797345957,
+"GrackleHQ": 1797346035,
+"Remote OK": 1797346082
 },
 "pending": [],
-"last_digest": 1797293032
+"last_digest": 1797346161
 }
