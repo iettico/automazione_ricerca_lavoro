@@ -7291,6 +7291,7 @@
 "https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox-8850": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-Cells-RKS-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-at-Roblox-1405": "2026-12-04",
+"https://gamejobs.co/Senior-Software-Engineer-Core-Services-at-Roblox-3678": "2026-12-15",
 "https://gamejobs.co/Senior-Software-Engineer-Embedded-Android-at-Unity-468": "2026-12-04",
 "https://gamejobs.co/Senior-Software-Engineer-I-at-Zynga-797": "2026-12-14",
 "https://gamejobs.co/Senior-Software-Engineer-IAM-at-Roblox": "2026-12-03",
@@ -31321,15 +31322,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GameJobs.co": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797306349,
-"GrackleHQ": 1797306424,
+"GrackleHQ": 1797309082,
 "Remote OK": 1797306472
 },
 "pending": [],
