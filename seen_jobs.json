@@ -5269,6 +5269,7 @@
 "sr-CDPROJEKTRED-744000166744809": "2026-12-11",
 "sr-CDPROJEKTRED-744000166895352": "2026-12-14",
 "sr-CDPROJEKTRED-744000167010989": "2026-12-14",
+"sr-CDPROJEKTRED-744000167123310": "2026-12-15",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -5685,6 +5686,7 @@
 "sr-Ubisoft2-744000167113140": "2026-12-15",
 "sr-Ubisoft2-744000167113314": "2026-12-15",
 "sr-Ubisoft2-744000167113490": "2026-12-15",
+"sr-Ubisoft2-744000167141563": "2026-12-15",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -31385,16 +31387,12 @@
 "GrackleHQ": {
 "failures": 4,
 "alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797331550,
+"DevQuest": 1797335153,
 "GrackleHQ": 1797334301,
-"Remote OK": 1797331782
+"Remote OK": 1797335282
 },
 "pending": [],
 "last_digest": 1797293032
