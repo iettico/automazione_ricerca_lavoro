@@ -7976,6 +7976,7 @@
 "https://ingamejob.com/en/job/lead-game-designer-puzzle-games": "2026-12-11",
 "https://ingamejob.com/en/job/lead-level-artist-2": "2026-12-10",
 "https://ingamejob.com/en/job/lead-qa-18": "2026-12-11",
+"https://ingamejob.com/en/job/legal-counsel-6": "2026-12-15",
 "https://ingamejob.com/en/job/legal-counsel-product-privacy": "2026-12-11",
 "https://ingamejob.com/en/job/level-designer-190": "2026-12-11",
 "https://ingamejob.com/en/job/level-designer-3d": "2026-12-11",
@@ -8237,7 +8238,8 @@
 "8951587002": "2026-12-11",
 "8955888002": "2026-12-11",
 "8963196002": "2026-12-11",
-"8985344002": "2026-12-14"
+"8985344002": "2026-12-14",
+"8986634002": "2026-12-15"
 },
 "Remote Game Jobs": {
 "https://remotegamejobs.com/jobs/arenanet-senior-design-manager-remote-job": "2026-12-14",
@@ -31414,6 +31416,10 @@
 "GrackleHQ": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
