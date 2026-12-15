@@ -6848,6 +6848,7 @@
 "https://gamejobs.co/Creative-Producer-at-Team-Liquid-4171": "2026-12-03",
 "https://gamejobs.co/Customer-Experience-Manager-Japan-at-Nex": "2026-12-03",
 "https://gamejobs.co/Customer-Experience-Specialist-at-Sony-Playstation-5365": "2026-12-03",
+"https://gamejobs.co/Cybersecurity-Risk-Analyst-at-Aristocrat-6351": "2026-12-15",
 "https://gamejobs.co/D%c3%a9veloppeur-back-end-s%c3%a9nior-plateforme-de-serveurs-d%c3%a9di%c3%a9s-at-Epic-Games": "2026-12-14",
 "https://gamejobs.co/D%c3%a9veloppeur-euse-de-Donn%c3%a9es-Senior-at-Ubisoft-7517": "2026-12-03",
 "https://gamejobs.co/D%c3%a9veloppeur-euse-logiciel-full-stack-S%c3%a9curit%c3%a9-applicative-AppSec-at-Ubisoft": "2026-12-11",
@@ -6891,6 +6892,7 @@
 "https://gamejobs.co/Electrical-Engineer-at-Hasbro": "2026-12-09",
 "https://gamejobs.co/Embedded-QA-at-Gameloft-2853": "2026-12-07",
 "https://gamejobs.co/Employee-Relations-Partner-at-Sony-Playstation-7757": "2026-12-07",
+"https://gamejobs.co/Employee-Relations-Specialist-at-Aristocrat": "2026-12-15",
 "https://gamejobs.co/Engine-Programmer-at-Larian-Studios-9653": "2026-12-04",
 "https://gamejobs.co/Engineering-Manager-Gameplay-at-CD-Projekt-6570": "2026-12-03",
 "https://gamejobs.co/Environment-Artist-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
@@ -7053,6 +7055,7 @@
 "https://gamejobs.co/Marketing-Manager-Marathon-Contract-at-Bungie": "2026-12-04",
 "https://gamejobs.co/Marketing-Video-Artist-at-Warhorse-Studios": "2026-12-10",
 "https://gamejobs.co/Material-Artist-at-WB-Games": "2026-12-15",
+"https://gamejobs.co/Mechanical-Engineer-Quality-Analyst-at-Aristocrat": "2026-12-15",
 "https://gamejobs.co/Member-of-Technical-Staff-at-Garena": "2026-12-08",
 "https://gamejobs.co/Mgr-Software-Eng-at-Sony-Playstation": "2026-12-08",
 "https://gamejobs.co/Mid-Senior-Rendering-Engineer-at-tobspr-Games": "2026-12-10",
@@ -7069,6 +7072,7 @@
 "https://gamejobs.co/Outreach-Events-Manager-at-Full-Sail-University": "2026-12-08",
 "https://gamejobs.co/Part-time-Community-Manager-with-Brazilian-Portuguese-Gaming-at-Keywords-Studios": "2026-12-10",
 "https://gamejobs.co/Partenaire-Ressources-Humaines-at-Quantic-Dream": "2026-12-10",
+"https://gamejobs.co/Partnership-Manager-at-Aristocrat-5591": "2026-12-15",
 "https://gamejobs.co/Payroll-Specialist-at-People-Can-Fly-4632": "2026-12-11",
 "https://gamejobs.co/People-Coordinator-at-Rebellion": "2026-12-11",
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
@@ -7465,6 +7469,7 @@
 "https://gamejobs.co/Web-Software-Engineer-at-Turn-Me-Up-Games": "2026-12-03",
 "https://gamejobs.co/Werkstudent-all-genders-Sales-Trade-Marketing-at-Plaion": "2026-12-10",
 "https://gamejobs.co/Wissenschaftsredakteur-in-Online-all-gender-at-btf-bildundtonfabrik": "2026-12-04",
+"https://gamejobs.co/Workday-Analyst-at-Aristocrat": "2026-12-15",
 "https://gamejobs.co/Workday-Systems-Analyst-at-Full-Sail-University": "2026-12-08",
 "https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03",
 "https://gamejobs.co/Workplace-Manager-at-Ubisoft-8616": "2026-12-10",
@@ -31359,12 +31364,7 @@
 "2026-12-03"
 ]
 },
-"health": {
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797324352,
 "GrackleHQ": 1797324432,
