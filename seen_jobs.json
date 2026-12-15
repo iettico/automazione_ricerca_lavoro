@@ -5358,6 +5358,7 @@
 "sr-KeywordsStudios-744000153952949": "2026-12-11",
 "sr-KeywordsStudios-744000158458299": "2026-12-11",
 "sr-KeywordsStudios-744000165903439": "2026-12-08",
+"sr-KeywordsStudios-744000167086779": "2026-12-15",
 "sr-OldSkullGames1-744000015062055": "2026-12-11",
 "sr-OldSkullGames1-744000145459199": "2026-12-11",
 "sr-OldSkullGames1-744000153747534": "2026-12-11",
@@ -9361,6 +9362,7 @@
 "https://www.workwithindies.com/careers/mysteria-studio-unreal-cinematic-designer": "2026-12-11",
 "https://www.workwithindies.com/careers/nacho-media-games-2d-character-animator": "2026-12-11",
 "https://www.workwithindies.com/careers/papercraft-games-2d-artist": "2026-12-11",
+"https://www.workwithindies.com/careers/perfect-garbage-marketing-communications-manager": "2026-12-15",
 "https://www.workwithindies.com/careers/perfect-garbage-marketing-community-manager": "2026-12-10",
 "https://www.workwithindies.com/careers/plumeria-studio-game-designer": "2026-12-08",
 "https://www.workwithindies.com/careers/ride-the-lion-studios-environment-artist-ue4": "2026-12-11",
@@ -31323,16 +31325,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1797309950,
-"GrackleHQ": 1797310904,
-"Remote OK": 1797310081
+"DevQuest": 1797313419,
+"GrackleHQ": 1797313501,
+"Remote OK": 1797313627
 },
 "pending": [],
 "last_digest": 1797293032
