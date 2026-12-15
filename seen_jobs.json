@@ -7979,6 +7979,7 @@
 "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-03",
 "https://ingamejob.com/en/job/project-manager-268": "2026-12-03",
 "https://ingamejob.com/en/job/project-manager-270": "2026-12-03",
+"https://ingamejob.com/en/job/project-manager-adult-games": "2026-12-15",
 "https://ingamejob.com/en/job/qa-engineer-134": "2026-12-03",
 "https://ingamejob.com/en/job/qa-engineer-manual-junior-middle": "2026-12-09",
 "https://ingamejob.com/en/job/sales-managerrelationship-manager": "2026-12-11",
@@ -31395,14 +31396,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 5,
+"failures": 6,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797335153,
-"GrackleHQ": 1797336104,
-"Remote OK": 1797335282
+"DevQuest": 1797338762,
+"GrackleHQ": 1797338844,
+"Remote OK": 1797339018
 },
 "pending": [],
 "last_digest": 1797293032
