@@ -31321,7 +31321,12 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GameJobs.co": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797306349,
 "GrackleHQ": 1797306424,
