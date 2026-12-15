@@ -7219,6 +7219,7 @@
 "https://gamejobs.co/Proposition-Experimentation-Manager-at-Sony-Playstation": "2026-12-14",
 "https://gamejobs.co/Public-Relations-Associate-at-Skillz": "2026-12-04",
 "https://gamejobs.co/Publishing-Editor-Consumer-Products-at-Mojang-6913": "2026-12-09",
+"https://gamejobs.co/Publishing-Product-Development-Manager-at-Hasbro": "2026-12-15",
 "https://gamejobs.co/Puzzle-Constructor-at-The-New-York-Times": "2026-12-15",
 "https://gamejobs.co/QA-Analyst-at-East-Side-Games-5867": "2026-12-08",
 "https://gamejobs.co/QA-Analyst-at-MobilityWare-6053": "2026-12-09",
@@ -7405,6 +7406,7 @@
 "https://gamejobs.co/Senior-Software-Engineer-Account-Authentication-at-Roblox-9319": "2026-12-11",
 "https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox-8850": "2026-12-08",
+"https://gamejobs.co/Senior-Software-Engineer-Build-Platforms-VALORANT-at-Riot-Games": "2026-12-15",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-Cells-RKS-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-at-Roblox-1405": "2026-12-04",
 "https://gamejobs.co/Senior-Software-Engineer-Core-Services-at-Roblox-3678": "2026-12-15",
@@ -7502,6 +7504,7 @@
 "https://gamejobs.co/Staff-Accountant-at-Scopely-3288": "2026-12-04",
 "https://gamejobs.co/Staff-Hardware-Engineer-at-Sony-Playstation-5240": "2026-12-08",
 "https://gamejobs.co/Staff-Scaled-Abuse-Scientist-at-Discord": "2026-12-03",
+"https://gamejobs.co/Staff-Security-Engineer-Product-Security-at-Riot-Games": "2026-12-15",
 "https://gamejobs.co/Staff-Software-Engineer-Backend-Unpublished-R-D-Product-at-Riot-Games": "2026-12-12",
 "https://gamejobs.co/Staff-Software-Engineer-Full-Stack-Unpublished-R-D-Product-at-Riot-Games-4151": "2026-12-12",
 "https://gamejobs.co/Statutory-Accountant-at-Kepler-Interactive": "2026-12-08",
@@ -31569,10 +31572,6 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
