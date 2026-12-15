@@ -2416,6 +2416,7 @@
 "gh-riotgames-8440605": "2026-12-12",
 "gh-riotgames-8461106": "2026-12-10",
 "gh-riotgames-8469680": "2026-12-10",
+"gh-riotgames-8471175": "2026-12-15",
 "gh-riotgames-8471352": "2026-12-11",
 "gh-riotgames-8477821": "2026-12-14",
 "gh-riotgames-8477972": "2026-12-14",
@@ -31558,18 +31559,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797367563,
+"DevQuest": 1797371152,
 "GrackleHQ": 1797370288,
-"Remote OK": 1797367704
+"Remote OK": 1797371277
 },
-"pending": [
-{
-"title": "QA Engineer",
-"company": "Artifex Mundi",
-"location": "Remote",
-"url": "https://gamejobs.co/QA-Engineer-at-Artifex-Mundi-4716",
-"why": "keyword solo nella descrizione (Unity) - GameJobs.co"
-}
-],
-"last_digest": 1797367777
+"pending": [],
+"last_digest": 1797371348
 }
