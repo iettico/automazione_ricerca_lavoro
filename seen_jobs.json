@@ -6794,6 +6794,7 @@
 "https://gamejobs.co/Associate-Creative-Manager-at-Hasbro": "2026-12-11",
 "https://gamejobs.co/Associate-Creative-Producer-Digital-Licensing-Mobile-Gaming-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-4782": "2026-12-15",
+"https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-5915": "2026-12-15",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
 "https://gamejobs.co/Associate-Games-Designer-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Associate-Manager-Community-Team-at-Ubisoft-344": "2026-12-09",
@@ -7168,6 +7169,7 @@
 "https://gamejobs.co/RealityKit-OS-Integration-Platform-Rendering-Software-Engineer-Vision-Products-Software-at-Apple": "2026-12-03",
 "https://gamejobs.co/Recruiter-II-R-D-Tech-Talent-Acquisition-Games-at-Riot-Games": "2026-12-10",
 "https://gamejobs.co/Regional-Director-People-Partnering-EMEA-at-Aristocrat": "2026-12-10",
+"https://gamejobs.co/Release-and-Build-Specialist-F-H-NB-The-Crew-at-Ubisoft-6675": "2026-12-15",
 "https://gamejobs.co/Rendering-Engineer-Methodical-Games-at-Activision": "2026-12-11",
 "https://gamejobs.co/Research-Engineer-Rendering-Graphics-at-Sony-Playstation": "2026-12-09",
 "https://gamejobs.co/Responsable-n%c3%a9gociations-collectives-H-F-NB-at-Ubisoft-1257": "2026-12-09",
@@ -7178,6 +7180,8 @@
 "https://gamejobs.co/Sales-Operations-Specialist-at-Aristocrat-7427": "2026-12-12",
 "https://gamejobs.co/Scout-Lead-at-Raw-Fury": "2026-12-14",
 "https://gamejobs.co/Security-Site-Reliability-Specialist-at-Ubisoft-3679": "2026-12-09",
+"https://gamejobs.co/Security-Specialist-Application-Security-H-F-NB-at-Ubisoft": "2026-12-15",
+"https://gamejobs.co/Security-Specialist-Application-Security-H-F-NB-at-Ubisoft-4597": "2026-12-15",
 "https://gamejobs.co/Security-Specialist-Digital-Fraud-at-Ubisoft-6799": "2026-12-11",
 "https://gamejobs.co/Security-Specialist-at-Ubisoft-3385": "2026-12-09",
 "https://gamejobs.co/Security-Specialist-at-Ubisoft-8812": "2026-12-11",
@@ -7934,6 +7938,7 @@
 "https://ingamejob.com/en/job/cosmetics-concept-designer-fantasy-mmo": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producer-playable-ads-1": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producerstrategist-ua-creatives-mobile-games": "2026-12-03",
+"https://ingamejob.com/en/job/crm-manager-2": "2026-12-15",
 "https://ingamejob.com/en/job/crm-retention-marketing-manager": "2026-12-15",
 "https://ingamejob.com/en/job/freelance-localization-project-manager": "2026-12-08",
 "https://ingamejob.com/en/job/full-stack-developer-26": "2026-12-15",
@@ -31385,13 +31390,13 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 4,
+"failures": 5,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797335153,
-"GrackleHQ": 1797334301,
+"GrackleHQ": 1797336104,
 "Remote OK": 1797335282
 },
 "pending": [],
