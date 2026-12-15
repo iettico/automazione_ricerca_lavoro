@@ -2700,7 +2700,7 @@
 "gh-rockstargames-7792318003": "2026-12-11",
 "gh-rockstargames-7800929003": "2026-12-11",
 "gh-rockstargames-7804421003": "2026-12-11",
-"gh-rockstargames-7827676003": "2026-12-03",
+"gh-rockstargames-7827676003": "2026-12-15",
 "gh-rockstargames-7862721003": "2026-12-11",
 "gh-rockstargames-8009072003": "2026-12-11",
 "gh-rockstargames-8014479003": "2026-12-11",
@@ -4335,6 +4335,7 @@
 "lever-neowiz-c74ffadf-1e4e-4a3e-8ec3-fde9cc8f2aa3": "2026-12-11",
 "lever-neowiz-c877c268-f6a6-43cd-a599-5a03851f2fac": "2026-12-11",
 "lever-neowiz-c977653e-1360-4c18-a48b-452af618f650": "2026-12-11",
+"lever-neowiz-d22e3150-23da-4320-bdff-d42c040ab40c": "2026-12-15",
 "lever-neowiz-f4a35a45-377c-4d1e-a604-da7c92359e76": "2026-12-11",
 "lever-neowiz-f98e7602-7c88-4c01-b492-879e565685c7": "2026-12-03",
 "lever-peakgames-0ff09d63-2995-4929-a872-937bd6b38799": "2026-12-11",
@@ -5675,6 +5676,7 @@
 "sr-Ubisoft2-744000166953439": "2026-12-14",
 "sr-Ubisoft2-744000166965229": "2026-12-14",
 "sr-Ubisoft2-744000167089709": "2026-12-15",
+"sr-Ubisoft2-744000167091809": "2026-12-15",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -6738,6 +6740,7 @@
 "https://gamejobs.co/AI-Engineer-Intern-Project-Talking-Toy-at-Gameloft-3225": "2026-12-09",
 "https://gamejobs.co/AI-Game-Designer-at-Vira-Games": "2026-12-04",
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord": "2026-12-11",
+"https://gamejobs.co/ASTRA9-Studio-%eb%9d%bc%ec%9d%b4%ed%94%84-%ec%8b%9c%eb%ae%ac%eb%a0%88%ec%9d%b4%ec%85%98-%ec%8b%a0%ec%9e%91-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ed%84%b0-at-Neowiz": "2026-12-15",
 "https://gamejobs.co/Account-Executive-at-Aristocrat-1377": "2026-12-08",
 "https://gamejobs.co/Account-Manager-Japan-at-Keywords-Studios": "2026-12-15",
 "https://gamejobs.co/Account-Manager-at-Aeos-Games": "2026-12-11",
@@ -31339,9 +31342,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797317153,
+"DevQuest": 1797320751,
 "GrackleHQ": 1797319892,
-"Remote OK": 1797317415
+"Remote OK": 1797320890
 },
 "pending": [],
 "last_digest": 1797293032
