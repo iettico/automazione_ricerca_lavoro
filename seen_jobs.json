@@ -5694,6 +5694,7 @@
 "sr-Ubisoft2-744000167113314": "2026-12-15",
 "sr-Ubisoft2-744000167113490": "2026-12-15",
 "sr-Ubisoft2-744000167141563": "2026-12-15",
+"sr-Ubisoft2-744000167239737": "2026-12-15",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -8819,7 +8820,8 @@
 "8448466": "2026-12-14",
 "8456855": "2026-12-15",
 "8457757": "2026-12-08",
-"8469702": "2026-12-11"
+"8469702": "2026-12-11",
+"8474122": "2026-12-15"
 },
 "Rockstar Games (studio)": {
 "7617658003": "2026-12-11",
@@ -31454,18 +31456,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1797345957,
+"DevQuest": 1797349559,
 "GrackleHQ": 1797348686,
-"Remote OK": 1797346082
+"Remote OK": 1797349681
 },
-"pending": [
-{
-"title": "2D Generalist",
-"company": "Sheepish Media",
-"location": "Worldwide",
-"url": "https://remotegamejobs.com/jobs/sheepish-media-2d-generalist-remote-job-1d38a02d-187a-4e9a-bc4c-4ea9de7f0a6c",
-"why": "keyword solo nella descrizione (Unity, Unreal) - Remote Game Jobs"
-}
-],
-"last_digest": 1797346161
+"pending": [],
+"last_digest": 1797349775
 }
