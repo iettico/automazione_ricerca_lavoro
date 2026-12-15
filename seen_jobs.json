@@ -973,6 +973,7 @@
 "av-ea-216785": "2026-12-11",
 "av-ea-216787": "2026-12-15",
 "av-ea-216789": "2026-12-15",
+"av-ea-216790": "2026-12-15",
 "av-ea-216791": "2026-12-12",
 "av-ea-216792": "2026-12-11",
 "av-ea-216793": "2026-12-11",
@@ -1030,10 +1031,12 @@
 "av-ea-216970": "2026-12-10",
 "av-ea-216971": "2026-12-09",
 "av-ea-216974": "2026-12-11",
+"av-ea-216976": "2026-12-15",
 "av-ea-216994": "2026-12-10",
 "av-ea-216995": "2026-12-10",
 "av-ea-217000": "2026-12-11",
 "av-ea-217003": "2026-12-15",
+"av-ea-217010": "2026-12-15",
 "az-amazon-10432891": "2026-12-11",
 "az-amazon-10525077": "2026-12-11",
 "az-amazon-10543738": "2026-12-11",
@@ -1702,6 +1705,7 @@
 "gh-discord-8974495002": "2026-12-11",
 "gh-discord-8979792002": "2026-12-11",
 "gh-discord-8986972002": "2026-12-15",
+"gh-discord-8987422002": "2026-12-15",
 "gh-dots-93350": "2026-12-11",
 "gh-dreamgames-4958794101": "2026-12-11",
 "gh-eleventhhourgames-8587067002": "2026-12-11",
@@ -2657,6 +2661,7 @@
 "gh-roblox-8366921": "2026-12-11",
 "gh-roblox-8374430": "2026-12-03",
 "gh-roblox-8379556": "2026-12-11",
+"gh-roblox-8381857": "2026-12-15",
 "gh-roblox-8383956": "2026-12-12",
 "gh-roblox-8383958": "2026-12-11",
 "gh-roblox-8384073": "2026-12-11",
@@ -2921,6 +2926,7 @@
 "gh-scopely-5507614008": "2026-12-10",
 "gh-scopely-5511172008": "2026-12-15",
 "gh-scopely-5511179008": "2026-12-15",
+"gh-scopely-5511720008": "2026-12-15",
 "gh-singularitysix-8918115002": "2026-12-12",
 "gh-singularitysix-8918239002": "2026-12-12",
 "gh-singularitysix-8930493002": "2026-12-12",
@@ -6427,6 +6433,7 @@
 "wk-liquid-development-988DF1C833": "2026-12-11",
 "wk-liquid-development-C79A085DC7": "2026-12-11",
 "wk-liquid-development-D68E63D875": "2026-12-11",
+"wk-liquid-development-E536BA1493": "2026-12-15",
 "wk-liquid-development-F06D2F5798": "2026-12-11",
 "wk-liquid-development-F181CF65AD": "2026-12-11",
 "wk-liquid-development-F6370D7CF3": "2026-12-11",
@@ -18051,6 +18058,14 @@
 "liquiddevelopment|assetcoordinator": [
 "DevQuest",
 "2026-12-03"
+],
+"liquiddevelopment|characterartisttalentpool2026opportunities": [
+"DevQuest",
+"2026-12-15",
+[
+"oregon",
+"portland"
+]
 ],
 "liquiddevelopment|environmentartistgamesimtalentpipeline": [
 "DevQuest",
@@ -31534,10 +31549,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797363951,
-"GrackleHQ": 1797364900,
-"Remote OK": 1797364084
+"DevQuest": 1797367563,
+"GrackleHQ": 1797367648,
+"Remote OK": 1797367704
 },
 "pending": [],
-"last_digest": 1797364156
+"last_digest": 1797367777
 }
