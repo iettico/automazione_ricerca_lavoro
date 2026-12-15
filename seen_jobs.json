@@ -6783,6 +6783,7 @@
 "https://gamejobs.co/Associate-Backend-Engineer-at-Rushdown-Studios": "2026-12-07",
 "https://gamejobs.co/Associate-Creative-Manager-at-Hasbro": "2026-12-11",
 "https://gamejobs.co/Associate-Creative-Producer-Digital-Licensing-Mobile-Gaming-at-Hasbro": "2026-12-07",
+"https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-4782": "2026-12-15",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
 "https://gamejobs.co/Associate-Games-Designer-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Associate-Manager-Community-Team-at-Ubisoft-344": "2026-12-09",
@@ -7075,6 +7076,7 @@
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/People-Strategy-and-Operations-Lead-at-The-Pok%c3%a9mon-Company-International": "2026-12-11",
 "https://gamejobs.co/Player-Experience-Interactions-Specialist-12-months-contract-at-Ubisoft": "2026-12-09",
+"https://gamejobs.co/Player-Experience-Interactions-Specialist-at-Ubisoft-4371": "2026-12-15",
 "https://gamejobs.co/Player-Support-Specialist-at-Artifex-Mundi": "2026-12-10",
 "https://gamejobs.co/Player-Trust-Safety-Specialist-at-thatgamecompany": "2026-12-15",
 "https://gamejobs.co/Principal-Business-Strategist-Central-Technology-Anti-Cheat-at-Riot-Games": "2026-12-04",
@@ -31357,7 +31359,12 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797324352,
 "GrackleHQ": 1797324432,
