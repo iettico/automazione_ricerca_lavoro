@@ -2714,6 +2714,8 @@
 "gh-rushdownstudios-4457371009": "2026-12-03",
 "gh-rushdownstudios-4503214009": "2026-12-11",
 "gh-rushdownstudios-4537483009": "2026-12-15",
+"gh-rushdownstudios-4552820009": "2026-12-15",
+"gh-rushdownstudios-4552821009": "2026-12-15",
 "gh-scopely-4596685008": "2026-12-11",
 "gh-scopely-4596752008": "2026-12-11",
 "gh-scopely-4626426008": "2026-12-11",
@@ -2896,12 +2898,14 @@
 "gh-scopely-5502044008": "2026-12-08",
 "gh-scopely-5502926008": "2026-12-12",
 "gh-scopely-5502933008": "2026-12-12",
+"gh-scopely-5504747008": "2026-12-15",
 "gh-scopely-5505908008": "2026-12-14",
 "gh-scopely-5505996008": "2026-12-10",
 "gh-scopely-5506238008": "2026-12-09",
 "gh-scopely-5506279008": "2026-12-09",
 "gh-scopely-5506383008": "2026-12-09",
 "gh-scopely-5507614008": "2026-12-10",
+"gh-scopely-5511172008": "2026-12-15",
 "gh-singularitysix-8918115002": "2026-12-12",
 "gh-singularitysix-8918239002": "2026-12-12",
 "gh-singularitysix-8930493002": "2026-12-12",
@@ -6403,6 +6407,7 @@
 "wk-longdue-games-579DEF8A0C": "2026-12-12",
 "wk-longdue-games-E21B1FD069": "2026-12-11",
 "wk-mythwright-471CEF71FD": "2026-12-14",
+"wk-mythwright-6C24211C71": "2026-12-15",
 "wk-mythwright-8C03402C59": "2026-12-11",
 "wk-mythwright-B6A0852A04": "2026-12-11",
 "wk-pulsegames-22A0EC4E59": "2026-12-03",
@@ -7074,6 +7079,7 @@
 "https://gamejobs.co/Member-of-Technical-Staff-at-Garena": "2026-12-08",
 "https://gamejobs.co/Mgr-Software-Eng-at-Sony-Playstation": "2026-12-08",
 "https://gamejobs.co/Mid-Senior-Rendering-Engineer-at-tobspr-Games": "2026-12-10",
+"https://gamejobs.co/Motion-Designer-in-2D-3D-all-gender-at-btf-bildundtonfabrik": "2026-12-15",
 "https://gamejobs.co/Motion-Graphics-Artist-Contract-Unpublished-R-D-Product-at-Riot-Games": "2026-12-11",
 "https://gamejobs.co/NEOWIZ-Taiwan-Fandom-Community-Marketing-Intern-at-Neowiz": "2026-12-03",
 "https://gamejobs.co/Narrative-Designer-at-Shapefarm-9333": "2026-12-11",
@@ -7226,6 +7232,7 @@
 "https://gamejobs.co/Senior-Director-of-Production-at-SciPlay": "2026-12-03",
 "https://gamejobs.co/Senior-Economy-Designer-1-Year-Contract-at-Kabam": "2026-12-15",
 "https://gamejobs.co/Senior-Engagement-Internal-Events-Coordinator-at-CD-Projekt-1757": "2026-12-03",
+"https://gamejobs.co/Senior-Engineer-Quality-MONOPOLY-GO-at-Scopely": "2026-12-15",
 "https://gamejobs.co/Senior-Environment-Artist-at-2K-5953": "2026-12-11",
 "https://gamejobs.co/Senior-Environment-Artist-at-31st-Union-1845": "2026-12-11",
 "https://gamejobs.co/Senior-Environment-Concept-Artist-at-CD-Projekt-4854": "2026-12-14",
@@ -7300,6 +7307,7 @@
 "https://gamejobs.co/Senior-Producer-Central-Production-Services-at-Absurd-Ventures": "2026-12-03",
 "https://gamejobs.co/Senior-Producer-Interactive-Experiences-at-X-Studios": "2026-12-08",
 "https://gamejobs.co/Senior-Producer-at-Azra-Games-1552": "2026-12-08",
+"https://gamejobs.co/Senior-Product-Analyst-Tiki-Solitaire-TriPeaks-at-Scopely": "2026-12-15",
 "https://gamejobs.co/Senior-Product-Designer-at-Rockstar-3728": "2026-12-14",
 "https://gamejobs.co/Senior-Product-Manager-Amazon-Games-at-Amazon-3004": "2026-12-03",
 "https://gamejobs.co/Senior-Product-Manager-Discovery-Personalization-Amazon-Games-at-Amazon": "2026-12-03",
@@ -11418,6 +11426,13 @@
 "brightrockgames|artlead": [
 "DevQuest",
 "2026-12-03"
+],
+"btfbildundtonfabrik|motiondesignerin2d3dallgender": [
+"GameJobs.co",
+"2026-12-15",
+[
+"köln"
+]
 ],
 "budgestudios|artiste2dgnralistecontrat2dartistgeneralistcontract": [
 "DevQuest",
@@ -31402,9 +31417,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797338762,
+"DevQuest": 1797342350,
 "GrackleHQ": 1797341489,
-"Remote OK": 1797339018
+"Remote OK": 1797342486
 },
 "pending": [],
 "last_digest": 1797293032
