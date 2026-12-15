@@ -5682,6 +5682,9 @@
 "sr-Ubisoft2-744000166965229": "2026-12-14",
 "sr-Ubisoft2-744000167089709": "2026-12-15",
 "sr-Ubisoft2-744000167091809": "2026-12-15",
+"sr-Ubisoft2-744000167113140": "2026-12-15",
+"sr-Ubisoft2-744000167113314": "2026-12-15",
+"sr-Ubisoft2-744000167113490": "2026-12-15",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -6851,6 +6854,7 @@
 "https://gamejobs.co/Corporate-Counsel-Privacy-EMEA-at-Sony-Playstation-1873": "2026-12-04",
 "https://gamejobs.co/Corporate-Development-Intern-at-thatgamecompany": "2026-12-10",
 "https://gamejobs.co/Creative-Producer-at-Team-Liquid-4171": "2026-12-03",
+"https://gamejobs.co/Creative-Writer-Games-Freelancer-at-Nex": "2026-12-15",
 "https://gamejobs.co/Customer-Experience-Manager-Japan-at-Nex": "2026-12-03",
 "https://gamejobs.co/Customer-Experience-Specialist-at-Sony-Playstation-5365": "2026-12-03",
 "https://gamejobs.co/Cybersecurity-Risk-Analyst-at-Aristocrat-6351": "2026-12-15",
@@ -7116,6 +7120,7 @@
 "https://gamejobs.co/Producer-Stumble-Guys-at-Scopely-5267": "2026-12-09",
 "https://gamejobs.co/Producer-Stumble-Guys-at-Scopely-7340": "2026-12-09",
 "https://gamejobs.co/Producer-at-Nex": "2026-12-03",
+"https://gamejobs.co/Product-Lead-Midcore-Games-at-Voodoo": "2026-12-15",
 "https://gamejobs.co/Product-Manager-Account-Access-Controls-at-Roblox": "2026-12-03",
 "https://gamejobs.co/Product-Manager-Game-Discovery-at-CrazyGames": "2026-12-11",
 "https://gamejobs.co/Product-Manager-Game-Sales-at-Aristocrat": "2026-12-08",
@@ -7197,6 +7202,7 @@
 "https://gamejobs.co/Senior-Brand-Manager-at-Absurd-Ventures": "2026-12-04",
 "https://gamejobs.co/Senior-Business-Analyst-at-Sony-Playstation-8531": "2026-12-04",
 "https://gamejobs.co/Senior-Character-Concept-Artist-6-Months-FTC-Freelance-Lively-at-Keywords-Studios": "2026-12-03",
+"https://gamejobs.co/Senior-Cinematic-Designer-at-CD-Projekt-7449": "2026-12-15",
 "https://gamejobs.co/Senior-Client-Engineer-STFC-at-Scopely": "2026-12-09",
 "https://gamejobs.co/Senior-Combat-Designer-Dragonwilds-at-Jagex": "2026-12-08",
 "https://gamejobs.co/Senior-Commercial-Finance-Manager-Advertising-at-King": "2026-12-11",
@@ -7942,6 +7948,7 @@
 "https://ingamejob.com/en/job/head-of-crmretention": "2026-12-15",
 "https://ingamejob.com/en/job/head-of-product-3": "2026-12-11",
 "https://ingamejob.com/en/job/head-of-publishing": "2026-12-11",
+"https://ingamejob.com/en/job/head-of-user-acquisition-6": "2026-12-15",
 "https://ingamejob.com/en/job/influencer-performance-marketing-manager": "2026-12-03",
 "https://ingamejob.com/en/job/job-title-senior-user-acquisition-manager": "2026-12-11",
 "https://ingamejob.com/en/job/junior-mobile-game-designer": "2026-12-09",
@@ -31375,14 +31382,14 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797327950,
-"GrackleHQ": 1797328900,
-"Remote OK": 1797328087
+"DevQuest": 1797331550,
+"GrackleHQ": 1797331622,
+"Remote OK": 1797331782
 },
 "pending": [],
 "last_digest": 1797293032
