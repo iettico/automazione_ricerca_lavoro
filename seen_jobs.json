@@ -1924,7 +1924,7 @@
 "gh-lightkeepercareers-8226982003": "2026-12-12",
 "gh-lightkeepercareers-8226987003": "2026-12-12",
 "gh-mobentertainment-5221783007": "2026-12-11",
-"gh-mobentertainment-5252441007": "2026-12-03",
+"gh-mobentertainment-5252441007": "2026-12-15",
 "gh-mobentertainment-5253586007": "2026-12-03",
 "gh-mobentertainment-5282815007": "2026-12-11",
 "gh-mobentertainment-5318723007": "2026-12-11",
@@ -2052,6 +2052,7 @@
 "gh-nintendo-4183836009": "2026-12-11",
 "gh-nintendo-4204762009": "2026-12-03",
 "gh-nintendo-4209945009": "2026-12-11",
+"gh-nintendo-4210908009": "2026-12-15",
 "gh-nintendo-4251061009": "2026-12-03",
 "gh-nintendo-4253263009": "2026-12-08",
 "gh-nintendo-4253274009": "2026-12-08",
@@ -2700,6 +2701,7 @@
 "gh-roblox-8457757": "2026-12-08",
 "gh-roblox-8469702": "2026-12-11",
 "gh-roblox-8474122": "2026-12-15",
+"gh-roblox-8487851": "2026-12-15",
 "gh-rockstargames-7617658003": "2026-12-11",
 "gh-rockstargames-7751501003": "2026-12-11",
 "gh-rockstargames-7771376003": "2026-12-11",
@@ -2919,6 +2921,7 @@
 "gh-singularitysix-8932060002": "2026-12-12",
 "gh-sonyinteractiveentertainmentglobal-5528946004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-5556304004": "2026-12-11",
+"gh-sonyinteractiveentertainmentglobal-5678002004": "2026-12-15",
 "gh-sonyinteractiveentertainmentglobal-5743955004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-5743956004": "2026-12-11",
 "gh-sonyinteractiveentertainmentglobal-5755168004": "2026-12-11",
@@ -5284,6 +5287,8 @@
 "sr-CDPROJEKTRED-744000167010989": "2026-12-14",
 "sr-CDPROJEKTRED-744000167123310": "2026-12-15",
 "sr-CDPROJEKTRED-744000167257214": "2026-12-15",
+"sr-CDPROJEKTRED-744000167270470": "2026-12-15",
+"sr-CDPROJEKTRED-744000167270679": "2026-12-15",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -6054,6 +6059,7 @@
 "wd-cig-JR101643": "2026-12-12",
 "wd-cig-JR101651": "2026-12-15",
 "wd-cig-JR101653": "2026-12-14",
+"wd-cig-JR101654": "2026-12-15",
 "wd-lightspeed-R104366": "2026-12-11",
 "wd-lightspeed-R104426": "2026-12-11",
 "wd-lightspeed-R104428": "2026-12-11",
@@ -9389,7 +9395,8 @@
 "744000167113490": "2026-12-15",
 "744000167141563": "2026-12-15",
 "744000167239737": "2026-12-15",
-"744000167274174": "2026-12-15"
+"744000167274174": "2026-12-15",
+"744000167276389": "2026-12-15"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -31483,9 +31490,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797353153,
+"DevQuest": 1797356755,
 "GrackleHQ": 1797355891,
-"Remote OK": 1797353430
+"Remote OK": 1797356878
 },
 "pending": [],
 "last_digest": 1797349775
