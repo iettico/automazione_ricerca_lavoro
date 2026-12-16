@@ -9160,6 +9160,7 @@
 "8417328": "2026-12-11",
 "8430269": "2026-12-15",
 "8430757": "2026-12-11",
+"8431246": "2026-12-16",
 "8431693": "2026-12-15",
 "8434985": "2026-12-03",
 "8435829": "2026-12-15",
@@ -23212,6 +23213,14 @@
 "Roblox (studio)",
 "2026-12-03"
 ],
+"roblox|softwareengineersubscriptions": [
+"Roblox (studio)",
+"2026-12-16",
+[
+"mateo",
+"san"
+]
+],
 "roblox|srprincipalproductmanagermarketplacediscoveryandrecommendations": [
 "Roblox (studio)",
 "2026-12-03"
@@ -32014,10 +32023,6 @@
 "GrackleHQ": {
 "failures": 2,
 "alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
@@ -32026,5 +32031,5 @@
 "Remote OK": 1797461306
 },
 "pending": [],
-"last_digest": 1797441505
+"last_digest": 1797462239
 }
