@@ -8136,7 +8136,17 @@
 "https://gracklehq.com/rd/385903": "2026-12-16",
 "https://gracklehq.com/rd/385904": "2026-12-16",
 "https://gracklehq.com/rd/385905": "2026-12-16",
-"https://gracklehq.com/rd/385906": "2026-12-16"
+"https://gracklehq.com/rd/385906": "2026-12-16",
+"https://gracklehq.com/rd/385907": "2026-12-16",
+"https://gracklehq.com/rd/385908": "2026-12-16",
+"https://gracklehq.com/rd/385909": "2026-12-16",
+"https://gracklehq.com/rd/385910": "2026-12-16",
+"https://gracklehq.com/rd/385911": "2026-12-16",
+"https://gracklehq.com/rd/385912": "2026-12-16",
+"https://gracklehq.com/rd/385913": "2026-12-16",
+"https://gracklehq.com/rd/385914": "2026-12-16",
+"https://gracklehq.com/rd/385915": "2026-12-16",
+"https://gracklehq.com/rd/385916": "2026-12-16"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -31799,32 +31809,12 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797425153,
-"GrackleHQ": 1797425227,
+"GrackleHQ": 1797427891,
 "Remote OK": 1797425410
 },
-"pending": [
-{
-"title": "Anti-Cheat Programmer  (March of Giants)",
-"company": "Ubisoft Montreal",
-"location": "Montreal, Canada",
-"url": "https://devquest.gg/job/sr-Ubisoft2-744000167419701",
-"why": "keyword solo nella descrizione, livello Mid (Unreal) - DevQuest"
-},
-{
-"title": "Programmeur·euse Anti-triche (March of Giants)",
-"company": "Ubisoft Montreal",
-"location": "Montreal, Canada",
-"url": "https://devquest.gg/job/sr-Ubisoft2-744000167419469",
-"why": "keyword solo nella descrizione, livello Mid (Unreal) - DevQuest"
-}
-],
-"last_digest": 1797424405
+"pending": [],
+"last_digest": 1797428016
 }
