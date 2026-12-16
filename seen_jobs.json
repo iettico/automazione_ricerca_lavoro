@@ -2769,6 +2769,7 @@
 "gh-rockstargames-7804421003": "2026-12-11",
 "gh-rockstargames-7827676003": "2026-12-15",
 "gh-rockstargames-7862721003": "2026-12-11",
+"gh-rockstargames-7864691003": "2026-12-16",
 "gh-rockstargames-8009072003": "2026-12-11",
 "gh-rockstargames-8014479003": "2026-12-11",
 "gh-rockstargames-8228632003": "2026-12-16",
@@ -6947,6 +6948,7 @@
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-5915": "2026-12-15",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
 "https://gamejobs.co/Associate-Games-Designer-at-Aristocrat": "2026-12-09",
+"https://gamejobs.co/Associate-Manager-Community-Team-Assassin-s-Creed-at-Ubisoft-201": "2026-12-16",
 "https://gamejobs.co/Associate-Manager-Community-Team-at-Ubisoft-344": "2026-12-09",
 "https://gamejobs.co/Associate-Manager-Global-Events-Contingent-Contract-at-Hasbro": "2026-12-12",
 "https://gamejobs.co/Associate-Product-Marketing-Manager-at-Kwalee": "2026-12-10",
@@ -6978,6 +6980,7 @@
 "https://gamejobs.co/Character-Concept-Artist-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Character-Concept-Artist-Unannounced-Game-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Chef-fe-d-%c3%a9quipe-S%c3%a9curit%c3%a9-Solution-Int%c3%a9gration-at-Ubisoft": "2026-12-11",
+"https://gamejobs.co/Chef-fe-d-%c3%a9quipe-S%c3%a9curit%c3%a9-Solution-Int%c3%a9gration-at-Ubisoft-1594": "2026-12-16",
 "https://gamejobs.co/Chinese-English-Customer-Support-Agent-Gaming-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Cinematic-Designer-Fixed-Term-Contract-at-Fool-s-Theory": "2026-12-09",
 "https://gamejobs.co/Cinematic-Designer-at-Warhorse-Studios-220": "2026-12-16",
@@ -7135,6 +7138,7 @@
 "https://gamejobs.co/Gaming-Talent-Pool-2027-Manila-Philippines-at-Universally-Speaking": "2026-12-04",
 "https://gamejobs.co/Generalist-Game-Designer-at-Hyperhug": "2026-12-14",
 "https://gamejobs.co/German-Lead-Linguist-at-Universally-Speaking-6389": "2026-12-09",
+"https://gamejobs.co/Gestionnaire-Adjoint-%c3%89quipe-Communaut%c3%a9-Assassin-s-Creed-at-Ubisoft-9232": "2026-12-16",
 "https://gamejobs.co/Gestionnaire-de-projet-Conception-et-construction-Project-Manager-Design-and-Construction-at-Unity": "2026-12-06",
 "https://gamejobs.co/Gift-Card-Expansion-Lead-APAC-at-Xsolla": "2026-12-10",
 "https://gamejobs.co/Gift-Card-Expansion-Lead-LatAm-at-Xsolla": "2026-12-10",
@@ -7185,6 +7189,7 @@
 "https://gamejobs.co/Junior-3D-Artist-at-Side": "2026-12-10",
 "https://gamejobs.co/Junior-Audio-Programmer-at-Techland-4457": "2026-12-08",
 "https://gamejobs.co/Junior-Character-Artist-Contract-at-ArenaNet": "2026-12-16",
+"https://gamejobs.co/Junior-Communications-Creator-Strategy-Coordinator-M-W-NB-at-Ubisoft": "2026-12-16",
 "https://gamejobs.co/Junior-Data-Analyst-at-Ubisoft-833": "2026-12-14",
 "https://gamejobs.co/Junior-Game-Capture-Artist-at-2K": "2026-12-12",
 "https://gamejobs.co/Junior-Game-Designer-Casual-Puzzle-at-Sun-Studio": "2026-12-07",
@@ -7702,6 +7707,7 @@
 "https://gamejobs.co/Team-Lead-Comptable-Fournisseur-F-H-NB-at-Ubisoft": "2026-12-14",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
 "https://gamejobs.co/Team-Lead-Solutions-Integration-at-Ubisoft": "2026-12-11",
+"https://gamejobs.co/Team-Lead-Solutions-Integration-at-Ubisoft-3353": "2026-12-16",
 "https://gamejobs.co/Tech-Lead-Clash-Royale-at-Supercell": "2026-12-16",
 "https://gamejobs.co/Tech-Lead-Engine-at-Star-Stable-Entertainment": "2026-12-14",
 "https://gamejobs.co/Tech-Lead-Game-testing-at-Aristocrat": "2026-12-16",
@@ -28163,6 +28169,14 @@
 "northern"
 ]
 ],
+"ubisoft|associatemanagercommunityteamassassinscreed": [
+"GameJobs.co",
+"2026-12-16",
+[
+"montreal",
+"quebec"
+]
+],
 "ubisoft|associateproducer": [
 "Ubisoft (studio)",
 "2026-12-03"
@@ -31921,16 +31935,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1797443162,
-"GrackleHQ": 1797444100,
-"Remote OK": 1797443279
+"DevQuest": 1797446752,
+"GrackleHQ": 1797446835,
+"Remote OK": 1797446902
 },
 "pending": [],
 "last_digest": 1797441505
