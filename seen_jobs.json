@@ -7026,6 +7026,7 @@
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/Financial-Aid-COD-Specialist-at-Full-Sail-University": "2026-12-14",
 "https://gamejobs.co/Financial-Reporting-Accountant-UK-France-at-Side": "2026-12-05",
+"https://gamejobs.co/Financial-specialist-at-Xsolla-1820": "2026-12-16",
 "https://gamejobs.co/Forward-Deployed-Marketer-Embodied-AI-at-Niantic": "2026-12-09",
 "https://gamejobs.co/Fraud-Risk-Operator-at-Aristocrat-8703": "2026-12-16",
 "https://gamejobs.co/Freelance-Flame-Los-Angeles-at-Framestore-VR-Studio": "2026-12-03",
@@ -7049,6 +7050,12 @@
 "https://gamejobs.co/Game-Producer-Cosmetics-Events-FFGS-%e9%87%91-%e9%93%b2-%e9%93%b2-%e4%b9%8b-%e6%88%98-at-Riot-Games": "2026-12-08",
 "https://gamejobs.co/Game-Producer-Narrative-team-at-Gameloft-8589": "2026-12-03",
 "https://gamejobs.co/Game-Producer-at-Gameloft-2181": "2026-12-11",
+"https://gamejobs.co/Game-Translator-French-Canada-Consultant-Japan-based-at-Nex": "2026-12-16",
+"https://gamejobs.co/Game-Translator-French-France-Consultant-Japan-based-at-Nex": "2026-12-16",
+"https://gamejobs.co/Game-Translator-German-Consultant-Japan-based-at-Nex": "2026-12-16",
+"https://gamejobs.co/Game-Translator-Japanese-Consultant-Japan-based-at-Nex": "2026-12-16",
+"https://gamejobs.co/Game-Translator-Korean-Consultant-Japan-based-at-Nex": "2026-12-16",
+"https://gamejobs.co/Game-Translator-Spanish-Latin-America-Consultant-Japan-based-at-Nex": "2026-12-16",
 "https://gamejobs.co/GameOps-Intern-3-Month-Internship-at-Aristocrat": "2026-12-04",
 "https://gamejobs.co/Gameplay-AI-Programmer-at-Side-164": "2026-12-03",
 "https://gamejobs.co/Gameplay-Animator-at-Studio-Wildcard-2178": "2026-12-14",
@@ -7183,7 +7190,9 @@
 "https://gamejobs.co/Network-Engineer-II-at-Aristocrat": "2026-12-11",
 "https://gamejobs.co/Network-Systems-Administration-Team-Lead-IT-Chef-fe-d-%c3%a9quipe-Administration-de-r%c3%a9seaux-et-syst%c3%a8mes-TI-at-Behaviour-Interactive": "2026-12-07",
 "https://gamejobs.co/New-Business-Sales-Representative-at-Rocket-Science-Group": "2026-12-08",
+"https://gamejobs.co/Observability-Engineer-II-at-Take-Two-Interactive": "2026-12-16",
 "https://gamejobs.co/OliveTree-Games-%ea%b2%8c%ec%9e%84-%ec%95%84%ed%8a%b8-AI-%ec%9d%b8%ed%84%b4-at-OliveTree-Games": "2026-12-08",
+"https://gamejobs.co/OliveTree-Games-%ec%ba%90%ec%a3%bc%ec%96%bc%ea%b2%8c%ec%9e%84-%ea%b8%b0%ed%9a%8d%ec%9e%90-3%eb%85%84-%ec%9d%b4%ec%83%81-at-OliveTree-Games-0": "2026-12-16",
 "https://gamejobs.co/Open-Positions-for-Professionals-with-Disabilities-in-Japan-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Open-World-Staff-Summer-Counselor-In-Training-CIT-Su27-at-Digipen": "2026-12-04",
 "https://gamejobs.co/Operations-Coordinator-at-Aristocrat": "2026-12-05",
@@ -9547,7 +9556,8 @@
 "744000167239737": "2026-12-15",
 "744000167274174": "2026-12-15",
 "744000167276389": "2026-12-15",
-"744000167286719": "2026-12-15"
+"744000167286719": "2026-12-15",
+"744000167370275": "2026-12-16"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -31714,15 +31724,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797407148,
-"GrackleHQ": 1797406286,
+"GrackleHQ": 1797408101,
 "Remote OK": 1797407279
 },
 "pending": [],
