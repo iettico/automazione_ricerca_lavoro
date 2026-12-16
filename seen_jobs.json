@@ -6815,6 +6815,7 @@
 "https://gamejobs.co/Account-Manager-Japan-at-Keywords-Studios": "2026-12-15",
 "https://gamejobs.co/Account-Manager-at-Aeos-Games": "2026-12-11",
 "https://gamejobs.co/Accountant-at-Aristocrat-3888": "2026-12-09",
+"https://gamejobs.co/Accountant-at-Aristocrat-6982": "2026-12-16",
 "https://gamejobs.co/Accounting-Financial-Specialist-at-Aristocrat": "2026-12-05",
 "https://gamejobs.co/Activision-2027-Summer-Internships-Physical-Health-Safety-Data-Analytics-at-Activision": "2026-12-11",
 "https://gamejobs.co/Activision-2027-Summer-Internships-Tech-Animation-at-Activision": "2026-12-10",
@@ -6972,6 +6973,8 @@
 "https://gamejobs.co/Employee-Relations-Partner-at-Sony-Playstation-7757": "2026-12-07",
 "https://gamejobs.co/Employee-Relations-Specialist-at-Aristocrat": "2026-12-15",
 "https://gamejobs.co/Engine-Programmer-at-Larian-Studios-9653": "2026-12-04",
+"https://gamejobs.co/Engineer-II-Typescript-Javascript-Developer-at-Aristocrat": "2026-12-16",
+"https://gamejobs.co/Engineer-II-Typescript-Javascript-Developer-at-Aristocrat-1229": "2026-12-16",
 "https://gamejobs.co/Engineering-Manager-ChessKid-at-Chess-com": "2026-12-15",
 "https://gamejobs.co/Engineering-Manager-Gameplay-at-CD-Projekt-6570": "2026-12-03",
 "https://gamejobs.co/Engineering-Manager-Programming-Model-at-Roblox": "2026-12-15",
@@ -7176,6 +7179,7 @@
 "https://gamejobs.co/Principal-Compliance-Engineer-at-Aristocrat-2036": "2026-12-11",
 "https://gamejobs.co/Principal-Economy-Designer-at-Zynga-6059": "2026-12-15",
 "https://gamejobs.co/Principal-Engine-Programmer-at-Frontier": "2026-12-08",
+"https://gamejobs.co/Principal-Engineer-Typescript-JavaScript-Developer-at-Aristocrat": "2026-12-16",
 "https://gamejobs.co/Principal-Environment-Artist-at-Bulkhead-2619": "2026-12-03",
 "https://gamejobs.co/Principal-Game-Producer-League-of-Legends-Game-Modes-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Principal-Machine-Learning-Engineer-Reliability-at-Roblox-5381": "2026-12-10",
@@ -7547,6 +7551,8 @@
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
 "https://gamejobs.co/Team-Lead-Solutions-Integration-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Tech-Lead-Engine-at-Star-Stable-Entertainment": "2026-12-14",
+"https://gamejobs.co/Tech-Lead-Game-testing-at-Aristocrat": "2026-12-16",
+"https://gamejobs.co/Tech-Lead-Game-testing-at-Aristocrat-7829": "2026-12-16",
 "https://gamejobs.co/Tech-Manager-at-Anshar-Studios": "2026-12-08",
 "https://gamejobs.co/Tech-QA-Lead-at-CD-Projekt-3440": "2026-12-03",
 "https://gamejobs.co/Tech-Support-Engineer-I-at-Keywords-Studios": "2026-12-08",
@@ -31627,7 +31633,7 @@
 },
 "health": {
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
