@@ -6851,6 +6851,7 @@
 "https://gamejobs.co/3D-Animator-Middle-Senior-at-Gameloft-8079": "2026-12-09",
 "https://gamejobs.co/3D-Art-Generalist-Brookhaven-at-Voldex-5616": "2026-12-15",
 "https://gamejobs.co/3D-Artist-3D-Generalist-f-m-d-at-Aesir-Interactive": "2026-12-04",
+"https://gamejobs.co/3D-Artist-Esports-Team-Fixed-Term-Contract-at-Gaijin-Entertainment": "2026-12-16",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-1965": "2026-12-03",
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
 "https://gamejobs.co/3D-Character-Artist-at-Virtuos-3050": "2026-12-16",
@@ -6884,6 +6885,7 @@
 "https://gamejobs.co/Analyste-de-donn%c3%a9es-at-Ubisoft-8319": "2026-12-09",
 "https://gamejobs.co/Animation-Lead-at-Gardens": "2026-12-14",
 "https://gamejobs.co/Animator-at-DrivenArts": "2026-12-13",
+"https://gamejobs.co/Anti-Cheat-Programmer-March-of-Giants-at-Ubisoft-9614": "2026-12-16",
 "https://gamejobs.co/Apple-Arcade-Content-Acquisition-Representative-at-Apple": "2026-12-15",
 "https://gamejobs.co/Apple-Arcade-Content-Acquisition-Representative-at-Apple-2429": "2026-12-15",
 "https://gamejobs.co/Apple-Arcade-Content-Acquisition-Reprsentative-at-Apple": "2026-12-14",
@@ -7243,6 +7245,7 @@
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/People-Strategy-and-Operations-Lead-at-The-Pok%c3%a9mon-Company-International": "2026-12-11",
 "https://gamejobs.co/Player-Experience-Interactions-Specialist-12-months-contract-at-Ubisoft": "2026-12-09",
+"https://gamejobs.co/Player-Experience-Interactions-Specialist-12-months-contract-at-Ubisoft-1359": "2026-12-16",
 "https://gamejobs.co/Player-Experience-Interactions-Specialist-at-Ubisoft-4371": "2026-12-15",
 "https://gamejobs.co/Player-Support-Agent-Gaming-Industry-at-Universally-Speaking": "2026-12-16",
 "https://gamejobs.co/Player-Support-Specialist-at-Artifex-Mundi": "2026-12-10",
@@ -7444,6 +7447,7 @@
 "https://gamejobs.co/Senior-Manager-Benefits-AMER-at-Unity": "2026-12-04",
 "https://gamejobs.co/Senior-Manager-Commercial-Strategy-Operations-NBA-2K-at-2K": "2026-12-05",
 "https://gamejobs.co/Senior-Manager-Critical-Harms-Programs-at-Discord": "2026-12-11",
+"https://gamejobs.co/Senior-Manager-Engagement-Hubs-Impact-W-M-NB-at-Ubisoft": "2026-12-16",
 "https://gamejobs.co/Senior-Manager-GTM-Strategy-Operations-at-Twitch": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-GTM-Strategy-Operations-at-Twitch-597": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-GTM-Strategy-Operations-at-Twitch-6846": "2026-12-03",
@@ -7569,6 +7573,7 @@
 "https://gamejobs.co/Social-Community-Manager-at-Zynga-9674": "2026-12-04",
 "https://gamejobs.co/Social-Media-Community-Specialist-at-Garena-8441": "2026-12-11",
 "https://gamejobs.co/Social-Media-Coordinator-Consultant-at-SYBO": "2026-12-04",
+"https://gamejobs.co/Social-Media-Editor-at-Cloud-Imperium-Games": "2026-12-16",
 "https://gamejobs.co/Social-Media-Manager-Bungie-Contract-at-Bungie": "2026-12-08",
 "https://gamejobs.co/Social-Media-Manager-at-Grove-Street-Games": "2026-12-04",
 "https://gamejobs.co/Software-Developer-at-Side": "2026-12-03",
@@ -8747,6 +8752,7 @@
 "8440605": "2026-12-12",
 "8460955": "2026-12-16",
 "8461106": "2026-12-10",
+"8464630": "2026-12-16",
 "8469680": "2026-12-10",
 "8471175": "2026-12-15",
 "8471352": "2026-12-11",
@@ -9272,6 +9278,7 @@
 "5507614008": "2026-12-10",
 "5511172008": "2026-12-15",
 "5511179008": "2026-12-15",
+"5511246008": "2026-12-16",
 "5511720008": "2026-12-15",
 "5512428008": "2026-12-16"
 },
@@ -31822,15 +31829,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797432346,
-"GrackleHQ": 1797432430,
+"GrackleHQ": 1797435086,
 "Remote OK": 1797432594
 },
 "pending": [],
