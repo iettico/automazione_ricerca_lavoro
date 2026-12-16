@@ -4845,6 +4845,7 @@
 "ora-CX_1-2381": "2026-12-14",
 "ora-CX_1-2382": "2026-12-16",
 "ora-CX_1-2383": "2026-12-16",
+"ora-CX_1-2384": "2026-12-16",
 "ora-CX_1-791": "2026-12-11",
 "owlcat-202": "2026-12-11",
 "owlcat-251": "2026-12-03",
@@ -5344,6 +5345,8 @@
 "sr-CDPROJEKTRED-744000167257214": "2026-12-15",
 "sr-CDPROJEKTRED-744000167270470": "2026-12-15",
 "sr-CDPROJEKTRED-744000167270679": "2026-12-15",
+"sr-CDPROJEKTRED-744000167411890": "2026-12-16",
+"sr-CDPROJEKTRED-744000167411963": "2026-12-16",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -5766,6 +5769,9 @@
 "sr-Ubisoft2-744000167276389": "2026-12-15",
 "sr-Ubisoft2-744000167286719": "2026-12-15",
 "sr-Ubisoft2-744000167370275": "2026-12-16",
+"sr-Ubisoft2-744000167419469": "2026-12-16",
+"sr-Ubisoft2-744000167419701": "2026-12-16",
+"sr-Ubisoft2-744000167419839": "2026-12-16",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -6483,6 +6489,7 @@
 "wk-liquid-development-F06D2F5798": "2026-12-11",
 "wk-liquid-development-F181CF65AD": "2026-12-11",
 "wk-liquid-development-F6370D7CF3": "2026-12-11",
+"wk-lockwood-2382CD65FC": "2026-12-16",
 "wk-lockwood-89EB69C7A1": "2026-12-03",
 "wk-lockwood-F3F2151624": "2026-12-14",
 "wk-longdue-games-579DEF8A0C": "2026-12-12",
@@ -27504,6 +27511,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"ubisoftmontreal|anticheatprogrammermarchofgiants": [
+"DevQuest",
+"2026-12-16",
+[
+"montreal"
+]
+],
 "ubisoftmontreal|artistedeffetsspciauxassassinscreedinvictus": [
 "DevQuest",
 "2026-12-03"
@@ -27619,6 +27633,13 @@
 "ubisoftmontreal|productspecialistdataplatform": [
 "DevQuest",
 "2026-12-03"
+],
+"ubisoftmontreal|programmeureuseantitrichemarchofgiants": [
+"DevQuest",
+"2026-12-16",
+[
+"montreal"
+]
 ],
 "ubisoftmontreal|programmeureuseenapprentissageautomatique": [
 "DevQuest",
@@ -31778,12 +31799,32 @@
 "2026-12-03"
 ]
 },
-"health": {},
-"last_run": {
-"DevQuest": 1797421549,
-"GrackleHQ": 1797422503,
-"Remote OK": 1797421673
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
 },
-"pending": [],
+"last_run": {
+"DevQuest": 1797425153,
+"GrackleHQ": 1797425227,
+"Remote OK": 1797425410
+},
+"pending": [
+{
+"title": "Anti-Cheat Programmer  (March of Giants)",
+"company": "Ubisoft Montreal",
+"location": "Montreal, Canada",
+"url": "https://devquest.gg/job/sr-Ubisoft2-744000167419701",
+"why": "keyword solo nella descrizione, livello Mid (Unreal) - DevQuest"
+},
+{
+"title": "Programmeur·euse Anti-triche (March of Giants)",
+"company": "Ubisoft Montreal",
+"location": "Montreal, Canada",
+"url": "https://devquest.gg/job/sr-Ubisoft2-744000167419469",
+"why": "keyword solo nella descrizione, livello Mid (Unreal) - DevQuest"
+}
+],
 "last_digest": 1797424405
 }
