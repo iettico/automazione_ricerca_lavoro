@@ -173,6 +173,7 @@
 "29916": "2026-12-03",
 "29920": "2026-12-11",
 "29944": "2026-12-11",
+"29945": "2026-12-16",
 "29955": "2026-12-11",
 "29956": "2026-12-11",
 "29957": "2026-12-11",
@@ -15929,7 +15930,10 @@
 ],
 "heartflowinc|3dmodelinginhealthcareimaginganalystatheartflow": [
 "ArtStation Jobs",
-"2026-12-03"
+"2026-12-16",
+[
+"austin"
+]
 ],
 "hellogames|buildengineer": [
 "DevQuest",
@@ -31639,6 +31643,10 @@
 },
 "health": {
 "GrackleHQ": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
