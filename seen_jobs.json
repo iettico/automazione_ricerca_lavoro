@@ -1610,6 +1610,7 @@
 "gh-absurdventures-5295292007": "2026-12-11",
 "gh-absurdventures-5316186007": "2026-12-11",
 "gh-absurdventures-5317184007": "2026-12-12",
+"gh-absurdventures-5329298007": "2026-12-16",
 "gh-aspyrmediainc-5780620004": "2026-12-11",
 "gh-aspyrmediainc-5784256004": "2026-12-11",
 "gh-aspyrmediainc-5986882004": "2026-12-11",
@@ -1833,6 +1834,8 @@
 "gh-epicgames-6236545004": "2026-12-11",
 "gh-epicgames-6238833004": "2026-12-11",
 "gh-epicgames-6238835004": "2026-12-11",
+"gh-epicgames-6239490004": "2026-12-16",
+"gh-epicgames-6239492004": "2026-12-16",
 "gh-epicgames-6242257004": "2026-12-11",
 "gh-epicgames-6242337004": "2026-12-11",
 "gh-epicgames-6242339004": "2026-12-11",
@@ -2151,6 +2154,7 @@
 "gh-nintendo-4505953009": "2026-12-03",
 "gh-nintendo-4515712009": "2026-12-03",
 "gh-nintendo-4523130009": "2026-12-13",
+"gh-nintendo-4531592009": "2026-12-16",
 "gh-nintendo-4547798009": "2026-12-16",
 "gh-nmcareers-6130513004": "2026-12-11",
 "gh-nmcareers-6219171004": "2026-12-11",
@@ -2753,6 +2757,7 @@
 "gh-roblox-8443488": "2026-12-15",
 "gh-roblox-8444252": "2026-12-11",
 "gh-roblox-8444254": "2026-12-11",
+"gh-roblox-8445237": "2026-12-16",
 "gh-roblox-8447875": "2026-12-13",
 "gh-roblox-8447898": "2026-12-12",
 "gh-roblox-8448432": "2026-12-10",
@@ -3264,6 +3269,7 @@
 "gh-taketwo-8457288": "2026-12-15",
 "gh-taketwo-8457669": "2026-12-16",
 "gh-taketwo-8474040": "2026-12-16",
+"gh-taketwo-8486169": "2026-12-16",
 "gh-tangogameworks-7760931002": "2026-12-11",
 "gh-tangogameworks-7899136002": "2026-12-11",
 "gh-tangogameworks-8497774002": "2026-12-11",
@@ -32006,14 +32012,18 @@
 },
 "health": {
 "GrackleHQ": {
+"failures": 2,
+"alerted": false
+},
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797457552,
-"GrackleHQ": 1797458498,
-"Remote OK": 1797457704
+"DevQuest": 1797461179,
+"GrackleHQ": 1797461260,
+"Remote OK": 1797461306
 },
 "pending": [],
 "last_digest": 1797441505
