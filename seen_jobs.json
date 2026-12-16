@@ -31638,10 +31638,6 @@
 ]
 },
 "health": {
-"SGDA Svizzera": {
-"failures": 3,
-"alerted": false
-},
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
