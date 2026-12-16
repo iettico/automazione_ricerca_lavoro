@@ -31756,7 +31756,12 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"itch.io Jobs": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797421549,
 "GrackleHQ": 1797422503,
