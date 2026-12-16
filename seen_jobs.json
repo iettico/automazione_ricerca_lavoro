@@ -8238,6 +8238,7 @@
 "https://ingamejob.com/en/job/software-tester-ubisoft-connect": "2026-12-11",
 "https://ingamejob.com/en/job/stereoscopic-vr-video-editor-medical-remote": "2026-12-10",
 "https://ingamejob.com/en/job/streamer-gaming-content-creator": "2026-12-11",
+"https://ingamejob.com/en/job/strong-middle-animator": "2026-12-16",
 "https://ingamejob.com/en/job/sublead-level-artist": "2026-12-11",
 "https://ingamejob.com/en/job/traffic-monitoring-specialist": "2026-12-11",
 "https://ingamejob.com/en/job/ua-manager-18": "2026-12-03",
@@ -31810,10 +31811,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"itch.io Jobs": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797428750,
-"GrackleHQ": 1797427891,
+"GrackleHQ": 1797429703,
 "Remote OK": 1797428873
 },
 "pending": [],
