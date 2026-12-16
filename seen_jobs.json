@@ -6834,6 +6834,8 @@
 "6236545004": "2026-12-11",
 "6238833004": "2026-12-11",
 "6238835004": "2026-12-11",
+"6239490004": "2026-12-16",
+"6239492004": "2026-12-16",
 "6242257004": "2026-12-11",
 "6242337004": "2026-12-11",
 "6242339004": "2026-12-11",
@@ -7363,6 +7365,7 @@
 "https://gamejobs.co/Programmeur-euse-R-D-Simulation-La-Forge-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Programmeur-euse-en-apprentissage-automatique-at-Ubisoft-4101": "2026-12-03",
 "https://gamejobs.co/Programming-Technical-Director-Unannounced-project-Directeur-trice-Technique-de-Programmation-Projet-non-annonc%c3%a9-at-Behaviour-Interactive": "2026-12-11",
+"https://gamejobs.co/Project-Coordinator-Japanese-Speaking-at-Passion-Republic": "2026-12-16",
 "https://gamejobs.co/Project-Coordinator-at-Aristocrat-3184": "2026-12-08",
 "https://gamejobs.co/Project-Manager-Intern-at-Agate": "2026-12-07",
 "https://gamejobs.co/Project-Manager-Team-Lead-equivalent-role-at-Keywords-Studios": "2026-12-04",
@@ -31991,7 +31994,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1797453949,
-"GrackleHQ": 1797454027,
+"GrackleHQ": 1797456693,
 "Remote OK": 1797454077
 },
 "pending": [],
