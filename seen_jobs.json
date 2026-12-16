@@ -2340,6 +2340,7 @@
 "gh-riotgames-8302365": "2026-12-11",
 "gh-riotgames-8302720": "2026-12-11",
 "gh-riotgames-8302722": "2026-12-11",
+"gh-riotgames-8304778": "2026-12-16",
 "gh-riotgames-8304784": "2026-12-11",
 "gh-riotgames-8316719": "2026-12-11",
 "gh-riotgames-8316731": "2026-12-11",
@@ -2418,11 +2419,14 @@
 "gh-riotgames-8440473": "2026-12-12",
 "gh-riotgames-8440571": "2026-12-12",
 "gh-riotgames-8440605": "2026-12-12",
+"gh-riotgames-8460955": "2026-12-16",
 "gh-riotgames-8461106": "2026-12-10",
 "gh-riotgames-8469680": "2026-12-10",
 "gh-riotgames-8471175": "2026-12-15",
 "gh-riotgames-8471352": "2026-12-11",
 "gh-riotgames-8477821": "2026-12-14",
+"gh-riotgames-8477899": "2026-12-16",
+"gh-riotgames-8477901": "2026-12-16",
 "gh-riotgames-8477972": "2026-12-14",
 "gh-riotgames-8480127": "2026-12-15",
 "gh-roblox-7309267": "2026-12-11",
@@ -2662,6 +2666,7 @@
 "gh-roblox-8359456": "2026-12-11",
 "gh-roblox-8359458": "2026-12-11",
 "gh-roblox-8359634": "2026-12-11",
+"gh-roblox-8359668": "2026-12-16",
 "gh-roblox-8364312": "2026-12-11",
 "gh-roblox-8366921": "2026-12-11",
 "gh-roblox-8374430": "2026-12-03",
@@ -31677,15 +31682,15 @@
 ]
 },
 "health": {
-"SGDA Svizzera": {
-"failures": 2,
+"GrackleHQ": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797385548,
-"GrackleHQ": 1797386498,
-"Remote OK": 1797385667
+"DevQuest": 1797389148,
+"GrackleHQ": 1797389226,
+"Remote OK": 1797389392
 },
 "pending": [],
 "last_digest": 1797377646
