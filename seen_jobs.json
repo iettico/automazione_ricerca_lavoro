@@ -74,7 +74,7 @@
 "8181268003": "2026-12-11",
 "8181280003": "2026-12-03",
 "8181286003": "2026-12-11",
-"8197183003": "2026-12-03",
+"8197183003": "2026-12-16",
 "8201826003": "2026-12-11",
 "8201829003": "2026-12-11",
 "8201835003": "2026-12-13",
@@ -480,6 +480,7 @@
 "ashby-supercell-09df5324-2d80-44a0-82ab-df13a7f1c5a7": "2026-12-11",
 "ashby-supercell-12cea05e-dcd6-40ac-b218-98e4edc0b9c9": "2026-12-11",
 "ashby-supercell-14e43687-88ae-4d80-8381-c2e83bb8338f": "2026-12-11",
+"ashby-supercell-22d9c862-90e5-4023-8182-23df247a5f4c": "2026-12-16",
 "ashby-supercell-2aa24f0b-5f80-48bc-940e-f122184339d7": "2026-12-11",
 "ashby-supercell-3e4ade1a-54e5-4776-9c83-e936b34ccd0f": "2026-12-11",
 "ashby-supercell-45152463-8178-4018-9386-edcfc78c921d": "2026-12-11",
@@ -1167,6 +1168,7 @@
 "breezy-puzzle-cats-d0451da33a47-ai-product-engineer-games": "2026-12-11",
 "breezy-turbulent-3ac9a7aef26d-developpeur-euse-qa-automatisation": "2026-12-11",
 "breezy-warhorsestudios-1ea9b278ae5301-engine-tools-programmer": "2026-12-11",
+"breezy-warhorsestudios-5a3f19483d6201-producent-project-manager": "2026-12-16",
 "breezy-warhorsestudios-d282b094f15f01-senior-technical-designer-scripter": "2026-12-11",
 "breezy-warhorsestudios-fabe03688c9401-open-application": "2026-12-11",
 "comeet-B1.001-24.477": "2026-12-03",
@@ -2435,6 +2437,7 @@
 "gh-riotgames-8440605": "2026-12-12",
 "gh-riotgames-8460955": "2026-12-16",
 "gh-riotgames-8461106": "2026-12-10",
+"gh-riotgames-8464630": "2026-12-16",
 "gh-riotgames-8469680": "2026-12-10",
 "gh-riotgames-8471175": "2026-12-15",
 "gh-riotgames-8471352": "2026-12-11",
@@ -2961,6 +2964,7 @@
 "gh-scopely-5511172008": "2026-12-15",
 "gh-scopely-5511179008": "2026-12-15",
 "gh-scopely-5511720008": "2026-12-15",
+"gh-scopely-5512428008": "2026-12-16",
 "gh-singularitysix-8918115002": "2026-12-12",
 "gh-singularitysix-8918239002": "2026-12-12",
 "gh-singularitysix-8930493002": "2026-12-12",
@@ -3442,6 +3446,7 @@
 "gh-wildlifestudios-8939168002": "2026-12-10",
 "gh-wildlifestudios-8944410002": "2026-12-11",
 "gh-wildlifestudios-8946992002": "2026-12-11",
+"gh-wildlifestudios-8988301002": "2026-12-16",
 "gh-wooga-8213368": "2026-12-11",
 "gh-wooga-8213462": "2026-12-11",
 "gh-wooga-8305649": "2026-12-11",
@@ -5348,6 +5353,7 @@
 "sr-CDPROJEKTRED-744000167270679": "2026-12-15",
 "sr-CDPROJEKTRED-744000167411890": "2026-12-16",
 "sr-CDPROJEKTRED-744000167411963": "2026-12-16",
+"sr-CDPROJEKTRED-744000167445661": "2026-12-16",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -5773,6 +5779,7 @@
 "sr-Ubisoft2-744000167419469": "2026-12-16",
 "sr-Ubisoft2-744000167419701": "2026-12-16",
 "sr-Ubisoft2-744000167419839": "2026-12-16",
+"sr-Ubisoft2-744000167446919": "2026-12-16",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -7770,7 +7777,8 @@
 "https://www.games-career.com/Joboffer/33815_Character-Animator--MetaHuman-Dialogue--In-Game-Animation_gameXcite-GmbH": "2026-12-11",
 "https://www.games-career.com/Joboffer/33817_3D-Environment-Artist-mfd_Thera-Bytes-GmbH": "2026-12-11",
 "https://www.games-career.com/Joboffer/33819_Unreal-Game-Developer-Internship-mfd_Thera-Bytes-GmbH": "2026-12-11",
-"https://www.games-career.com/Joboffer/33821_Gameplay-and-Technical-Animator-mfd_Thera-Bytes-GmbH": "2026-12-11"
+"https://www.games-career.com/Joboffer/33821_Gameplay-and-Technical-Animator-mfd_Thera-Bytes-GmbH": "2026-12-11",
+"https://www.games-career.com/Joboffer/33825_UIUX-Designer--Unreal-Engine_gameXcite-GmbH": "2026-12-16"
 },
 "GamesIndustry.biz Jobs": {
 "https://jobs.gamesindustry.biz/job/community-manager-pc-console-studio-hertfordshire-44213": "2026-12-11",
@@ -9627,7 +9635,9 @@
 "744000167419469": "2026-12-16",
 "744000167419701": "2026-12-16",
 "744000167419839": "2026-12-16",
-"744000167446919": "2026-12-16"
+"744000167446919": "2026-12-16",
+"744000167459602": "2026-12-16",
+"744000167462540": "2026-12-16"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -31829,11 +31839,16 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797432346,
+"DevQuest": 1797435956,
 "GrackleHQ": 1797435086,
-"Remote OK": 1797432594
+"Remote OK": 1797436082
 },
 "pending": [],
 "last_digest": 1797428016
