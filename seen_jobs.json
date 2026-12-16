@@ -9134,6 +9134,7 @@
 "7804421003": "2026-12-11",
 "7827676003": "2026-12-15",
 "7862721003": "2026-12-11",
+"7864691003": "2026-12-16",
 "8009072003": "2026-12-11",
 "8014479003": "2026-12-11",
 "8228632003": "2026-12-16",
@@ -9806,6 +9807,7 @@
 "https://www.workwithindies.com/careers/triband-senior-unity-tools-developer-core-tech": "2026-12-11",
 "https://www.workwithindies.com/careers/triband-senior-world-designer": "2026-12-11",
 "https://www.workwithindies.com/careers/triplethree-studios-community-growth-lead": "2026-12-03",
+"https://www.workwithindies.com/careers/triplethree-studios-game-content-researcher": "2026-12-16",
 "https://www.workwithindies.com/careers/uni-dreams-2d-animator": "2026-12-11",
 "https://www.workwithindies.com/careers/uni-dreams-background-artist": "2026-12-11",
 "https://www.workwithindies.com/careers/uni-dreams-junior-programmer": "2026-12-11",
@@ -31918,10 +31920,15 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
 "DevQuest": 1797443162,
-"GrackleHQ": 1797442298,
+"GrackleHQ": 1797444100,
 "Remote OK": 1797443279
 },
 "pending": [],
