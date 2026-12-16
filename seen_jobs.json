@@ -7556,6 +7556,7 @@
 "https://gamejobs.co/Senior-Reconciliation-Controller-at-Aristocrat-4029": "2026-12-08",
 "https://gamejobs.co/Senior-Regional-Marketing-Manager-India-at-Xsolla": "2026-12-03",
 "https://gamejobs.co/Senior-Release-Producer-Dragonwilds-at-Jagex": "2026-12-08",
+"https://gamejobs.co/Senior-Rendering-Engineer-at-Tanglewood-Games": "2026-12-16",
 "https://gamejobs.co/Senior-Research-Engineer-Epic-Developer-Assistant-at-Epic-Games": "2026-12-16",
 "https://gamejobs.co/Senior-Research-Engineer-Epic-Developer-Assistant-at-Epic-Games-7047": "2026-12-16",
 "https://gamejobs.co/Senior-Research-Programmer-Epic-Developer-Assistant-at-Epic-Games": "2026-12-16",
@@ -8221,7 +8222,23 @@
 "https://gracklehq.com/rd/385913": "2026-12-16",
 "https://gracklehq.com/rd/385914": "2026-12-16",
 "https://gracklehq.com/rd/385915": "2026-12-16",
-"https://gracklehq.com/rd/385916": "2026-12-16"
+"https://gracklehq.com/rd/385916": "2026-12-16",
+"https://gracklehq.com/rd/385917": "2026-12-16",
+"https://gracklehq.com/rd/385918": "2026-12-16",
+"https://gracklehq.com/rd/385919": "2026-12-16",
+"https://gracklehq.com/rd/385920": "2026-12-16",
+"https://gracklehq.com/rd/385921": "2026-12-16",
+"https://gracklehq.com/rd/385922": "2026-12-16",
+"https://gracklehq.com/rd/385923": "2026-12-16",
+"https://gracklehq.com/rd/385924": "2026-12-16",
+"https://gracklehq.com/rd/385925": "2026-12-16",
+"https://gracklehq.com/rd/385926": "2026-12-16",
+"https://gracklehq.com/rd/385927": "2026-12-16",
+"https://gracklehq.com/rd/385928": "2026-12-16",
+"https://gracklehq.com/rd/385929": "2026-12-16",
+"https://gracklehq.com/rd/385930": "2026-12-16",
+"https://gracklehq.com/rd/385931": "2026-12-16",
+"https://gracklehq.com/rd/385932": "2026-12-16"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -9697,7 +9714,8 @@
 "744000167463139": "2026-12-16",
 "744000167463179": "2026-12-16",
 "744000167463465": "2026-12-16",
-"744000167463715": "2026-12-16"
+"744000167463715": "2026-12-16",
+"744000167510139": "2026-12-16"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -10437,6 +10455,17 @@
 "2026-12-14",
 [
 "middleton"
+]
+],
+"activision|associatecontentartistcontractsledgehammergames": [
+"GrackleHQ",
+"2026-12-16",
+[
+"city",
+"edmonton",
+"québec",
+"toronto",
+"vancouver"
 ]
 ],
 "advantstudio|artistgeneralist3d": [
@@ -31938,7 +31967,7 @@
 "health": {},
 "last_run": {
 "DevQuest": 1797446752,
-"GrackleHQ": 1797446835,
+"GrackleHQ": 1797449497,
 "Remote OK": 1797446902
 },
 "pending": [],
