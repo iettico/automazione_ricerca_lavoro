@@ -1031,6 +1031,7 @@
 "av-ea-216932": "2026-12-15",
 "av-ea-216933": "2026-12-16",
 "av-ea-216934": "2026-12-16",
+"av-ea-216952": "2026-12-16",
 "av-ea-216955": "2026-12-16",
 "av-ea-216959": "2026-12-13",
 "av-ea-216962": "2026-12-16",
@@ -4971,6 +4972,7 @@
 "ph-activision-R028443": "2026-12-09",
 "ph-activision-R028444": "2026-12-07",
 "ph-activision-R028451": "2026-12-11",
+"ph-activision-R028452": "2026-12-16",
 "ph-activision-R028453": "2026-12-11",
 "ph-activision-R028454": "2026-12-11",
 "ph-activision-R028455": "2026-12-11",
@@ -5065,6 +5067,7 @@
 "ph-wbgames-R000110038": "2026-12-11",
 "ph-wbgames-R000110042": "2026-12-11",
 "ph-wbgames-R000110205": "2026-12-14",
+"ph-wbgames-R000110352": "2026-12-16",
 "ph-zenimax-R028359": "2026-12-12",
 "plarium-animation-artist-197-1275": "2026-12-11",
 "plarium-bi-system-analyst-56-1273": "2026-12-11",
@@ -5365,6 +5368,7 @@
 "sr-CDPROJEKTRED-744000167445661": "2026-12-16",
 "sr-CDPROJEKTRED-744000167467322": "2026-12-16",
 "sr-CDPROJEKTRED-744000167469119": "2026-12-16",
+"sr-CDPROJEKTRED-744000167474970": "2026-12-16",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -5982,6 +5986,7 @@
 "tt-legodigitalplay-8824848": "2026-12-11",
 "tt-legodigitalplay-8859882": "2026-12-09",
 "tt-legodigitalplay-8890736": "2026-12-15",
+"tt-legodigitalplay-8898649": "2026-12-16",
 "tt-nanobit-8665203": "2026-12-11",
 "tt-nanobit-8688540": "2026-12-11",
 "tt-paradox-7673868": "2026-12-11",
@@ -24363,6 +24368,15 @@
 "DevQuest",
 "2026-12-03"
 ],
+"sledgehammergames|associatecontentartistcontractsledgehammergames": [
+"DevQuest",
+"2026-12-16",
+[
+"british",
+"columbia",
+"vancouver"
+]
+],
 "sledgehammergames|contentartistcontractsledgehammergames": [
 "DevQuest",
 "2026-12-03"
@@ -31906,9 +31920,9 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797439553,
+"DevQuest": 1797443162,
 "GrackleHQ": 1797442298,
-"Remote OK": 1797439783
+"Remote OK": 1797443279
 },
 "pending": [],
 "last_digest": 1797441505
