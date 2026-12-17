@@ -2186,6 +2186,7 @@
 "gh-nintendo-4523130009": "2026-12-13",
 "gh-nintendo-4531592009": "2026-12-16",
 "gh-nintendo-4547798009": "2026-12-16",
+"gh-nintendo-4558621009": "2026-12-17",
 "gh-nmcareers-6130513004": "2026-12-11",
 "gh-nmcareers-6219171004": "2026-12-11",
 "gh-nmcareers-6219176004": "2026-12-11",
@@ -2499,6 +2500,7 @@
 "gh-riotgames-8490662": "2026-12-16",
 "gh-riotgames-8491331": "2026-12-17",
 "gh-riotgames-8496610": "2026-12-16",
+"gh-riotgames-8498733": "2026-12-17",
 "gh-roblox-7309267": "2026-12-11",
 "gh-roblox-7332473": "2026-12-11",
 "gh-roblox-7351220": "2026-12-11",
@@ -4277,6 +4279,7 @@
 "lever-bhvr-51e1953d-96d6-4d81-bbda-302bc31ddedb": "2026-12-11",
 "lever-bhvr-5647c3c0-df2e-4cf5-bca0-326c04934363": "2026-12-03",
 "lever-bhvr-56e73be9-4426-43bb-9d25-ba6086901c5d": "2026-12-11",
+"lever-bhvr-5f8a67c9-3605-4342-bb2c-26d32c5378d7": "2026-12-17",
 "lever-bhvr-7471a2c9-b201-4d45-bf62-089f1daac542": "2026-12-11",
 "lever-bhvr-78a69638-1fd4-4ce5-938e-eed9b5b70c7e": "2026-12-11",
 "lever-bhvr-7a2207b7-5ebd-4e93-af85-ae16567c77a2": "2026-12-11",
@@ -6663,6 +6666,7 @@
 "wk-liquid-development-C79A085DC7": "2026-12-11",
 "wk-liquid-development-D68E63D875": "2026-12-11",
 "wk-liquid-development-E536BA1493": "2026-12-15",
+"wk-liquid-development-E9CB320795": "2026-12-17",
 "wk-liquid-development-F06D2F5798": "2026-12-11",
 "wk-liquid-development-F181CF65AD": "2026-12-11",
 "wk-liquid-development-F6370D7CF3": "2026-12-11",
@@ -18707,9 +18711,11 @@
 ],
 "liquiddevelopment|characterartisttalentpool2026opportunities": [
 "DevQuest",
-"2026-12-15",
+"2026-12-17",
 [
+"ontario",
 "oregon",
+"ottawa",
 "portland"
 ]
 ],
@@ -32336,13 +32342,17 @@
 "GrackleHQ": {
 "failures": 3,
 "alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797529562,
+"DevQuest": 1797533183,
 "GrackleHQ": 1797532300,
-"Remote OK": 1797529818
+"Remote OK": 1797533334
 },
 "pending": [],
-"last_digest": 1797518018
+"last_digest": 1797533408
 }
