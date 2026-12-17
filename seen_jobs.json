@@ -8009,6 +8009,7 @@
 "https://gamejobs.co/Technical-Program-Manager-Pok%c3%a9mon-GO-Platform-at-Scopely": "2026-12-14",
 "https://gamejobs.co/Technical-Sales-Manager-at-Konami-Gaming": "2026-12-03",
 "https://gamejobs.co/Technical-Team-Lead-STFC-at-Scopely": "2026-12-09",
+"https://gamejobs.co/Technical-UI-Artist-at-WB-Games": "2026-12-17",
 "https://gamejobs.co/Technical-UI-Designer-at-Rebellion-9944": "2026-12-09",
 "https://gamejobs.co/Technical-UX-Designer-6-Month-Freelance-Fixed-Term-Contract-Electric-Square-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Test-Analyst-III-at-2K": "2026-12-04",
@@ -31163,6 +31164,14 @@
 "london"
 ]
 ],
+"wbgames|technicaluiartist": [
+"GameJobs.co",
+"2026-12-17",
+[
+"city",
+"london"
+]
+],
 "welevel|aisystemsengineermfd": [
 "DevQuest",
 "2026-12-03"
@@ -32431,6 +32440,10 @@
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
@@ -32439,5 +32452,5 @@
 "Remote OK": 1797544102
 },
 "pending": [],
-"last_digest": 1797541452
+"last_digest": 1797545065
 }
