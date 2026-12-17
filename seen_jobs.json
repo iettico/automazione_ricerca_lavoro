@@ -108,7 +108,8 @@
 "8226998003": "2026-12-11",
 "8227014003": "2026-12-11",
 "8227731003": "2026-12-15",
-"8231784003": "2026-12-12"
+"8231784003": "2026-12-12",
+"8234711003": "2026-12-17"
 },
 "ArtStation Jobs": {
 "22517": "2026-12-03",
@@ -32047,67 +32048,10 @@
 "2026-12-03"
 ]
 },
-"health": {
-"Scopely (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Riot Games (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Epic Games (studio)": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-},
-"Remedy (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Nordeus (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Rockstar Games (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Insomniac Games (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Naughty Dog (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Roblox (studio)": {
-"failures": 1,
-"alerted": false
-},
-"2K (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Digital Extremes (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Bethesda (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Wildlife Studios (studio)": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
 "DevQuest": 1797471961,
-"GrackleHQ": 1797471093,
+"GrackleHQ": 1797472926,
 "Remote OK": 1797472078
 },
 "pending": [],
