@@ -4247,6 +4247,7 @@
 "krafton-5233": "2026-12-16",
 "krafton-5234": "2026-12-16",
 "krafton-5237": "2026-12-16",
+"krafton-5238": "2026-12-17",
 "lever-amanotes-01540a47-eed9-4b9b-9de9-a91658f76aa3": "2026-12-11",
 "lever-amanotes-4524a726-14ff-4f9c-844f-5ec43b22bfc5": "2026-12-16",
 "lever-amanotes-52a09f10-5173-49e0-b7cc-77a02e82063a": "2026-12-11",
@@ -5932,6 +5933,7 @@
 "sr-Ubisoft2-744000167648749": "2026-12-17",
 "sr-Ubisoft2-744000167686504": "2026-12-17",
 "sr-Ubisoft2-744000167686554": "2026-12-17",
+"sr-Ubisoft2-744000167710905": "2026-12-17",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -32306,12 +32308,16 @@
 "Gameloft (studio)": {
 "failures": 8,
 "alerted": true
+},
+"Insomniac Games (studio)": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797522369,
+"DevQuest": 1797525954,
 "GrackleHQ": 1797525095,
-"Remote OK": 1797522500
+"Remote OK": 1797526088
 },
 "pending": [],
 "last_digest": 1797518018
