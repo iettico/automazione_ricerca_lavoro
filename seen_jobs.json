@@ -5434,6 +5434,8 @@
 "sr-CDPROJEKTRED-744000167474970": "2026-12-16",
 "sr-CDPROJEKTRED-744000167519855": "2026-12-16",
 "sr-CDPROJEKTRED-744000167521001": "2026-12-16",
+"sr-CDPROJEKTRED-744000167602825": "2026-12-17",
+"sr-CDPROJEKTRED-744000167602949": "2026-12-17",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -5870,6 +5872,7 @@
 "sr-Ubisoft2-744000167510139": "2026-12-16",
 "sr-Ubisoft2-744000167511599": "2026-12-16",
 "sr-Ubisoft2-744000167584599": "2026-12-17",
+"sr-Ubisoft2-744000167604859": "2026-12-17",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -7068,6 +7071,7 @@
 "https://gamejobs.co/Cloud-Developer-at-Ubisoft-5052": "2026-12-09",
 "https://gamejobs.co/Cloud-Security-Specialist-at-Ubisoft-6403": "2026-12-09",
 "https://gamejobs.co/Commercial-Finance-Manager-at-CD-Projekt-2564": "2026-12-09",
+"https://gamejobs.co/Commercial-Finance-Manager-at-CD-Projekt-7495": "2026-12-17",
 "https://gamejobs.co/Communications-Content-Creator-Manager-at-Ubisoft-1290": "2026-12-10",
 "https://gamejobs.co/Communications-Expert-at-Outfit7": "2026-12-03",
 "https://gamejobs.co/Community-Experience-CXT-Tech-Support-CONTRACT-at-Sony-Playstation": "2026-12-03",
@@ -7301,6 +7305,7 @@
 "https://gamejobs.co/Lead-Game-Producer-Party-Puzzle-Games-at-Netflix": "2026-12-15",
 "https://gamejobs.co/Lead-Gameplay-Designer-at-Activision": "2026-12-11",
 "https://gamejobs.co/Lead-Gameplay-Designer-at-Gameloft-5411": "2026-12-04",
+"https://gamejobs.co/Lead-Gameplay-Engineer-at-CD-Projekt-7953": "2026-12-17",
 "https://gamejobs.co/Lead-Gameplay-Scripter-at-Activision": "2026-12-11",
 "https://gamejobs.co/Lead-Level-Artist-at-2K-4987": "2026-12-11",
 "https://gamejobs.co/Lead-Level-Artist-at-2K-6066": "2026-12-11",
@@ -32132,18 +32137,18 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 },
 "Gameloft (studio)": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797493554,
-"GrackleHQ": 1797494522,
-"Remote OK": 1797493681
+"DevQuest": 1797497162,
+"GrackleHQ": 1797497244,
+"Remote OK": 1797497407
 },
 "pending": [],
 "last_digest": 1797490154
