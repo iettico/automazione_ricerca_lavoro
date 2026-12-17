@@ -7142,6 +7142,7 @@
 "https://gamejobs.co/Digital-Project-Manager-at-Gameloft-9145": "2026-12-10",
 "https://gamejobs.co/Director-Application-Owner-Product-Lifecycle-Management-at-Aristocrat-8764": "2026-12-10",
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
+"https://gamejobs.co/Director-Business-Development-Canada-at-Aristocrat": "2026-12-17",
 "https://gamejobs.co/Director-Content-Operations-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Director-Global-Legal-Response-Operations-at-Discord": "2026-12-03",
 "https://gamejobs.co/Director-Internationalization-Engineering-at-Nex": "2026-12-11",
@@ -32139,17 +32140,17 @@
 },
 "health": {
 "Gameloft (studio)": {
-"failures": 6,
+"failures": 7,
 "alerted": false
 },
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797500761,
-"GrackleHQ": 1797499887,
+"GrackleHQ": 1797501719,
 "Remote OK": 1797500885
 },
 "pending": [],
