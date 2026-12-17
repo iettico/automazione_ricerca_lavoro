@@ -4328,6 +4328,8 @@
 "lever-grand-800e31c8-10af-40eb-9026-701cce7b8c8a": "2026-12-11",
 "lever-grand-90e8b0d1-f1a8-4452-a0ef-fb3c1d2393a4": "2026-12-11",
 "lever-grand-929f4dc9-4582-41ba-9915-8a7df5591855": "2026-12-03",
+"lever-grand-bd1c909f-139f-4d0e-ad1f-f70f106ce6fb": "2026-12-17",
+"lever-grand-c4a112e5-8982-4297-b558-e8bb128eb035": "2026-12-17",
 "lever-grand-f4facce6-b7d5-44de-9819-f9017cc43397": "2026-12-11",
 "lever-innogames-77119a97-f00f-4c20-b70c-8033245988e6": "2026-12-11",
 "lever-innogames-cb47f854-4341-4326-8af8-8d93bdd5d02d": "2026-12-11",
@@ -6379,6 +6381,7 @@
 "wd-unity-JOBREQ-2616286": "2026-12-11",
 "wd-unity-JOBREQ-2616327": "2026-12-11",
 "wd-unity-JOBREQ-2616330": "2026-12-11",
+"wd-unity-JOBREQ-2616331": "2026-12-17",
 "wd-unity-JOBREQ-2616344": "2026-12-11",
 "wd-unity-JOBREQ-2616349": "2026-12-11",
 "wd-unity-JOBREQ-2616359": "2026-12-11",
@@ -8462,7 +8465,35 @@
 "https://gracklehq.com/rd/385951": "2026-12-17",
 "https://gracklehq.com/rd/385952": "2026-12-17",
 "https://gracklehq.com/rd/385953": "2026-12-17",
-"https://gracklehq.com/rd/385954": "2026-12-17"
+"https://gracklehq.com/rd/385954": "2026-12-17",
+"https://gracklehq.com/rd/385955": "2026-12-17",
+"https://gracklehq.com/rd/385956": "2026-12-17",
+"https://gracklehq.com/rd/385957": "2026-12-17",
+"https://gracklehq.com/rd/385958": "2026-12-17",
+"https://gracklehq.com/rd/385959": "2026-12-17",
+"https://gracklehq.com/rd/385960": "2026-12-17",
+"https://gracklehq.com/rd/385961": "2026-12-17",
+"https://gracklehq.com/rd/385962": "2026-12-17",
+"https://gracklehq.com/rd/385963": "2026-12-17",
+"https://gracklehq.com/rd/385964": "2026-12-17",
+"https://gracklehq.com/rd/385965": "2026-12-17",
+"https://gracklehq.com/rd/385966": "2026-12-17",
+"https://gracklehq.com/rd/385967": "2026-12-17",
+"https://gracklehq.com/rd/385968": "2026-12-17",
+"https://gracklehq.com/rd/385969": "2026-12-17",
+"https://gracklehq.com/rd/385970": "2026-12-17",
+"https://gracklehq.com/rd/385971": "2026-12-17",
+"https://gracklehq.com/rd/385972": "2026-12-17",
+"https://gracklehq.com/rd/385973": "2026-12-17",
+"https://gracklehq.com/rd/385974": "2026-12-17",
+"https://gracklehq.com/rd/385975": "2026-12-17",
+"https://gracklehq.com/rd/385976": "2026-12-17",
+"https://gracklehq.com/rd/385977": "2026-12-17",
+"https://gracklehq.com/rd/385978": "2026-12-17",
+"https://gracklehq.com/rd/385979": "2026-12-17",
+"https://gracklehq.com/rd/385980": "2026-12-17",
+"https://gracklehq.com/rd/385981": "2026-12-17",
+"https://gracklehq.com/rd/385982": "2026-12-17"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -32232,15 +32263,15 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797511555,
-"GrackleHQ": 1797512512,
-"Remote OK": 1797511679
+"DevQuest": 1797515176,
+"GrackleHQ": 1797515258,
+"Remote OK": 1797515421
 },
 "pending": [],
 "last_digest": 1797490154
