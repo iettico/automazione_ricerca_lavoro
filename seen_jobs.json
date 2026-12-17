@@ -7095,6 +7095,7 @@
 "https://gamejobs.co/Backend-Developer-Web-Game-Infrastructure-Contract-PRELOADED-at-Preloaded-7038": "2026-12-17",
 "https://gamejobs.co/Backend-Engineer-at-Rushdown-Studios": "2026-12-15",
 "https://gamejobs.co/Brand-Art-Director-at-CD-Projekt-6554": "2026-12-17",
+"https://gamejobs.co/Brand-Campaign-Manager-W-M-NB-at-Ubisoft": "2026-12-17",
 "https://gamejobs.co/Brand-Creative-Expert-at-CD-Projekt-5700": "2026-12-17",
 "https://gamejobs.co/Brand-Manager-Japan-Market-at-thatgamecompany-4190": "2026-12-04",
 "https://gamejobs.co/Build-Engineer-DevOps-at-CD-Projekt-5164": "2026-12-04",
@@ -7340,6 +7341,7 @@
 "https://gamejobs.co/Junior-3D-Artist-at-Side": "2026-12-10",
 "https://gamejobs.co/Junior-Audio-Programmer-at-Techland-4457": "2026-12-08",
 "https://gamejobs.co/Junior-Character-Artist-Contract-at-ArenaNet": "2026-12-16",
+"https://gamejobs.co/Junior-Communications-Creator-Strategy-Coordinator-M-W-NB-6-months-fixed-term-contract-CDD-at-Ubisoft": "2026-12-17",
 "https://gamejobs.co/Junior-Communications-Creator-Strategy-Coordinator-M-W-NB-at-Ubisoft": "2026-12-16",
 "https://gamejobs.co/Junior-Data-Analyst-at-Ubisoft-833": "2026-12-14",
 "https://gamejobs.co/Junior-Game-Capture-Artist-at-2K": "2026-12-12",
@@ -7357,6 +7359,7 @@
 "https://gamejobs.co/Lab-Specialist-Live-Event-Production-Part-Time-at-Full-Sail-University-591": "2026-12-17",
 "https://gamejobs.co/Lab-Specialist-Sportscasting-Part-Time-at-Full-Sail-University": "2026-12-17",
 "https://gamejobs.co/Lead-Art-Generalist-at-Zynga": "2026-12-07",
+"https://gamejobs.co/Lead-Character-Artist-Tom-Clancy-s-The-Division-2-at-Ubisoft-1089": "2026-12-17",
 "https://gamejobs.co/Lead-Character-Artist-at-Epic-Games-6710": "2026-12-10",
 "https://gamejobs.co/Lead-Character-Artist-at-Epic-Games-8165": "2026-12-10",
 "https://gamejobs.co/Lead-Combat-Designer-at-Crystal-Dynamics-2253": "2026-12-14",
@@ -32228,11 +32231,15 @@
 "Gameloft (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797511555,
-"GrackleHQ": 1797510697,
+"GrackleHQ": 1797512512,
 "Remote OK": 1797511679
 },
 "pending": [],
