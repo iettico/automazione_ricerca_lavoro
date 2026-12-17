@@ -8500,6 +8500,7 @@
 "https://ingamejob.com/en/job/2d-animator-after-effects-freelance": "2026-12-03",
 "https://ingamejob.com/en/job/2d-animator-spine-slot-games-remote": "2026-12-14",
 "https://ingamejob.com/en/job/2d-artist-301": "2026-12-15",
+"https://ingamejob.com/en/job/2d-creature-concept-artist-middlesenior": "2026-12-17",
 "https://ingamejob.com/en/job/2d-middle-animator-spine": "2026-12-11",
 "https://ingamejob.com/en/job/3d-animator-175": "2026-12-11",
 "https://ingamejob.com/en/job/3d-artist-176": "2026-12-11",
@@ -8507,6 +8508,7 @@
 "https://ingamejob.com/en/job/3d-character-artist-stylized-2": "2026-12-11",
 "https://ingamejob.com/en/job/3d-generalist-art-lead": "2026-12-03",
 "https://ingamejob.com/en/job/account-lead-game-studio-partnerships": "2026-12-11",
+"https://ingamejob.com/en/job/acquisition-executive-roblox-games": "2026-12-17",
 "https://ingamejob.com/en/job/affiliate-manager-21": "2026-12-15",
 "https://ingamejob.com/en/job/affiliate-manager-latam": "2026-12-11",
 "https://ingamejob.com/en/job/affiliate-manager-sri-lanka-pakistan-philippines": "2026-12-15",
@@ -8562,6 +8564,7 @@
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
 "https://ingamejob.com/en/job/middle-level": "2026-12-16",
 "https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-15",
+"https://ingamejob.com/en/job/motion-designer-middlesenior-2": "2026-12-17",
 "https://ingamejob.com/en/job/motion-designer-unity": "2026-12-16",
 "https://ingamejob.com/en/job/part-time-treasury-banking-manager": "2026-12-16",
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-11",
@@ -9990,7 +9993,9 @@
 "744000167604859": "2026-12-17",
 "744000167639647": "2026-12-17",
 "744000167640489": "2026-12-17",
-"744000167648749": "2026-12-17"
+"744000167648749": "2026-12-17",
+"744000167686504": "2026-12-17",
+"744000167686554": "2026-12-17"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -25954,6 +25959,11 @@
 "DevQuest",
 "2026-12-03"
 ],
+"starplaydmcc|cinematicartistunitycutscenes": [
+"InGame Job",
+"2026-12-17",
+[]
+],
 "steelcityinteractive|facilitiesworkplaceassistant6monthsftc": [
 "DevQuest",
 "2026-12-03"
@@ -32266,9 +32276,9 @@
 },
 "last_run": {
 "DevQuest": 1797515176,
-"GrackleHQ": 1797515258,
+"GrackleHQ": 1797517896,
 "Remote OK": 1797515421
 },
 "pending": [],
-"last_digest": 1797490154
+"last_digest": 1797518018
 }
