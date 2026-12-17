@@ -32204,15 +32204,11 @@
 "Gameloft (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797507959,
-"GrackleHQ": 1797508038,
+"GrackleHQ": 1797510697,
 "Remote OK": 1797508113
 },
 "pending": [],
