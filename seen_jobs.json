@@ -1082,6 +1082,7 @@
 "av-ea-217010": "2026-12-15",
 "av-ea-217014": "2026-12-17",
 "av-ea-217019": "2026-12-15",
+"av-ea-217028": "2026-12-17",
 "az-amazon-10432891": "2026-12-11",
 "az-amazon-10525077": "2026-12-11",
 "az-amazon-10543738": "2026-12-11",
@@ -1677,6 +1678,7 @@
 "gh-atariinc-5490626008": "2026-12-11",
 "gh-atariinc-5495893008": "2026-12-11",
 "gh-atariinc-5508591008": "2026-12-14",
+"gh-atariinc-5514240008": "2026-12-17",
 "gh-bandainamco-8932424002": "2026-12-11",
 "gh-bonfirestudiosinc-4423455009": "2026-12-11",
 "gh-bungie-6223718004": "2026-12-03",
@@ -1913,6 +1915,8 @@
 "gh-epicgames-6295555004": "2026-12-16",
 "gh-epicgames-6296041004": "2026-12-16",
 "gh-epicgames-6296056004": "2026-12-16",
+"gh-epicgames-6298687004": "2026-12-17",
+"gh-epicgames-6298689004": "2026-12-17",
 "gh-firaxis-6270031003": "2026-12-11",
 "gh-firesprite-6115299004": "2026-12-11",
 "gh-hangar13-7611930003": "2026-12-11",
@@ -2499,6 +2503,7 @@
 "gh-riotgames-8477901": "2026-12-16",
 "gh-riotgames-8477972": "2026-12-14",
 "gh-riotgames-8480127": "2026-12-15",
+"gh-riotgames-8484471": "2026-12-17",
 "gh-riotgames-8490581": "2026-12-16",
 "gh-riotgames-8490582": "2026-12-17",
 "gh-riotgames-8490662": "2026-12-16",
@@ -5114,6 +5119,7 @@
 "ph-blizzard-R028303": "2026-12-11",
 "ph-blizzard-R028307": "2026-12-11",
 "ph-blizzard-R028327": "2026-12-11",
+"ph-blizzard-R028334": "2026-12-17",
 "ph-blizzard-R028342": "2026-12-11",
 "ph-blizzard-R028346": "2026-12-11",
 "ph-blizzard-R028347": "2026-12-11",
@@ -11903,6 +11909,14 @@
 [
 "boulder",
 "colorado"
+]
+],
+"blizzardentertainment|associateproducertempaudiopostproductionsfdcinematics": [
+"DevQuest",
+"2026-12-17",
+[
+"california",
+"irvine"
 ]
 ],
 "blizzardentertainment|associatetechnicaldirectorworldsystemsstarcraftirvineca": [
@@ -32420,9 +32434,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797540362,
+"DevQuest": 1797543959,
 "GrackleHQ": 1797543277,
-"Remote OK": 1797540504
+"Remote OK": 1797544102
 },
 "pending": [],
 "last_digest": 1797541452
