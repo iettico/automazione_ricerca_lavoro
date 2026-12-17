@@ -8653,6 +8653,7 @@
 "https://remotegamejobs.com/jobs/cosmographic-software-llc-technical-lead-remote-job": "2026-12-11",
 "https://remotegamejobs.com/jobs/envar-studio-project-manager-3d-tech-art-remote-job": "2026-12-11",
 "https://remotegamejobs.com/jobs/extremely-normal-studios-marketing-lead-remote-job": "2026-12-11",
+"https://remotegamejobs.com/jobs/forklift-interactive-publishing-producer-remote-job": "2026-12-17",
 "https://remotegamejobs.com/jobs/freemotion-studio-freemotion-studio-hiring-animation-artists-remote-job": "2026-12-03",
 "https://remotegamejobs.com/jobs/gameit-space-for-information-technology-unity-game-designer-remote-job-c43c192a-b027-4a4f-be67-6f56d3de3027": "2026-12-11",
 "https://remotegamejobs.com/jobs/gardens-gameplay-engineer-remote-job": "2026-12-11",
@@ -32065,10 +32066,6 @@
 },
 "health": {
 "GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
