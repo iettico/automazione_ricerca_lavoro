@@ -7920,7 +7920,9 @@
 "https://gamejobs.co/Student-TA-ART-2050-C-Visual-Development-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-ART-251-Character-Design-Patten-S27-at-Digipen": "2026-12-03",
 "https://gamejobs.co/Student-TA-CS-120-Hall-S27-at-Digipen": "2026-12-16",
+"https://gamejobs.co/Student-TA-CS-170-Volper-S27-at-Digipen": "2026-12-17",
 "https://gamejobs.co/Student-TA-CS-180-Operating-Systems-Hall-S27-at-Digipen": "2026-12-16",
+"https://gamejobs.co/Student-TA-CS-280-Volper-S27-at-Digipen": "2026-12-17",
 "https://gamejobs.co/Student-TA-CS-350-Spatial-Data-Structures-Karnick-S27-at-Digipen": "2026-12-11",
 "https://gamejobs.co/Student-TA-DES-220-System-Design-I-Vanover-S27-at-Digipen": "2026-12-07",
 "https://gamejobs.co/Student-TA-FLM-115-History-of-Film-Animation-Mosio-S27-at-Digipen": "2026-12-11",
@@ -32328,7 +32330,7 @@
 "alerted": true
 },
 "Insomniac Games (studio)": {
-"failures": 6,
+"failures": 7,
 "alerted": false
 },
 "GrackleHQ": {
