@@ -32140,11 +32140,11 @@
 },
 "health": {
 "Gameloft (studio)": {
-"failures": 7,
-"alerted": false
+"failures": 8,
+"alerted": true
 },
 "SGDA Svizzera": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
