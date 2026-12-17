@@ -32134,6 +32134,10 @@
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
+},
+"Gameloft (studio)": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
