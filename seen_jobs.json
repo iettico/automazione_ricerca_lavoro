@@ -4763,6 +4763,7 @@
 "moka-firstfun-9302746d-b2e1-47a2-a129-f6c153c698b1": "2026-12-11",
 "moka-firstfun-9e3d3e18-a92f-4587-9711-daa8dc5d8332": "2026-12-11",
 "moka-firstfun-9ef95897-d239-48ed-8e6a-5200bbae5e9f": "2026-12-11",
+"moka-firstfun-a267c073-ef76-4d4e-9548-b4752053b265": "2026-12-17",
 "moka-firstfun-b65e9ca1-2c91-4ffc-8681-dcbbfc8e9db9": "2026-12-11",
 "moka-firstfun-bf473b25-a951-4f20-a977-776990e342ff": "2026-12-11",
 "moka-firstfun-cad2d0ff-e0e2-46ef-97c7-736c52e73b3b": "2026-12-11",
@@ -5495,6 +5496,7 @@
 "sr-KeywordsStudios-744000158458299": "2026-12-11",
 "sr-KeywordsStudios-744000165903439": "2026-12-16",
 "sr-KeywordsStudios-744000167086779": "2026-12-15",
+"sr-KeywordsStudios-744000167585442": "2026-12-17",
 "sr-OldSkullGames1-744000015062055": "2026-12-11",
 "sr-OldSkullGames1-744000145459199": "2026-12-11",
 "sr-OldSkullGames1-744000153747534": "2026-12-11",
@@ -6967,6 +6969,7 @@
 "https://gamejobs.co/Art-Animation-Supervisor-at-Scopely": "2026-12-08",
 "https://gamejobs.co/Art-Director-Collectibility-at-Hasbro-9748": "2026-12-07",
 "https://gamejobs.co/Art-Director-Methodical-Games-at-Activision": "2026-12-11",
+"https://gamejobs.co/Art-Director-at-Keywords-Studios": "2026-12-17",
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
 "https://gamejobs.co/Art-QA-Lead-at-CD-Projekt": "2026-12-10",
@@ -7438,6 +7441,7 @@
 "https://gamejobs.co/Responsable-QA-Lead-QA-at-Cloud-Imperium-Games-6018": "2026-12-16",
 "https://gamejobs.co/Responsable-n%c3%a9gociations-collectives-H-F-NB-at-Ubisoft-1257": "2026-12-09",
 "https://gamejobs.co/Retail-Development-Manager-Contract-at-Hasbro": "2026-12-07",
+"https://gamejobs.co/Retainer-Art-Director-at-Ubisoft": "2026-12-17",
 "https://gamejobs.co/SCI123-Community-Creator-Manager-at-Steel-City-Interactive": "2026-12-11",
 "https://gamejobs.co/SDET-Contractor-at-Sony-Playstation-6063": "2026-12-03",
 "https://gamejobs.co/SMM-Specialist-at-RetroStyle-Games": "2026-12-08",
@@ -7549,6 +7553,7 @@
 "https://gamejobs.co/Senior-Live-Ops-QA-Tester-WWE-Champions-at-Scopely": "2026-12-07",
 "https://gamejobs.co/Senior-Live-Ops-QA-Tester-WWE-Champions-at-Scopely-6289": "2026-12-07",
 "https://gamejobs.co/Senior-Manager-Benefits-AMER-at-Unity": "2026-12-04",
+"https://gamejobs.co/Senior-Manager-Brand-Marketing-Core-at-2K": "2026-12-17",
 "https://gamejobs.co/Senior-Manager-Commercial-Strategy-Operations-NBA-2K-at-2K": "2026-12-05",
 "https://gamejobs.co/Senior-Manager-Critical-Harms-Programs-at-Discord": "2026-12-11",
 "https://gamejobs.co/Senior-Manager-Engagement-Hubs-Impact-W-M-NB-at-Ubisoft": "2026-12-16",
@@ -32071,9 +32076,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797475557,
+"DevQuest": 1797479157,
 "GrackleHQ": 1797478303,
-"Remote OK": 1797475806
+"Remote OK": 1797479275
 },
 "pending": [],
 "last_digest": 1797462239
