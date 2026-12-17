@@ -2978,6 +2978,7 @@
 "gh-scopely-5500836008": "2026-12-12",
 "gh-scopely-5500865008": "2026-12-16",
 "gh-scopely-5501436008": "2026-12-12",
+"gh-scopely-5501990008": "2026-12-17",
 "gh-scopely-5501992008": "2026-12-11",
 "gh-scopely-5502044008": "2026-12-16",
 "gh-scopely-5502926008": "2026-12-12",
@@ -3809,6 +3810,9 @@
 "hrmos-nowproduction-CS0001": "2026-12-11",
 "hrmos-nowproduction-CS0002": "2026-12-11",
 "hrmos-nowproduction-CS0005": "2026-12-11",
+"hrmos-nowproduction-CS_MGT_001": "2026-12-17",
+"hrmos-nowproduction-CS_MGT_002": "2026-12-17",
+"hrmos-nowproduction-CS_OSK_PLN_001": "2026-12-17",
 "hrmos-nowproduction-ECD00010": "2026-12-11",
 "hrmos-nowproduction-ECD0009": "2026-12-11",
 "hrmos-nowproduction-ECDO0002": "2026-12-11",
@@ -3825,6 +3829,12 @@
 "hrmos-nowproduction-ECDT0027": "2026-12-11",
 "hrmos-nowproduction-ECDT0028": "2026-12-11",
 "hrmos-nowproduction-ECDT0032": "2026-12-11",
+"hrmos-nowproduction-ECD_DSN_001": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_002": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_003": "2026-12-17",
+"hrmos-nowproduction-ECD_ENG_001": "2026-12-17",
+"hrmos-nowproduction-ECD_ENG_002": "2026-12-17",
+"hrmos-nowproduction-HQ_OSK_CRP_001": "2026-12-17",
 "hrmos-siliconstudiohr-0000001": "2026-12-11",
 "hrmos-siliconstudiohr-0000007": "2026-12-11",
 "hrmos-siliconstudiohr-0000138": "2026-12-11",
@@ -4888,6 +4898,7 @@
 "ora-CX_1-2382": "2026-12-16",
 "ora-CX_1-2383": "2026-12-16",
 "ora-CX_1-2384": "2026-12-16",
+"ora-CX_1-2385": "2026-12-17",
 "ora-CX_1-791": "2026-12-11",
 "owlcat-202": "2026-12-11",
 "owlcat-251": "2026-12-03",
@@ -5005,6 +5016,7 @@
 "ph-activision-R028456": "2026-12-11",
 "ph-activision-R028457": "2026-12-11",
 "ph-activision-R028468": "2026-12-16",
+"ph-activision-R028471": "2026-12-17",
 "ph-blizzard-R026702": "2026-12-11",
 "ph-blizzard-R027305": "2026-12-11",
 "ph-blizzard-R027383": "2026-12-11",
@@ -5068,6 +5080,7 @@
 "ph-blizzard-R028449": "2026-12-11",
 "ph-blizzard-R028463": "2026-12-14",
 "ph-blizzard-R028465": "2026-12-04",
+"ph-blizzard-R028474": "2026-12-17",
 "ph-king-R027659": "2026-12-11",
 "ph-king-R028354": "2026-12-11",
 "ph-king-R028355": "2026-12-11",
@@ -7360,6 +7373,7 @@
 "https://gamejobs.co/Principal-Engine-Programmer-at-Frontier": "2026-12-08",
 "https://gamejobs.co/Principal-Engineer-Typescript-JavaScript-Developer-at-Aristocrat": "2026-12-16",
 "https://gamejobs.co/Principal-Environment-Artist-at-Bulkhead-2619": "2026-12-03",
+"https://gamejobs.co/Principal-Full-Stack-Engineer-at-Virtuos-602": "2026-12-17",
 "https://gamejobs.co/Principal-Game-Producer-League-of-Legends-Game-Modes-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Principal-Machine-Learning-Engineer-Reliability-at-Roblox-5381": "2026-12-10",
 "https://gamejobs.co/Principal-Producer-Live-Operations-Economy-6-Month-contract-Electric-Square-at-Keywords-Studios": "2026-12-11",
@@ -9875,6 +9889,7 @@
 "https://www.workwithindies.com/careers/fawkes-game-designer": "2026-12-11",
 "https://www.workwithindies.com/careers/folded-reality-game-designer": "2026-12-11",
 "https://www.workwithindies.com/careers/forgotten-bastions-voice-actor": "2026-12-11",
+"https://www.workwithindies.com/careers/forklift-interactive-publishing-producer": "2026-12-17",
 "https://www.workwithindies.com/careers/friday-sundae-principal-unity-developer": "2026-12-15",
 "https://www.workwithindies.com/careers/games-with-dna-2d-character-cutscene-artist": "2026-12-11",
 "https://www.workwithindies.com/careers/gatherround-studios-narrative-writer": "2026-12-11",
@@ -32074,16 +32089,11 @@
 "2026-12-03"
 ]
 },
-"health": {
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-}
-},
+"health": {},
 "last_run": {
-"DevQuest": 1797482750,
+"DevQuest": 1797486358,
 "GrackleHQ": 1797485503,
-"Remote OK": 1797482877
+"Remote OK": 1797486473
 },
 "pending": [],
 "last_digest": 1797462239
