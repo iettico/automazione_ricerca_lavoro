@@ -7075,6 +7075,7 @@
 "https://gamejobs.co/Ambassador-Nintendo-REDMOND-at-Nintendo-3577": "2026-12-16",
 "https://gamejobs.co/Analyst-Data-Governance-Analytics-Process-Technology-at-Hasbro": "2026-12-09",
 "https://gamejobs.co/Analyste-de-donn%c3%a9es-at-Ubisoft-8319": "2026-12-09",
+"https://gamejobs.co/Animateur-trice-jouabilit%c3%a9-s%c3%a9nior-premi%c3%a8re-personne-Far-Cry-at-Ubisoft-6525": "2026-12-17",
 "https://gamejobs.co/Animation-Lead-at-Gardens": "2026-12-14",
 "https://gamejobs.co/Animator-at-DrivenArts": "2026-12-13",
 "https://gamejobs.co/Anti-Cheat-Programmer-March-of-Giants-at-Ubisoft-9614": "2026-12-16",
@@ -7162,6 +7163,7 @@
 "https://gamejobs.co/Commercial-Finance-Manager-at-CD-Projekt-7495": "2026-12-17",
 "https://gamejobs.co/Commercial-Manager-Accounts-Free-Animal-at-Keywords-Studios": "2026-12-17",
 "https://gamejobs.co/Communications-Content-Creator-Manager-at-Ubisoft-1290": "2026-12-10",
+"https://gamejobs.co/Communications-Creator-Strategy-Manager-M-F-NB-at-Ubisoft-6432": "2026-12-17",
 "https://gamejobs.co/Communications-Expert-at-Outfit7": "2026-12-03",
 "https://gamejobs.co/Community-Experience-CXT-Tech-Support-CONTRACT-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Community-Hub-Product-Lead-Community-Tech-at-Supercell": "2026-12-03",
@@ -7684,6 +7686,7 @@
 "https://gamejobs.co/Senior-Game-Producer-League-of-Legends-Champion-Content-at-Riot-Games": "2026-12-11",
 "https://gamejobs.co/Senior-Game-Producer-at-Templar-Media": "2026-12-10",
 "https://gamejobs.co/Senior-Game-Product-Manager-Teamfight-Tactics-Gameplay-Sets-at-Riot-Games": "2026-12-15",
+"https://gamejobs.co/Senior-Gameplay-Animator-First-Person-Far-Cry-at-Ubisoft-838": "2026-12-17",
 "https://gamejobs.co/Senior-Gameplay-Animator-Splinter-Cell-at-Ubisoft-5700": "2026-12-08",
 "https://gamejobs.co/Senior-Gameplay-Animator-Splinter-Cell-at-Ubisoft-9509": "2026-12-09",
 "https://gamejobs.co/Senior-Gameplay-Designer-AI-at-Remedy-Entertainment-5441": "2026-12-11",
@@ -32340,17 +32343,13 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 3,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
+"failures": 4,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797533183,
-"GrackleHQ": 1797532300,
+"GrackleHQ": 1797534107,
 "Remote OK": 1797533334
 },
 "pending": [],
