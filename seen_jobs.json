@@ -32047,11 +32047,68 @@
 "2026-12-03"
 ]
 },
-"health": {},
+"health": {
+"Scopely (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Riot Games (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Epic Games (studio)": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+},
+"Remedy (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Nordeus (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Rockstar Games (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Insomniac Games (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Naughty Dog (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Roblox (studio)": {
+"failures": 1,
+"alerted": false
+},
+"2K (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Digital Extremes (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Bethesda (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Wildlife Studios (studio)": {
+"failures": 1,
+"alerted": false
+}
+},
 "last_run": {
-"DevQuest": 1797468359,
+"DevQuest": 1797471961,
 "GrackleHQ": 1797471093,
-"Remote OK": 1797468496
+"Remote OK": 1797472078
 },
 "pending": [],
 "last_digest": 1797462239
