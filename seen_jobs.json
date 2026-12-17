@@ -8445,6 +8445,7 @@
 "https://ingamejob.com/en/job/head-of-publishing": "2026-12-11",
 "https://ingamejob.com/en/job/head-of-user-acquisition-6": "2026-12-15",
 "https://ingamejob.com/en/job/influencer-performance-marketing-manager": "2026-12-03",
+"https://ingamejob.com/en/job/it-systems-administrator-malta-on-site-only": "2026-12-17",
 "https://ingamejob.com/en/job/job-title-senior-user-acquisition-manager": "2026-12-11",
 "https://ingamejob.com/en/job/junior-game-development-project-manager": "2026-12-15",
 "https://ingamejob.com/en/job/junior-mobile-game-designer": "2026-12-17",
@@ -8473,6 +8474,7 @@
 "https://ingamejob.com/en/job/qa-engineer-manual-junior-middle": "2026-12-17",
 "https://ingamejob.com/en/job/sales-managerrelationship-manager": "2026-12-11",
 "https://ingamejob.com/en/job/senior-2d-artist-slot-games-remote": "2026-12-15",
+"https://ingamejob.com/en/job/senior-3d-procedural-environment-artist-new-ip": "2026-12-17",
 "https://ingamejob.com/en/job/senior-affiliate-manager-3": "2026-12-11",
 "https://ingamejob.com/en/job/senior-character-animator-new-ip": "2026-12-16",
 "https://ingamejob.com/en/job/senior-creative-producer-4": "2026-12-03",
@@ -8480,6 +8482,7 @@
 "https://ingamejob.com/en/job/senior-gamedev-engineer-c-2": "2026-12-03",
 "https://ingamejob.com/en/job/senior-nvidia-omniverse-openusd-technical-consultant": "2026-12-15",
 "https://ingamejob.com/en/job/senior-publishing-producer-puzzle": "2026-12-03",
+"https://ingamejob.com/en/job/senior-technical-animator-1": "2026-12-17",
 "https://ingamejob.com/en/job/senior-technical-artist-21": "2026-12-16",
 "https://ingamejob.com/en/job/seniormiddle-3d-modeler-unity": "2026-12-11",
 "https://ingamejob.com/en/job/smm-manager-24": "2026-12-11",
@@ -9887,7 +9890,8 @@
 "744000167584599": "2026-12-17",
 "744000167604859": "2026-12-17",
 "744000167639647": "2026-12-17",
-"744000167640489": "2026-12-17"
+"744000167640489": "2026-12-17",
+"744000167648749": "2026-12-17"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -32156,7 +32160,7 @@
 },
 "last_run": {
 "DevQuest": 1797504358,
-"GrackleHQ": 1797503844,
+"GrackleHQ": 1797506178,
 "Remote OK": 1797504481
 },
 "pending": [],
