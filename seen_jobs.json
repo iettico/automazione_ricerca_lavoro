@@ -3813,6 +3813,7 @@
 "hrmos-nowproduction-CS_MGT_001": "2026-12-17",
 "hrmos-nowproduction-CS_MGT_002": "2026-12-17",
 "hrmos-nowproduction-CS_OSK_PLN_001": "2026-12-17",
+"hrmos-nowproduction-CS_PLN_001": "2026-12-17",
 "hrmos-nowproduction-ECD00010": "2026-12-11",
 "hrmos-nowproduction-ECD0009": "2026-12-11",
 "hrmos-nowproduction-ECDO0002": "2026-12-11",
@@ -3832,8 +3833,23 @@
 "hrmos-nowproduction-ECD_DSN_001": "2026-12-17",
 "hrmos-nowproduction-ECD_DSN_002": "2026-12-17",
 "hrmos-nowproduction-ECD_DSN_003": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_004": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_005": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_006": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_007": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_008": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_009": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_010": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_011": "2026-12-17",
+"hrmos-nowproduction-ECD_DSN_012": "2026-12-17",
 "hrmos-nowproduction-ECD_ENG_001": "2026-12-17",
 "hrmos-nowproduction-ECD_ENG_002": "2026-12-17",
+"hrmos-nowproduction-ECD_ENG_004": "2026-12-17",
+"hrmos-nowproduction-ECD_ENG_005": "2026-12-17",
+"hrmos-nowproduction-ECD_ENG_006": "2026-12-17",
+"hrmos-nowproduction-ECD_ENG_007": "2026-12-17",
+"hrmos-nowproduction-ECD_MGT_001": "2026-12-17",
+"hrmos-nowproduction-ECD_MGT_002": "2026-12-17",
 "hrmos-nowproduction-HQ_OSK_CRP_001": "2026-12-17",
 "hrmos-siliconstudiohr-0000001": "2026-12-11",
 "hrmos-siliconstudiohr-0000007": "2026-12-11",
@@ -7073,12 +7089,14 @@
 "https://gamejobs.co/Corporate-Brand-Communications-Director-at-Scopely": "2026-12-08",
 "https://gamejobs.co/Corporate-Counsel-Privacy-EMEA-at-Sony-Playstation-1873": "2026-12-04",
 "https://gamejobs.co/Corporate-Development-Intern-at-thatgamecompany": "2026-12-10",
+"https://gamejobs.co/Corporate-Talent-Acquisition-Partner-at-Aristocrat": "2026-12-17",
 "https://gamejobs.co/Creative-Producer-at-Team-Liquid-4171": "2026-12-03",
 "https://gamejobs.co/Creative-Writer-Games-Freelancer-at-Nex": "2026-12-15",
 "https://gamejobs.co/Creator-Program-Manager-Overwatch-at-Blizzard-Entertainment": "2026-12-16",
 "https://gamejobs.co/Customer-Experience-Manager-Japan-at-Nex": "2026-12-03",
 "https://gamejobs.co/Customer-Experience-Specialist-at-Sony-Playstation-5365": "2026-12-03",
 "https://gamejobs.co/Customer-Success-Manager-at-Overwolf-6621": "2026-12-15",
+"https://gamejobs.co/Customer-Support-Team-Lead-at-Aristocrat-8192": "2026-12-17",
 "https://gamejobs.co/Cybersecurity-Risk-Analyst-at-Aristocrat-6351": "2026-12-15",
 "https://gamejobs.co/D%c3%a9veloppeur-back-end-s%c3%a9nior-plateforme-de-serveurs-d%c3%a9di%c3%a9s-at-Epic-Games": "2026-12-14",
 "https://gamejobs.co/D%c3%a9veloppeur-euse-de-Donn%c3%a9es-Senior-at-Ubisoft-7517": "2026-12-03",
@@ -7153,6 +7171,7 @@
 "https://gamejobs.co/Faculty-Sportscasting-Course-Director-at-Full-Sail-University": "2026-12-08",
 "https://gamejobs.co/Faculty-User-Experience-Course-Director-at-Full-Sail-University": "2026-12-05",
 "https://gamejobs.co/Field-Engineering-Supervisor-at-Aristocrat-7411": "2026-12-09",
+"https://gamejobs.co/Field-Service-Technician-at-Aristocrat-1736": "2026-12-17",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-4235": "2026-12-03",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/Financial-Aid-COD-Specialist-at-Full-Sail-University": "2026-12-14",
@@ -7310,6 +7329,7 @@
 "https://gamejobs.co/Local-IT-Technician-CDD-9-mois-F-H-NB-at-Ubisoft": "2026-12-10",
 "https://gamejobs.co/Localization-manager-at-Side": "2026-12-16",
 "https://gamejobs.co/Machine-Learning-Game-Tech-Developer-at-CD-Projekt": "2026-12-04",
+"https://gamejobs.co/Major-Incident-and-Problem-Manager-at-Aristocrat": "2026-12-17",
 "https://gamejobs.co/Manager-Customer-Experience-at-Rockstar": "2026-12-16",
 "https://gamejobs.co/Manager-EMEA-Demand-at-Mistplay": "2026-12-09",
 "https://gamejobs.co/Manager-Finance-at-Blizzard-Entertainment-8267": "2026-12-15",
@@ -10993,7 +11013,10 @@
 ],
 "aristocrat|fieldservicetechnician": [
 "GameJobs.co",
-"2026-12-03"
+"2026-12-17",
+[
+"islip"
+]
 ],
 "aristocrat|gameopsintern3monthinternship": [
 "GameJobs.co",
@@ -32091,10 +32114,10 @@
 },
 "health": {},
 "last_run": {
-"DevQuest": 1797486358,
-"GrackleHQ": 1797487310,
-"Remote OK": 1797486473
+"DevQuest": 1797489950,
+"GrackleHQ": 1797490028,
+"Remote OK": 1797490085
 },
 "pending": [],
-"last_digest": 1797462239
+"last_digest": 1797490154
 }
