@@ -1199,6 +1199,7 @@
 "breezy-playdead-f0073bcd0b7d01-platform-porting-programmer": "2026-12-11",
 "breezy-playdead-f2df741f054d01-technical-director": "2026-12-11",
 "breezy-playdead-fbda7a56839001-speculative-applications": "2026-12-11",
+"breezy-preloaded-d40caee23a2f01-backend-developer-web-game-infrastructure-contract-preloaded": "2026-12-17",
 "breezy-puzzle-cats-d0451da33a47-ai-product-engineer-games": "2026-12-11",
 "breezy-turbulent-3ac9a7aef26d-developpeur-euse-qa-automatisation": "2026-12-11",
 "breezy-warhorsestudios-1ea9b278ae5301-engine-tools-programmer": "2026-12-11",
@@ -5200,6 +5201,7 @@
 "rec-11bitstudios-2820939": "2026-12-11",
 "rec-11bitstudios-2821049": "2026-12-11",
 "rec-11bitstudios-2870545": "2026-12-14",
+"rec-11bitstudios-2875903": "2026-12-17",
 "rec-cipsoft-2337274": "2026-12-11",
 "rec-cipsoft-2668016": "2026-12-11",
 "rec-companiongroupltd-2222398": "2026-12-11",
@@ -5467,7 +5469,17 @@
 "sr-CDPROJEKTRED-744000167642667": "2026-12-17",
 "sr-CDPROJEKTRED-744000167642871": "2026-12-17",
 "sr-CDPROJEKTRED-744000167644429": "2026-12-17",
+"sr-CDPROJEKTRED-744000167647902": "2026-12-17",
 "sr-CDPROJEKTRED-744000167649349": "2026-12-17",
+"sr-CDPROJEKTRED-744000167649729": "2026-12-17",
+"sr-CDPROJEKTRED-744000167649969": "2026-12-17",
+"sr-CDPROJEKTRED-744000167650189": "2026-12-17",
+"sr-CDPROJEKTRED-744000167650419": "2026-12-17",
+"sr-CDPROJEKTRED-744000167650599": "2026-12-17",
+"sr-CDPROJEKTRED-744000167650839": "2026-12-17",
+"sr-CDPROJEKTRED-744000167650989": "2026-12-17",
+"sr-CDPROJEKTRED-744000167651259": "2026-12-17",
+"sr-CDPROJEKTRED-744000167653389": "2026-12-17",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -5907,6 +5919,7 @@
 "sr-Ubisoft2-744000167604859": "2026-12-17",
 "sr-Ubisoft2-744000167639647": "2026-12-17",
 "sr-Ubisoft2-744000167640489": "2026-12-17",
+"sr-Ubisoft2-744000167648749": "2026-12-17",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -5975,6 +5988,7 @@
 "tl-senior-business-development-manager-digital-sales-55": "2026-12-11",
 "tl-senior-cinematic-animator-66": "2026-12-11",
 "tl-web-growth-engineer": "2026-12-14",
+"tl-writer-native-english": "2026-12-17",
 "tl-writer-native-polish-34": "2026-12-11",
 "traffit-anshar-2211384fa285": "2026-12-03",
 "traffit-anshar-8e304794de4a": "2026-12-11",
@@ -6007,9 +6021,11 @@
 "tt-beffio-8612128": "2026-12-11",
 "tt-beffio-8636795": "2026-12-11",
 "tt-beffio-8901825": "2026-12-17",
+"tt-beffio-8902297": "2026-12-17",
 "tt-bulkheadinteractive-5739695": "2026-12-11",
 "tt-bulkheadinteractive-5744150": "2026-12-11",
 "tt-bulkheadinteractive-8544418": "2026-12-11",
+"tt-bulkheadinteractive-8545451": "2026-12-17",
 "tt-bulkheadinteractive-8591963": "2026-12-11",
 "tt-bulkheadinteractive-8592233": "2026-12-11",
 "tt-bulkheadinteractive-8592404": "2026-12-11",
@@ -8487,6 +8503,7 @@
 "https://ingamejob.com/en/job/game-economist-1": "2026-12-03",
 "https://ingamejob.com/en/job/game-producer-97": "2026-12-03",
 "https://ingamejob.com/en/job/game-producer-liveops-1": "2026-12-11",
+"https://ingamejob.com/en/job/game-uiux-artist-project-based-contract": "2026-12-17",
 "https://ingamejob.com/en/job/graphic-programmer-render-developer": "2026-12-11",
 "https://ingamejob.com/en/job/head-of-crmretention": "2026-12-15",
 "https://ingamejob.com/en/job/head-of-product-3": "2026-12-11",
@@ -12087,6 +12104,13 @@
 "bulkhead|juniorenvironmentartist": [
 "DevQuest",
 "2026-12-03"
+],
+"bulkhead|juniorqatester": [
+"DevQuest",
+"2026-12-17",
+[
+"derby"
+]
 ],
 "bulkhead|leadenvironmentartist": [
 "DevQuest",
@@ -32207,9 +32231,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797507959,
+"DevQuest": 1797511555,
 "GrackleHQ": 1797510697,
-"Remote OK": 1797508113
+"Remote OK": 1797511679
 },
 "pending": [],
 "last_digest": 1797490154
