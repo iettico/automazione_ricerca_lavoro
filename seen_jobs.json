@@ -8384,7 +8384,8 @@
 "https://gracklehq.com/rd/385950": "2026-12-17",
 "https://gracklehq.com/rd/385951": "2026-12-17",
 "https://gracklehq.com/rd/385952": "2026-12-17",
-"https://gracklehq.com/rd/385953": "2026-12-17"
+"https://gracklehq.com/rd/385953": "2026-12-17",
+"https://gracklehq.com/rd/385954": "2026-12-17"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -32136,18 +32137,14 @@
 ]
 },
 "health": {
-"GrackleHQ": {
-"failures": 2,
-"alerted": false
-},
 "Gameloft (studio)": {
-"failures": 4,
+"failures": 5,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797497162,
-"GrackleHQ": 1797497244,
+"GrackleHQ": 1797499887,
 "Remote OK": 1797497407
 },
 "pending": [],
