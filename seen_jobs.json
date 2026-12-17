@@ -6333,7 +6333,7 @@
 "wd-unity-JOBREQ-2616359": "2026-12-11",
 "wd-unity-JOBREQ-2616386": "2026-12-11",
 "wd-unity-JOBREQ-2616392": "2026-12-11",
-"wd-unity-JOBREQ-2616414": "2026-12-03",
+"wd-unity-JOBREQ-2616414": "2026-12-17",
 "wd-unity-JOBREQ-2616430": "2026-12-08",
 "wd-unity-JOBREQ-2616439": "2026-12-11",
 "wd-unity-JOBREQ-2616440": "2026-12-11",
@@ -7511,6 +7511,7 @@
 "https://gamejobs.co/Senior-3D-Character-Artist-at-Virtuos-2142": "2026-12-16",
 "https://gamejobs.co/Senior-AI-Scientist-Motion-Biomechanics-at-Ubisoft": "2026-12-04",
 "https://gamejobs.co/Senior-AI-Scientist-Motion-Biomechanics-at-Ubisoft-3109": "2026-12-08",
+"https://gamejobs.co/Senior-AI-Scientist-Motion-Biomechanics-at-Ubisoft-9564": "2026-12-17",
 "https://gamejobs.co/Senior-Accountant-Revenue-Accounting-at-Activision": "2026-12-09",
 "https://gamejobs.co/Senior-Accountant-at-Aristocrat-2193": "2026-12-17",
 "https://gamejobs.co/Senior-Accountant-at-Chess-com": "2026-12-15",
@@ -32138,14 +32139,18 @@
 },
 "health": {
 "Gameloft (studio)": {
-"failures": 5,
+"failures": 6,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797497162,
+"DevQuest": 1797500761,
 "GrackleHQ": 1797499887,
-"Remote OK": 1797497407
+"Remote OK": 1797500885
 },
 "pending": [],
 "last_digest": 1797490154
