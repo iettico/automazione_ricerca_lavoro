@@ -7788,6 +7788,7 @@
 "https://gamejobs.co/Senior-Product-Manager-at-Outfit7-7842": "2026-12-16",
 "https://gamejobs.co/Senior-Product-Manager-at-Tripledot-Studios-6769": "2026-12-09",
 "https://gamejobs.co/Senior-Product-Security-Engineer-at-Take-Two-Interactive-7145": "2026-12-09",
+"https://gamejobs.co/Senior-Product-Security-Engineer-at-Unity-3568": "2026-12-17",
 "https://gamejobs.co/Senior-Product-Specialist-Performance-Marketing-at-Dream-Games": "2026-12-09",
 "https://gamejobs.co/Senior-Product-Support-Specialist-at-Roblox-1152": "2026-12-07",
 "https://gamejobs.co/Senior-Production-Manager-at-Side": "2026-12-03",
@@ -7854,6 +7855,7 @@
 "https://gamejobs.co/Senior-Technical-Designer-at-2K-4297": "2026-12-12",
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely": "2026-12-04",
 "https://gamejobs.co/Senior-Technical-Director-External-Development-at-Scopely-8997": "2026-12-04",
+"https://gamejobs.co/Senior-Technical-Product-Manager-XR-Graphics-at-Unity-6867": "2026-12-17",
 "https://gamejobs.co/Senior-Technical-Program-Manager-AGS-Central-Tech-at-Amazon": "2026-12-03",
 "https://gamejobs.co/Senior-Technical-Program-Manager-at-Aristocrat": "2026-12-10",
 "https://gamejobs.co/Senior-Technical-QA-Analyst-Publishing-at-CD-Projekt-8830": "2026-12-17",
@@ -32411,11 +32413,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797540362,
-"GrackleHQ": 1797541307,
+"GrackleHQ": 1797543277,
 "Remote OK": 1797540504
 },
 "pending": [],
