@@ -536,6 +536,7 @@
 "ashby-supercell-4dc6b102-5f3f-4211-9f81-646c16f29888": "2026-12-11",
 "ashby-supercell-4fe75354-e221-4e40-98cf-d28e75499b07": "2026-12-17",
 "ashby-supercell-54dd1d43-0075-496a-8948-a5f9375f5960": "2026-12-11",
+"ashby-supercell-58be8fee-d985-432b-878a-84d8a3bdd4f6": "2026-12-18",
 "ashby-supercell-5c0288ab-280c-46cb-844d-297ac2a6ffe8": "2026-12-03",
 "ashby-supercell-704c6dda-6fad-48b4-95df-14d6c1afbe9a": "2026-12-07",
 "ashby-supercell-79044439-beb5-4f7a-9f71-f49d1d93022c": "2026-12-03",
@@ -1101,6 +1102,7 @@
 "av-ea-217000": "2026-12-11",
 "av-ea-217002": "2026-12-16",
 "av-ea-217003": "2026-12-15",
+"av-ea-217004": "2026-12-18",
 "av-ea-217010": "2026-12-15",
 "av-ea-217014": "2026-12-17",
 "av-ea-217019": "2026-12-15",
@@ -3310,6 +3312,7 @@
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-15",
 "gh-tactilegames-4319957101": "2026-12-11",
 "gh-tactilegames-5000613101": "2026-12-03",
+"gh-taketwo-7846770": "2026-12-18",
 "gh-taketwo-8048951": "2026-12-11",
 "gh-taketwo-8075054": "2026-12-11",
 "gh-taketwo-8075058": "2026-12-11",
@@ -3494,6 +3497,9 @@
 "gh-tripledotstudios-5074366101": "2026-12-11",
 "gh-tripledotstudios-5078018101": "2026-12-14",
 "gh-tripledotstudios-5078022101": "2026-12-14",
+"gh-tripledotstudios-5084262101": "2026-12-18",
+"gh-tripledotstudios-5084287101": "2026-12-18",
+"gh-tripledotstudios-5084303101": "2026-12-18",
 "gh-turtlerockstudios-4748553005": "2026-12-11",
 "gh-turtlerockstudios-4752042005": "2026-12-11",
 "gh-turtlerockstudios-4753283005": "2026-12-03",
@@ -4345,6 +4351,7 @@
 "lever-blackbirdinteractive-b6902afe-0bf8-4117-9223-e141fc3b08de": "2026-12-11",
 "lever-crytek-33f808e5-0853-4b96-9419-4ea74a912ce9": "2026-12-11",
 "lever-crytek-555f1234-84d1-46a9-a71c-1d1db8d7df0d": "2026-12-11",
+"lever-crytek-766e511e-17f7-4f96-90e7-1e01997e3622": "2026-12-18",
 "lever-crytek-7ce0000a-b794-492e-a387-f5838ba5af6d": "2026-12-11",
 "lever-crytek-7f131d50-64b1-4f95-9dd7-d6398c86637b": "2026-12-11",
 "lever-crytek-89ff4f3a-5451-40a9-94b5-841fa1e5f583": "2026-12-03",
@@ -32679,9 +32686,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797594372,
+"DevQuest": 1797597954,
 "GrackleHQ": 1797597095,
-"Remote OK": 1797594487
+"Remote OK": 1797598086
 },
 "pending": [],
 "last_digest": 1797578422
