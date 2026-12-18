@@ -1229,6 +1229,7 @@
 "breezy-turbulent-3ac9a7aef26d-developpeur-euse-qa-automatisation": "2026-12-11",
 "breezy-warhorsestudios-1ea9b278ae5301-engine-tools-programmer": "2026-12-11",
 "breezy-warhorsestudios-5a3f19483d6201-producent-project-manager": "2026-12-16",
+"breezy-warhorsestudios-68fb5311e3a801-animation-creative-lead": "2026-12-18",
 "breezy-warhorsestudios-d282b094f15f01-senior-technical-designer-scripter": "2026-12-11",
 "breezy-warhorsestudios-fabe03688c9401-open-application": "2026-12-11",
 "comeet-B1.001-24.477": "2026-12-03",
@@ -2529,6 +2530,8 @@
 "gh-riotgames-8486322": "2026-12-18",
 "gh-riotgames-8488312": "2026-12-18",
 "gh-riotgames-8488316": "2026-12-17",
+"gh-riotgames-8488323": "2026-12-18",
+"gh-riotgames-8488329": "2026-12-18",
 "gh-riotgames-8490581": "2026-12-16",
 "gh-riotgames-8490582": "2026-12-17",
 "gh-riotgames-8490662": "2026-12-16",
@@ -4909,6 +4912,7 @@
 "mscareers-1970393557113747": "2026-12-14",
 "mscareers-1970393557114622": "2026-12-10",
 "mscareers-1970393557130783": "2026-12-18",
+"mscareers-1970393557130892": "2026-12-18",
 "mscareers-1970393557138382": "2026-12-17",
 "nc-154": "2026-12-11",
 "nc-1900": "2026-12-11",
@@ -5557,6 +5561,13 @@
 "sr-CDPROJEKTRED-744000167771319": "2026-12-18",
 "sr-CDPROJEKTRED-744000167771559": "2026-12-18",
 "sr-CDPROJEKTRED-744000167771564": "2026-12-18",
+"sr-CDPROJEKTRED-744000167826097": "2026-12-18",
+"sr-CDPROJEKTRED-744000167826633": "2026-12-18",
+"sr-CDPROJEKTRED-744000167828569": "2026-12-18",
+"sr-CDPROJEKTRED-744000167829142": "2026-12-18",
+"sr-CDPROJEKTRED-744000167829386": "2026-12-18",
+"sr-CDPROJEKTRED-744000167829880": "2026-12-18",
+"sr-CDPROJEKTRED-744000167830167": "2026-12-18",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -6002,6 +6013,8 @@
 "sr-Ubisoft2-744000167710905": "2026-12-17",
 "sr-Ubisoft2-744000167723016": "2026-12-17",
 "sr-Ubisoft2-744000167723939": "2026-12-17",
+"sr-Ubisoft2-744000167823685": "2026-12-18",
+"sr-Ubisoft2-744000167825531": "2026-12-18",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -32619,14 +32632,18 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 4,
+"failures": 5,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797583554,
-"GrackleHQ": 1797584508,
-"Remote OK": 1797583686
+"DevQuest": 1797587160,
+"GrackleHQ": 1797587243,
+"Remote OK": 1797587408
 },
 "pending": [],
 "last_digest": 1797578422
