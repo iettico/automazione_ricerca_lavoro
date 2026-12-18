@@ -109,8 +109,10 @@
 "8227014003": "2026-12-11",
 "8227731003": "2026-12-15",
 "8231784003": "2026-12-12",
+"8231790003": "2026-12-18",
 "8232114003": "2026-12-18",
 "8234711003": "2026-12-17",
+"8236518003": "2026-12-18",
 "8236520003": "2026-12-18"
 },
 "ArtStation Jobs": {
@@ -7670,6 +7672,7 @@
 "https://gamejobs.co/Marketing-Coordinator-at-GungHo-Online-Entertainment-5208": "2026-12-08",
 "https://gamejobs.co/Marketing-Creative-Director-III-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Marketing-Graphic-Designer-at-Warhorse-Studios": "2026-12-16",
+"https://gamejobs.co/Marketing-Intern-HITMAN-World-of-Assassination-at-IO-Interactive": "2026-12-18",
 "https://gamejobs.co/Marketing-Intern-at-IO-Interactive": "2026-12-08",
 "https://gamejobs.co/Marketing-Manager-Marathon-Contract-at-Bungie": "2026-12-04",
 "https://gamejobs.co/Marketing-Video-Artist-at-Warhorse-Studios": "2026-12-10",
@@ -9800,6 +9803,7 @@
 "8445237": "2026-12-16",
 "8447875": "2026-12-13",
 "8447898": "2026-12-12",
+"8448356": "2026-12-18",
 "8448432": "2026-12-18",
 "8448466": "2026-12-14",
 "8456855": "2026-12-15",
@@ -10043,6 +10047,7 @@
 "09df5324-2d80-44a0-82ab-df13a7f1c5a7": "2026-12-11",
 "12cea05e-dcd6-40ac-b218-98e4edc0b9c9": "2026-12-11",
 "14e43687-88ae-4d80-8381-c2e83bb8338f": "2026-12-11",
+"1c784550-6c75-446d-b9d2-427a6ac54750": "2026-12-18",
 "22d9c862-90e5-4023-8182-23df247a5f4c": "2026-12-16",
 "2aa24f0b-5f80-48bc-940e-f122184339d7": "2026-12-11",
 "3e4ade1a-54e5-4776-9c83-e936b34ccd0f": "2026-12-11",
@@ -10412,7 +10417,9 @@
 "744000167944409": "2026-12-18",
 "744000167944459": "2026-12-18",
 "744000167950136": "2026-12-18",
-"744000167950420": "2026-12-18"
+"744000167950420": "2026-12-18",
+"744000167957122": "2026-12-18",
+"744000167958318": "2026-12-18"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -17510,6 +17517,13 @@
 "Insomniac Games (studio)",
 "2026-12-03"
 ],
+"iointeractive|marketinginternhitmanworldofassassination": [
+"GameJobs.co",
+"2026-12-18",
+[
+"barcelona"
+]
+],
 "iointeractive|marketinginternhitmanworldofassassinationbarcelona": [
 "DevQuest",
 "2026-12-17",
@@ -23966,6 +23980,14 @@
 "roblox|softwareengineercommunicationsafety": [
 "Roblox (studio)",
 "2026-12-03"
+],
+"roblox|softwareengineercontinuousintegration": [
+"Roblox (studio)",
+"2026-12-18",
+[
+"mateo",
+"san"
+]
 ],
 "roblox|softwareengineercreatorcontent": [
 "Roblox (studio)",
@@ -32884,15 +32906,23 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 4,
+"failures": 5,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797623161,
-"GrackleHQ": 1797622319,
+"GrackleHQ": 1797624982,
 "Remote OK": 1797623281
 },
-"pending": [],
+"pending": [
+{
+"title": "Software Engineer, Continuous Integration",
+"company": "Roblox",
+"location": "San Mateo, CA, United States",
+"url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356",
+"why": "keyword solo nella descrizione (3D) - Roblox (studio)"
+}
+],
 "last_digest": 1797622562
 }
