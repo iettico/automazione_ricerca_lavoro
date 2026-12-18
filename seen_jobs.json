@@ -10422,6 +10422,7 @@
 "https://www.workwithindies.com/careers/grim-prophecy-senior-concept-artist": "2026-12-11",
 "https://www.workwithindies.com/careers/half-mermaid-cinematic-animator": "2026-12-11",
 "https://www.workwithindies.com/careers/half-mermaid-environment-artist": "2026-12-03",
+"https://www.workwithindies.com/careers/half-mermaid-generalist-platforms-programmer": "2026-12-18",
 "https://www.workwithindies.com/careers/half-mermaid-senior-gameplay-animator": "2026-12-11",
 "https://www.workwithindies.com/careers/happiest-dark-corner-unity-character-controller-developer": "2026-12-03",
 "https://www.workwithindies.com/careers/hooked-pixel-artist": "2026-12-11",
@@ -16818,6 +16819,13 @@
 "halfmermaid|environmentartist": [
 "Work With Indies",
 "2026-12-03"
+],
+"halfmermaid|generalistplatformsprogrammer": [
+"Work With Indies",
+"2026-12-18",
+[
+"timezones"
+]
 ],
 "halfmermaid|seniorgameplayanimator": [
 "Work With Indies",
@@ -32771,5 +32779,5 @@
 "Remote OK": 1797612498
 },
 "pending": [],
-"last_digest": 1797608965
+"last_digest": 1797613431
 }
