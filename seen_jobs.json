@@ -1126,6 +1126,7 @@
 "av-ea-217019": "2026-12-15",
 "av-ea-217028": "2026-12-17",
 "av-ea-217033": "2026-12-18",
+"av-ea-217040": "2026-12-18",
 "az-amazon-10432891": "2026-12-11",
 "az-amazon-10525077": "2026-12-11",
 "az-amazon-10543738": "2026-12-11",
@@ -1468,8 +1469,10 @@
 "flix-design-director-kuala-lumpur": "2026-12-11",
 "flix-lead-gameplay-designer": "2026-12-11",
 "flix-lead-producer-2": "2026-12-11",
+"flix-lead-producer-flix": "2026-12-18",
 "flix-senior-producer": "2026-12-11",
 "flix-technical-director-2": "2026-12-11",
+"flix-technical-director-flix": "2026-12-18",
 "flix-ui-artist": "2026-12-11",
 "flix-ui-ux-designer": "2026-12-11",
 "flix-ux-designer": "2026-12-11",
@@ -3095,6 +3098,7 @@
 "gh-scopely-5511720008": "2026-12-15",
 "gh-scopely-5512428008": "2026-12-16",
 "gh-scopely-5513782008": "2026-12-18",
+"gh-scopely-5515114008": "2026-12-18",
 "gh-singularitysix-8918115002": "2026-12-12",
 "gh-singularitysix-8918239002": "2026-12-12",
 "gh-singularitysix-8930493002": "2026-12-12",
@@ -3330,6 +3334,7 @@
 "gh-sonyinteractiveentertainmentglobal-6282401004": "2026-12-15",
 "gh-sonyinteractiveentertainmentglobal-6284008004": "2026-12-14",
 "gh-sonyinteractiveentertainmentglobal-6288445004": "2026-12-18",
+"gh-sonyinteractiveentertainmentglobal-6288750004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-15",
 "gh-tactilegames-4319957101": "2026-12-11",
 "gh-tactilegames-5000613101": "2026-12-03",
@@ -5153,6 +5158,10 @@
 "ph-activision-R028391": "2026-12-03",
 "ph-activision-R028393": "2026-12-11",
 "ph-activision-R028403": "2026-12-11",
+"ph-activision-R028404": "2026-12-18",
+"ph-activision-R028406": "2026-12-18",
+"ph-activision-R028422": "2026-12-18",
+"ph-activision-R028423": "2026-12-18",
 "ph-activision-R028439": "2026-12-11",
 "ph-activision-R028443": "2026-12-17",
 "ph-activision-R028444": "2026-12-07",
@@ -6064,6 +6073,7 @@
 "sr-Ubisoft2-744000167823685": "2026-12-18",
 "sr-Ubisoft2-744000167825531": "2026-12-18",
 "sr-Ubisoft2-744000167882248": "2026-12-18",
+"sr-Ubisoft2-744000167931327": "2026-12-18",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -9537,6 +9547,7 @@
 "8099958": "2026-12-11",
 "8104808": "2026-12-11",
 "8107206": "2026-12-11",
+"8115877": "2026-12-18",
 "8120054": "2026-12-11",
 "8121877": "2026-12-03",
 "8127033": "2026-12-11",
@@ -11829,6 +11840,13 @@
 "PocketGamer.biz Jobs",
 "2026-12-03"
 ],
+"beenox|beenoxstaget2027stagiaireartisteui": [
+"DevQuest",
+"2026-12-18",
+[
+"quebec"
+]
+],
 "beenox|chefsniorprogrammationgameplayseniorleadgameplayprogrammer": [
 "DevQuest",
 "2026-12-03"
@@ -11836,6 +11854,13 @@
 "beenox|directeurtriceassocieentechnologieassociatedirectoroftechnologybeenox": [
 "DevQuest",
 "2026-12-03"
+],
+"beenox|stagebeenoxt2027stagiaireenprogrammationui": [
+"DevQuest",
+"2026-12-18",
+[
+"quebec"
+]
 ],
 "beffio|characterartdirectorstylizedgamesmobileeuroperemote": [
 "ArtStation Jobs",
@@ -32775,13 +32800,32 @@
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797612355,
+"DevQuest": 1797615954,
 "GrackleHQ": 1797615094,
-"Remote OK": 1797612498
+"Remote OK": 1797616079
 },
-"pending": [],
+"pending": [
+{
+"title": "Beenox Stage Été 2027 - Stagiaire artiste UI",
+"company": "Beenox",
+"location": "Quebec, Canada",
+"url": "https://devquest.gg/job/ph-activision-R028422",
+"why": "livello Mid (Stage) - DevQuest"
+},
+{
+"title": "Stage Beenox Été 2027 - Stagiaire en programmation UI",
+"company": "Beenox",
+"location": "Quebec, Canada",
+"url": "https://devquest.gg/job/ph-activision-R028423",
+"why": "livello Mid (Stage) - DevQuest"
+}
+],
 "last_digest": 1797613431
 }
