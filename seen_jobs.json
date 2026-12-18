@@ -109,7 +109,8 @@
 "8227014003": "2026-12-11",
 "8227731003": "2026-12-15",
 "8231784003": "2026-12-12",
-"8234711003": "2026-12-17"
+"8234711003": "2026-12-17",
+"8236520003": "2026-12-18"
 },
 "ArtStation Jobs": {
 "22517": "2026-12-03",
@@ -10479,6 +10480,13 @@
 "2k|associatefeaturelead": [
 "2K (studio)",
 "2026-12-03"
+],
+"2k|associatemanagerbrandmarketing2ksports": [
+"2K (studio)",
+"2026-12-18",
+[
+"london"
+]
 ],
 "2k|associatemanagercontentlocalization": [
 "2K (studio)",
@@ -32664,11 +32672,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797594372,
-"GrackleHQ": 1797594444,
+"GrackleHQ": 1797597095,
 "Remote OK": 1797594487
 },
 "pending": [],
