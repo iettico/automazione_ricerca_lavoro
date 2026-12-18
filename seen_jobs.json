@@ -2745,6 +2745,7 @@
 "gh-roblox-8338380": "2026-12-11",
 "gh-roblox-8346273": "2026-12-11",
 "gh-roblox-8346849": "2026-12-11",
+"gh-roblox-8347779": "2026-12-18",
 "gh-roblox-8348625": "2026-12-17",
 "gh-roblox-8350310": "2026-12-11",
 "gh-roblox-8350312": "2026-12-03",
@@ -4424,6 +4425,7 @@
 "lever-kabam-df6fabf1-7bcf-4b1a-9103-530a0e855864": "2026-12-03",
 "lever-kabam-e98c8efd-b82f-414a-a1ad-a5ec3b672f13": "2026-12-11",
 "lever-kabam-eaaa53e0-9586-4646-a352-6c327d582aec": "2026-12-15",
+"lever-kabam-f8195161-473a-4b0a-b9f1-0c22d6106fd1": "2026-12-18",
 "lever-kolibrigames-23c81f7f-cf91-4de8-a3b0-20d41cb411b2": "2026-12-11",
 "lever-kolibrigames-4c89c943-4a3a-4948-a483-84f3ea461bee": "2026-12-11",
 "lever-kolibrigames-72d04588-5bdd-4be8-ad28-a5c0d3adecb6": "2026-12-11",
@@ -6779,8 +6781,11 @@
 "wk-snk-2A839A90E6": "2026-12-11",
 "wk-snk-2B19690DE8": "2026-12-11",
 "wk-snk-70EA77D3BF": "2026-12-11",
+"wk-snk-87A297FA1F": "2026-12-18",
 "wk-snk-A46AF682DB": "2026-12-11",
 "wk-snk-B32178F4B3": "2026-12-11",
+"wk-snk-D75A4F359D": "2026-12-18",
+"wk-snk-EEB498C036": "2026-12-18",
 "wk-snowed-in-studios-3-BA8A437D62": "2026-12-11",
 "wk-sperasoft-001F37B64E": "2026-12-11",
 "wk-sperasoft-00B7538FEE": "2026-12-11",
@@ -8635,7 +8640,19 @@
 "https://gracklehq.com/rd/385980": "2026-12-17",
 "https://gracklehq.com/rd/385981": "2026-12-17",
 "https://gracklehq.com/rd/385982": "2026-12-17",
-"https://gracklehq.com/rd/385983": "2026-12-17"
+"https://gracklehq.com/rd/385983": "2026-12-17",
+"https://gracklehq.com/rd/385984": "2026-12-18",
+"https://gracklehq.com/rd/385985": "2026-12-18",
+"https://gracklehq.com/rd/385986": "2026-12-18",
+"https://gracklehq.com/rd/385987": "2026-12-18",
+"https://gracklehq.com/rd/385988": "2026-12-18",
+"https://gracklehq.com/rd/385989": "2026-12-18",
+"https://gracklehq.com/rd/385990": "2026-12-18",
+"https://gracklehq.com/rd/385991": "2026-12-18",
+"https://gracklehq.com/rd/385992": "2026-12-18",
+"https://gracklehq.com/rd/385993": "2026-12-18",
+"https://gracklehq.com/rd/385994": "2026-12-18",
+"https://gracklehq.com/rd/385995": "2026-12-18"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -9250,6 +9267,7 @@
 "8477972": "2026-12-14",
 "8480127": "2026-12-15",
 "8484471": "2026-12-17",
+"8486312": "2026-12-18",
 "8488312": "2026-12-17",
 "8488316": "2026-12-17",
 "8490581": "2026-12-16",
@@ -32533,16 +32551,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 7,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797554772,
-"GrackleHQ": 1797556575,
-"Remote OK": 1797554907
+"DevQuest": 1797558358,
+"GrackleHQ": 1797558442,
+"Remote OK": 1797558490
 },
 "pending": [],
 "last_digest": 1797545065
