@@ -1106,6 +1106,7 @@
 "av-ea-216928": "2026-12-17",
 "av-ea-216929": "2026-12-08",
 "av-ea-216930": "2026-12-11",
+"av-ea-216931": "2026-12-18",
 "av-ea-216932": "2026-12-15",
 "av-ea-216933": "2026-12-16",
 "av-ea-216934": "2026-12-16",
@@ -1777,6 +1778,7 @@
 "gh-crystaldynamics-4763350005": "2026-12-14",
 "gh-crystaldynamics-4764428005": "2026-12-14",
 "gh-crystaldynamics-4765932005": "2026-12-18",
+"gh-crystaldynamics-4765933005": "2026-12-18",
 "gh-daybreakgames-6817427002": "2026-12-11",
 "gh-daybreakgames-6842912002": "2026-12-11",
 "gh-daybreakgames-8930450002": "2026-12-11",
@@ -2827,6 +2829,7 @@
 "gh-roblox-8354724": "2026-12-11",
 "gh-roblox-8356378": "2026-12-03",
 "gh-roblox-8356764": "2026-12-11",
+"gh-roblox-8356968": "2026-12-18",
 "gh-roblox-8359456": "2026-12-11",
 "gh-roblox-8359458": "2026-12-11",
 "gh-roblox-8359634": "2026-12-11",
@@ -5193,8 +5196,13 @@
 "ph-activision-R028403": "2026-12-11",
 "ph-activision-R028404": "2026-12-18",
 "ph-activision-R028406": "2026-12-18",
+"ph-activision-R028419": "2026-12-18",
+"ph-activision-R028420": "2026-12-18",
+"ph-activision-R028421": "2026-12-18",
 "ph-activision-R028422": "2026-12-18",
 "ph-activision-R028423": "2026-12-18",
+"ph-activision-R028424": "2026-12-18",
+"ph-activision-R028425": "2026-12-18",
 "ph-activision-R028439": "2026-12-11",
 "ph-activision-R028443": "2026-12-17",
 "ph-activision-R028444": "2026-12-07",
@@ -5659,6 +5667,9 @@
 "sr-CDPROJEKTRED-744000167909999": "2026-12-18",
 "sr-CDPROJEKTRED-744000167911339": "2026-12-18",
 "sr-CDPROJEKTRED-744000167911499": "2026-12-18",
+"sr-CDPROJEKTRED-744000167965849": "2026-12-18",
+"sr-CDPROJEKTRED-744000167966419": "2026-12-18",
+"sr-CDPROJEKTRED-744000167966787": "2026-12-18",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -6114,6 +6125,8 @@
 "sr-Ubisoft2-744000167950420": "2026-12-18",
 "sr-Ubisoft2-744000167957122": "2026-12-18",
 "sr-Ubisoft2-744000167958318": "2026-12-18",
+"sr-Ubisoft2-744000167966654": "2026-12-18",
+"sr-Ubisoft2-744000167966707": "2026-12-18",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -11965,10 +11978,34 @@
 "PocketGamer.biz Jobs",
 "2026-12-03"
 ],
+"beenox|beenoxstaget2027programmationenjouabilit": [
+"DevQuest",
+"2026-12-18",
+[
+"montreal",
+"quebec"
+]
+],
 "beenox|beenoxstaget2027stagiaireartisteui": [
 "DevQuest",
 "2026-12-18",
 [
+"quebec"
+]
+],
+"beenox|beenoxstaget2027stagiaireeneffetsspciaux": [
+"DevQuest",
+"2026-12-18",
+[
+"montreal",
+"quebec"
+]
+],
+"beenox|beenoxstaget2027stagiaireprogrammationdemoteur": [
+"DevQuest",
+"2026-12-18",
+[
+"montreal",
 "quebec"
 ]
 ],
@@ -11979,6 +12016,13 @@
 "beenox|directeurtriceassocieentechnologieassociatedirectoroftechnologybeenox": [
 "DevQuest",
 "2026-12-03"
+],
+"beenox|stagebeenoxt2027stagiaireenproductionbeenox": [
+"DevQuest",
+"2026-12-18",
+[
+"quebec"
+]
 ],
 "beenox|stagebeenoxt2027stagiaireenprogrammationui": [
 "DevQuest",
@@ -13431,6 +13475,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"crystaldynamics|developmentqaii": [
+"DevQuest",
+"2026-12-18",
+[
+"flexible"
+]
+],
 "crystaldynamics|externalartinterncharactersspring2027": [
 "DevQuest",
 "2026-12-03"
@@ -14650,6 +14701,16 @@
 "malaysia",
 "persekutuan",
 "wilayah"
+]
+],
+"electronicartshq|commerciallegalinternjdlevelsummer2027": [
+"DevQuest",
+"2026-12-18",
+[
+"angeles",
+"del",
+"los",
+"rey"
 ]
 ],
 "electronicartshq|communitycareprogrammemanager": [
@@ -33010,10 +33071,46 @@
 }
 },
 "last_run": {
-"DevQuest": 1797630369,
-"GrackleHQ": 1797631311,
-"Remote OK": 1797630497
+"DevQuest": 1797633957,
+"GrackleHQ": 1797634042,
+"Remote OK": 1797634209
 },
-"pending": [],
+"pending": [
+{
+"title": "Development QA II",
+"company": "Crystal Dynamics",
+"location": "Remote/Flexible - United States",
+"url": "https://devquest.gg/job/gh-crystaldynamics-4765933005",
+"why": "livello Mid (Unreal) - DevQuest"
+},
+{
+"title": "Beenox Stage Été 2027 - Stagiaire Programmation de Moteur",
+"company": "Beenox",
+"location": "Montreal, Quebec, Canada",
+"url": "https://devquest.gg/job/ph-activision-R028420",
+"why": "livello Mid (Stage) - DevQuest"
+},
+{
+"title": "Beenox Stage Été 2027 - Programmation en Jouabilité",
+"company": "Beenox",
+"location": "Montreal, Quebec, Canada",
+"url": "https://devquest.gg/job/ph-activision-R028424",
+"why": "livello Mid (Stage) - DevQuest"
+},
+{
+"title": "Stage Beenox Été 2027 - Stagiaire en production - Beenox",
+"company": "Beenox",
+"location": "Quebec, Canada",
+"url": "https://devquest.gg/job/ph-activision-R028419",
+"why": "livello Mid (Stage) - DevQuest"
+},
+{
+"title": "Beenox Stage Été 2027 - Stagiaire en effets spéciaux",
+"company": "Beenox",
+"location": "Montreal, Quebec, Canada",
+"url": "https://devquest.gg/job/ph-activision-R028421",
+"why": "livello Mid (Stage) - DevQuest"
+}
+],
 "last_digest": 1797633224
 }
