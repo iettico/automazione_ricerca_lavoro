@@ -9789,6 +9789,7 @@
 "8354724": "2026-12-11",
 "8356378": "2026-12-03",
 "8356764": "2026-12-11",
+"8356968": "2026-12-18",
 "8359456": "2026-12-11",
 "8359458": "2026-12-15",
 "8359634": "2026-12-11",
@@ -32978,17 +32979,13 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 7,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
+"failures": 8,
+"alerted": true
 }
 },
 "last_run": {
 "DevQuest": 1797630369,
-"GrackleHQ": 1797629485,
+"GrackleHQ": 1797631311,
 "Remote OK": 1797630497
 },
 "pending": [],
