@@ -416,6 +416,7 @@
 "ashby-biggergames-107a1702-01e9-405e-9e32-fdd62c87d891": "2026-12-11",
 "ashby-biggergames-14511bd4-b8eb-4a5d-9b88-44fa9a48ada8": "2026-12-11",
 "ashby-biggergames-149228bb-acd5-4c92-9b70-6cb4a512a885": "2026-12-11",
+"ashby-biggergames-154d3be4-bcc2-4597-8cf1-7b13ca723b6c": "2026-12-18",
 "ashby-biggergames-28bcafc9-3e56-4c8e-8e5d-cc41b99a15f8": "2026-12-11",
 "ashby-biggergames-35ff5531-e10f-45ea-8ace-04638a82c396": "2026-12-11",
 "ashby-biggergames-3cf01539-89b6-4f80-9d38-561a20905df5": "2026-12-11",
@@ -620,6 +621,7 @@
 "ashby-voodoo-17cbfe3e-1352-46ac-b652-8dce21004835": "2026-12-11",
 "ashby-voodoo-197911ba-aee0-438d-99a8-59069de723db": "2026-12-11",
 "ashby-voodoo-1b292034-5b5e-40f2-a391-51ff000b79e4": "2026-12-11",
+"ashby-voodoo-1bd2b854-3f75-4df3-a951-487198d9b019": "2026-12-18",
 "ashby-voodoo-1d82a61f-0769-44f7-83c6-8d0b2db2b043": "2026-12-11",
 "ashby-voodoo-1de2e2bf-23ec-42b0-b2b9-ed7298d61c19": "2026-12-11",
 "ashby-voodoo-1ea39ce5-2c19-475d-b85c-c264acf73449": "2026-12-11",
@@ -667,6 +669,7 @@
 "ashby-voodoo-6de6e16a-c503-4e45-9e67-9990cd4ef39b": "2026-12-03",
 "ashby-voodoo-6e97f81e-241a-4058-bff4-de43f5b2d37a": "2026-12-11",
 "ashby-voodoo-71108a9f-ab96-4190-8d9d-e4e055ddd8c8": "2026-12-11",
+"ashby-voodoo-747259c6-ce96-45c4-9de7-95098f801e75": "2026-12-18",
 "ashby-voodoo-7625ece1-74be-433d-85b3-bb98562317a6": "2026-12-11",
 "ashby-voodoo-77321740-4d37-42ac-9065-4ff51b54cac8": "2026-12-11",
 "ashby-voodoo-795c93a6-efdb-4264-96eb-3ca170e0cd35": "2026-12-11",
@@ -4387,6 +4390,7 @@
 "lever-frontier-2ee3da02-52d6-4b44-ab71-f25c8fb1d27c": "2026-12-11",
 "lever-frontier-304a351a-a78b-4d9b-90a0-d449b95177a6": "2026-12-11",
 "lever-frontier-3f6f599f-07ad-4d02-bc23-cd09133f9f46": "2026-12-11",
+"lever-frontier-57efdda0-d3a4-40be-8a97-ea4874abbde1": "2026-12-18",
 "lever-frontier-66e05b94-ebac-4ead-8130-cdc35f31bccf": "2026-12-11",
 "lever-frontier-9e06ce3c-4423-490e-9c16-d51fb0d65708": "2026-12-11",
 "lever-frontier-bdca6583-dd9c-4e02-accd-257f1bb6ecf1": "2026-12-16",
@@ -5028,6 +5032,7 @@
 "ora-CX_1-791": "2026-12-11",
 "owlcat-202": "2026-12-11",
 "owlcat-251": "2026-12-03",
+"owlcat-274": "2026-12-18",
 "owlcat-294": "2026-12-11",
 "owlcat-295": "2026-12-11",
 "owlcat-296": "2026-12-11",
@@ -6605,6 +6610,7 @@
 "welevel-hr-generalist": "2026-12-11",
 "welevel-initiative-application": "2026-12-11",
 "welevel-llm-game-designer-m-f-d": "2026-12-11",
+"welevel-office-manager-2": "2026-12-18",
 "welevel-operations-manager-m-f-d": "2026-12-11",
 "welevel-senior-3d-artist-m-f-d": "2026-12-11",
 "welevel-senior-animator-m-f-d": "2026-12-11",
@@ -8796,6 +8802,7 @@
 "https://ingamejob.com/en/job/community-manager-72": "2026-12-15",
 "https://ingamejob.com/en/job/concept-artist-54": "2026-12-15",
 "https://ingamejob.com/en/job/cosmetics-concept-designer-fantasy-mmo": "2026-12-03",
+"https://ingamejob.com/en/job/creative-producer-38": "2026-12-18",
 "https://ingamejob.com/en/job/creative-producer-playable-ads-1": "2026-12-03",
 "https://ingamejob.com/en/job/creative-producerstrategist-ua-creatives-mobile-games": "2026-12-03",
 "https://ingamejob.com/en/job/crm-manager-2": "2026-12-15",
@@ -32700,12 +32707,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797601557,
-"GrackleHQ": 1797603397,
-"Remote OK": 1797601681
+"DevQuest": 1797605156,
+"GrackleHQ": 1797605242,
+"Remote OK": 1797605407
 },
 "pending": [],
 "last_digest": 1797578422
