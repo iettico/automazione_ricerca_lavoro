@@ -32798,34 +32798,15 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797615954,
-"GrackleHQ": 1797615094,
+"GrackleHQ": 1797616906,
 "Remote OK": 1797616079
 },
-"pending": [
-{
-"title": "Beenox Stage Été 2027 - Stagiaire artiste UI",
-"company": "Beenox",
-"location": "Quebec, Canada",
-"url": "https://devquest.gg/job/ph-activision-R028422",
-"why": "livello Mid (Stage) - DevQuest"
-},
-{
-"title": "Stage Beenox Été 2027 - Stagiaire en programmation UI",
-"company": "Beenox",
-"location": "Quebec, Canada",
-"url": "https://devquest.gg/job/ph-activision-R028423",
-"why": "livello Mid (Stage) - DevQuest"
-}
-],
-"last_digest": 1797613431
+"pending": [],
+"last_digest": 1797617164
 }
