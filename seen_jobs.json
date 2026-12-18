@@ -5318,6 +5318,7 @@
 "rec-tensquaregames-1924291": "2026-12-12",
 "rec-tensquaregames-2020020": "2026-12-12",
 "rip-ares-interactive-careers-f9430f9d-71d7-4260-9cfa-3364aff92825": "2026-12-11",
+"rip-kinetic-games-careers-29b4d12b-07c1-4962-a8c8-173dabe77e41": "2026-12-18",
 "rip-kinetic-games-careers-3b54788a-8fa0-4f27-b968-f13af1cd2391": "2026-12-11",
 "rip-kinetic-games-careers-3f442805-ad27-4ada-93de-894664a73f2f": "2026-12-11",
 "rip-kinetic-games-careers-59968ba1-0404-4b00-a525-1679f780df44": "2026-12-11",
@@ -32640,9 +32641,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797587160,
+"DevQuest": 1797590759,
 "GrackleHQ": 1797589908,
-"Remote OK": 1797587408
+"Remote OK": 1797590884
 },
 "pending": [],
 "last_digest": 1797578422
