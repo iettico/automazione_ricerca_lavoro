@@ -7390,6 +7390,8 @@
 "https://gamejobs.co/Concepteur-trice-d-exp%c3%a9rience-utilisateur-Rainbow-Six-Siege-at-Ubisoft-5240": "2026-12-15",
 "https://gamejobs.co/Concepteur-trice-de-niveau-technique-Technical-Level-Designer-at-People-Can-Fly-4201": "2026-12-04",
 "https://gamejobs.co/Concepteur-trice-de-voix-Far-Cry-at-Ubisoft": "2026-12-08",
+"https://gamejobs.co/Concepteur-trice-sonore-at-Ubisoft": "2026-12-18",
+"https://gamejobs.co/Concepteur-trice-sonore-at-Ubisoft-8663": "2026-12-18",
 "https://gamejobs.co/Concepteur-trice-sonore-en-chef-at-Ubisoft": "2026-12-18",
 "https://gamejobs.co/Consolideur-se-H-F-NB-Poste-bas%c3%a9-%c3%a0-Carentoir-Bretagne-at-Ubisoft-3113": "2026-12-03",
 "https://gamejobs.co/Consumer-Products-Creative-Developer-Contract-at-Riot-Games": "2026-12-18",
@@ -8208,6 +8210,8 @@
 "https://gamejobs.co/Software-Engineering-Manager-Commerce-Publishing-Platform-at-Riot-Games": "2026-12-16",
 "https://gamejobs.co/Software-QA-Tester-with-Basic-Programming-experience-at-Side-1248": "2026-12-04",
 "https://gamejobs.co/Solutions-Engineer-Embodied-AI-at-Niantic": "2026-12-09",
+"https://gamejobs.co/Sound-Designer-at-Ubisoft-4708": "2026-12-18",
+"https://gamejobs.co/Sound-Designer-at-Ubisoft-8670": "2026-12-18",
 "https://gamejobs.co/Sp%c3%a9cialiste-Fiabilit%c3%a9-outils-et-infrastructures-TGQF-at-Ubisoft-8028": "2026-12-08",
 "https://gamejobs.co/Sp%c3%a9cialiste-en-fiabilit%c3%a9-des-sites-et-en-s%c3%a9curit%c3%a9-at-Ubisoft-5374": "2026-12-09",
 "https://gamejobs.co/Sp%c3%a9cialiste-en-s%c3%a9curit%c3%a9-Fraude-num%c3%a9rique-at-Ubisoft-828": "2026-12-11",
@@ -9865,6 +9869,8 @@
 "8457757": "2026-12-16",
 "8469702": "2026-12-11",
 "8469704": "2026-12-18",
+"8469871": "2026-12-18",
+"8469873": "2026-12-18",
 "8469893": "2026-12-18",
 "8470079": "2026-12-16",
 "8473612": "2026-12-15",
@@ -29287,6 +29293,14 @@
 "Ubisoft (studio)",
 "2026-12-03"
 ],
+"ubisoft|concepteurtricesonore": [
+"GameJobs.co",
+"2026-12-18",
+[
+"montreal",
+"quebec"
+]
+],
 "ubisoft|conseillerreenacquisitiondetalentsetmobilitinterne": [
 "Ubisoft (studio)",
 "2026-12-03"
@@ -29888,6 +29902,14 @@
 "ubisoft|softwaretesterubisoftconnect": [
 "Ubisoft (studio)",
 "2026-12-03"
+],
+"ubisoft|sounddesigner": [
+"GameJobs.co",
+"2026-12-18",
+[
+"montreal",
+"quebec"
+]
 ],
 "ubisoft|spcialistedeproduitplateformesdedonnes": [
 "Ubisoft (studio)",
@@ -32993,5 +33015,5 @@
 "Remote OK": 1797630497
 },
 "pending": [],
-"last_digest": 1797629743
+"last_digest": 1797633224
 }
