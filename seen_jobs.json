@@ -8770,6 +8770,7 @@
 "https://ingamejob.com/en/job/senior-publishing-producer-puzzle": "2026-12-03",
 "https://ingamejob.com/en/job/senior-technical-animator-1": "2026-12-17",
 "https://ingamejob.com/en/job/senior-technical-artist-21": "2026-12-16",
+"https://ingamejob.com/en/job/senior-user-acquisition-manager-62": "2026-12-18",
 "https://ingamejob.com/en/job/seniormiddle-3d-modeler-unity": "2026-12-11",
 "https://ingamejob.com/en/job/smm-manager-24": "2026-12-11",
 "https://ingamejob.com/en/job/software-tester-ubisoft-connect": "2026-12-11",
@@ -32585,13 +32586,13 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797579971,
-"GrackleHQ": 1797580055,
+"GrackleHQ": 1797582699,
 "Remote OK": 1797580222
 },
 "pending": [],
