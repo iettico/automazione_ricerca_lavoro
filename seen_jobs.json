@@ -2901,6 +2901,8 @@
 "gh-roblox-8457757": "2026-12-16",
 "gh-roblox-8469702": "2026-12-11",
 "gh-roblox-8469704": "2026-12-18",
+"gh-roblox-8469871": "2026-12-18",
+"gh-roblox-8469873": "2026-12-18",
 "gh-roblox-8469893": "2026-12-18",
 "gh-roblox-8470079": "2026-12-16",
 "gh-roblox-8473612": "2026-12-15",
@@ -3369,6 +3371,7 @@
 "gh-sonyinteractiveentertainmentglobal-6288750004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-15",
 "gh-sonyinteractiveentertainmentglobal-6298256004": "2026-12-18",
+"gh-sonyinteractiveentertainmentglobal-6301877004": "2026-12-18",
 "gh-tactilegames-4319957101": "2026-12-11",
 "gh-tactilegames-5000613101": "2026-12-03",
 "gh-taketwo-7846770": "2026-12-18",
@@ -5010,6 +5013,7 @@
 "nekki-tech-art-spine": "2026-12-11",
 "nekki-technical-game-designer-4": "2026-12-11",
 "ob-obsidian-21Ud1IGKcj-general-application": "2026-12-11",
+"ob-obsidian-X6taER0xDK-it-director": "2026-12-18",
 "ob-obsidian-xOGDWFZmyi-senior-gameplay-engineer-contract-to-fte": "2026-12-11",
 "ora-CX_1-1232": "2026-12-11",
 "ora-CX_1-1302": "2026-12-11",
@@ -7926,6 +7930,7 @@
 "https://gamejobs.co/Senior-Artist-at-Sega": "2026-12-13",
 "https://gamejobs.co/Senior-Associate-Assistant-Manager-Product-Management-at-Garena-5422": "2026-12-07",
 "https://gamejobs.co/Senior-Associate-General-Marketing-PH-Based-at-Garena": "2026-12-18",
+"https://gamejobs.co/Senior-Atlassian-Engineer-at-Blizzard-Entertainment": "2026-12-18",
 "https://gamejobs.co/Senior-Audio-Designer-at-Highdive": "2026-12-09",
 "https://gamejobs.co/Senior-Automation-Engineer-Device-Farms-at-Supercell": "2026-12-07",
 "https://gamejobs.co/Senior-Back-End-Engineer-NET-at-Innovecs-Games": "2026-12-03",
@@ -33101,14 +33106,14 @@
 "alerted": true
 },
 "SGDA Svizzera": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797633957,
+"DevQuest": 1797637571,
 "GrackleHQ": 1797636707,
-"Remote OK": 1797634209
+"Remote OK": 1797637702
 },
 "pending": [],
 "last_digest": 1797636822
