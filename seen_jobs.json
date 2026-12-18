@@ -7197,6 +7197,8 @@
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord": "2026-12-11",
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord-6556": "2026-12-15",
 "https://gamejobs.co/ASTRA9-Studio-%eb%9d%bc%ec%9d%b4%ed%94%84-%ec%8b%9c%eb%ae%ac%eb%a0%88%ec%9d%b4%ec%85%98-%ec%8b%a0%ec%9e%91-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ed%84%b0-at-Neowiz": "2026-12-15",
+"https://gamejobs.co/Accessibility-Program-Lead-F2P-Mobile-Live-Ops-Events-at-Scopely": "2026-12-18",
+"https://gamejobs.co/Accessibility-Program-Lead-F2P-Mobile-Live-Ops-Events-at-Scopely-5446": "2026-12-18",
 "https://gamejobs.co/Account-Executive-Accounts-Free-Animal-at-Keywords-Studios": "2026-12-17",
 "https://gamejobs.co/Account-Executive-Tebex-US-West-Coast-at-Overwolf": "2026-12-16",
 "https://gamejobs.co/Account-Executive-at-Aristocrat-1377": "2026-12-08",
@@ -7299,6 +7301,7 @@
 "https://gamejobs.co/Character-Art-Lead-at-Gardens": "2026-12-14",
 "https://gamejobs.co/Character-Artist-2027-Summer-Internship-at-Obsidian-Entertainment": "2026-12-08",
 "https://gamejobs.co/Character-Artist-Freelance-at-Keywords-Studios": "2026-12-16",
+"https://gamejobs.co/Character-Artist-at-Frontier-6818": "2026-12-18",
 "https://gamejobs.co/Character-Artist-at-Side": "2026-12-18",
 "https://gamejobs.co/Character-Concept-Artist-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Character-Concept-Artist-Unannounced-Game-at-Supercell": "2026-12-09",
@@ -7705,6 +7708,7 @@
 "https://gamejobs.co/Principal-Machine-Learning-Engineer-Reliability-at-Roblox-5381": "2026-12-10",
 "https://gamejobs.co/Principal-Producer-Live-Operations-Economy-6-Month-contract-Electric-Square-at-Keywords-Studios": "2026-12-11",
 "https://gamejobs.co/Principal-Product-Advocate-at-Roblox": "2026-12-15",
+"https://gamejobs.co/Principal-Product-Manager-Game-Monetization-at-Roblox": "2026-12-18",
 "https://gamejobs.co/Principal-Rendering-Engineer-6-Month-Freelance-FTC-Contract-Electric-Square-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Principal-Rendering-Technical-Artist-Optimization-Unpublished-R-D-Product-at-Riot-Games": "2026-12-09",
 "https://gamejobs.co/Principal-Software-Engineer-Around-Game-League-of-Legends-at-Riot-Games": "2026-12-17",
@@ -7996,6 +8000,7 @@
 "https://gamejobs.co/Senior-Product-Security-Engineer-at-Unity-3568": "2026-12-17",
 "https://gamejobs.co/Senior-Product-Specialist-Performance-Marketing-at-Dream-Games": "2026-12-09",
 "https://gamejobs.co/Senior-Product-Support-Specialist-at-Roblox-1152": "2026-12-07",
+"https://gamejobs.co/Senior-Production-Coordinator-Motion-Capture-Writing-at-Rockstar": "2026-12-18",
 "https://gamejobs.co/Senior-Production-Manager-at-Side": "2026-12-03",
 "https://gamejobs.co/Senior-Program-Manager-at-Aristocrat-6302": "2026-12-04",
 "https://gamejobs.co/Senior-Project-Manager-Monetization-at-Ravenwake-Games": "2026-12-03",
@@ -9791,6 +9796,7 @@
 "8014479003": "2026-12-11",
 "8228632003": "2026-12-16",
 "8229627003": "2026-12-14",
+"8235603003": "2026-12-18",
 "8236740003": "2026-12-16"
 },
 "SGDA Svizzera": {},
@@ -10365,7 +10371,9 @@
 "744000167823685": "2026-12-18",
 "744000167825531": "2026-12-18",
 "744000167882248": "2026-12-18",
-"744000167931327": "2026-12-18"
+"744000167931327": "2026-12-18",
+"744000167944409": "2026-12-18",
+"744000167944459": "2026-12-18"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -15834,6 +15842,13 @@
 "frontierdevelopments|seniorsocialmediamanager12monthftcmaternitycover": [
 "DevQuest",
 "2026-12-03"
+],
+"frontier|characterartist": [
+"GameJobs.co",
+"2026-12-18",
+[
+"cambridge"
+]
 ],
 "fugogames|2dartist": [
 "DevQuest",
