@@ -2517,6 +2517,7 @@
 "gh-riotgames-8480127": "2026-12-15",
 "gh-riotgames-8484471": "2026-12-17",
 "gh-riotgames-8486312": "2026-12-18",
+"gh-riotgames-8486322": "2026-12-18",
 "gh-riotgames-8488312": "2026-12-18",
 "gh-riotgames-8488316": "2026-12-17",
 "gh-riotgames-8490581": "2026-12-16",
@@ -2524,6 +2525,7 @@
 "gh-riotgames-8490662": "2026-12-16",
 "gh-riotgames-8491331": "2026-12-17",
 "gh-riotgames-8496610": "2026-12-16",
+"gh-riotgames-8497170": "2026-12-18",
 "gh-riotgames-8498733": "2026-12-17",
 "gh-roblox-7309267": "2026-12-11",
 "gh-roblox-7332473": "2026-12-11",
@@ -32573,14 +32575,14 @@
 "alerted": true
 },
 "SGDA Svizzera": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797572753,
+"DevQuest": 1797576369,
 "GrackleHQ": 1797575502,
-"Remote OK": 1797572886
+"Remote OK": 1797576506
 },
 "pending": [],
 "last_digest": 1797545065
