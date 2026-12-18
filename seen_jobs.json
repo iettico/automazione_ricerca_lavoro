@@ -8749,7 +8749,19 @@
 "https://gracklehq.com/rd/386005": "2026-12-18",
 "https://gracklehq.com/rd/386006": "2026-12-18",
 "https://gracklehq.com/rd/386007": "2026-12-18",
-"https://gracklehq.com/rd/386008": "2026-12-18"
+"https://gracklehq.com/rd/386008": "2026-12-18",
+"https://gracklehq.com/rd/386009": "2026-12-18",
+"https://gracklehq.com/rd/386010": "2026-12-18",
+"https://gracklehq.com/rd/386011": "2026-12-18",
+"https://gracklehq.com/rd/386012": "2026-12-18",
+"https://gracklehq.com/rd/386013": "2026-12-18",
+"https://gracklehq.com/rd/386014": "2026-12-18",
+"https://gracklehq.com/rd/386015": "2026-12-18",
+"https://gracklehq.com/rd/386016": "2026-12-18",
+"https://gracklehq.com/rd/386017": "2026-12-18",
+"https://gracklehq.com/rd/386018": "2026-12-18",
+"https://gracklehq.com/rd/386019": "2026-12-18",
+"https://gracklehq.com/rd/386020": "2026-12-18"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -10281,7 +10293,8 @@
 "744000167723016": "2026-12-17",
 "744000167723939": "2026-12-17",
 "744000167823685": "2026-12-18",
-"744000167825531": "2026-12-18"
+"744000167825531": "2026-12-18",
+"744000167882248": "2026-12-18"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -32684,14 +32697,14 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 2,
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797597954,
-"GrackleHQ": 1797598904,
+"GrackleHQ": 1797600717,
 "Remote OK": 1797598086
 },
 "pending": [],
