@@ -1124,6 +1124,7 @@
 "av-ea-217014": "2026-12-17",
 "av-ea-217019": "2026-12-15",
 "av-ea-217028": "2026-12-17",
+"av-ea-217033": "2026-12-18",
 "az-amazon-10432891": "2026-12-11",
 "az-amazon-10525077": "2026-12-11",
 "az-amazon-10543738": "2026-12-11",
@@ -4404,6 +4405,7 @@
 "lever-frontier-3f6f599f-07ad-4d02-bc23-cd09133f9f46": "2026-12-11",
 "lever-frontier-57efdda0-d3a4-40be-8a97-ea4874abbde1": "2026-12-18",
 "lever-frontier-66e05b94-ebac-4ead-8130-cdc35f31bccf": "2026-12-11",
+"lever-frontier-80a24c6d-7728-4924-a5f9-e38a024bfb2b": "2026-12-18",
 "lever-frontier-9e06ce3c-4423-490e-9c16-d51fb0d65708": "2026-12-11",
 "lever-frontier-bdca6583-dd9c-4e02-accd-257f1bb6ecf1": "2026-12-16",
 "lever-frontier-d7443150-d053-4ba4-b6bf-68db2a4abc4f": "2026-12-11",
@@ -5602,6 +5604,16 @@
 "sr-CDPROJEKTRED-744000167829880": "2026-12-18",
 "sr-CDPROJEKTRED-744000167830167": "2026-12-18",
 "sr-CDPROJEKTRED-744000167855299": "2026-12-18",
+"sr-CDPROJEKTRED-744000167904010": "2026-12-18",
+"sr-CDPROJEKTRED-744000167906154": "2026-12-18",
+"sr-CDPROJEKTRED-744000167908789": "2026-12-18",
+"sr-CDPROJEKTRED-744000167909059": "2026-12-18",
+"sr-CDPROJEKTRED-744000167909419": "2026-12-18",
+"sr-CDPROJEKTRED-744000167909649": "2026-12-18",
+"sr-CDPROJEKTRED-744000167909723": "2026-12-18",
+"sr-CDPROJEKTRED-744000167909999": "2026-12-18",
+"sr-CDPROJEKTRED-744000167911339": "2026-12-18",
+"sr-CDPROJEKTRED-744000167911499": "2026-12-18",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -15742,6 +15754,13 @@
 "frontierdevelopments|cateringmanager": [
 "DevQuest",
 "2026-12-03"
+],
+"frontierdevelopments|characterartist": [
+"DevQuest",
+"2026-12-18",
+[
+"cambridge"
+]
 ],
 "frontierdevelopments|communitymanagementlead": [
 "DevQuest",
@@ -32736,10 +32755,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1797605156,
+"DevQuest": 1797608752,
 "GrackleHQ": 1797607896,
-"Remote OK": 1797605407
+"Remote OK": 1797608884
 },
 "pending": [],
-"last_digest": 1797578422
+"last_digest": 1797608965
 }
