@@ -1472,7 +1472,7 @@
 "garena-J02112091": "2026-12-03",
 "garena-J02113892": "2026-12-11",
 "garena-J02120537": "2026-12-03",
-"garena-J02120619": "2026-12-09",
+"garena-J02120619": "2026-12-18",
 "garena-J02129450": "2026-12-11",
 "garena-J02129976": "2026-12-11",
 "garena-J02131351": "2026-12-11",
@@ -1539,6 +1539,7 @@
 "garena-J02222250": "2026-12-11",
 "garena-J02222286": "2026-12-11",
 "garena-J02223644": "2026-12-16",
+"garena-J02224652": "2026-12-18",
 "ggg-customer-support": "2026-12-11",
 "ggg-vfx-artist-games": "2026-12-11",
 "ggg-web-programmer": "2026-12-11",
@@ -2521,6 +2522,7 @@
 "gh-riotgames-8469680": "2026-12-18",
 "gh-riotgames-8471175": "2026-12-15",
 "gh-riotgames-8471352": "2026-12-11",
+"gh-riotgames-8472692": "2026-12-18",
 "gh-riotgames-8477821": "2026-12-14",
 "gh-riotgames-8477899": "2026-12-16",
 "gh-riotgames-8477901": "2026-12-16",
@@ -3353,6 +3355,7 @@
 "gh-taketwo-8448099": "2026-12-12",
 "gh-taketwo-8457288": "2026-12-15",
 "gh-taketwo-8457669": "2026-12-16",
+"gh-taketwo-8473369": "2026-12-18",
 "gh-taketwo-8474040": "2026-12-16",
 "gh-taketwo-8486169": "2026-12-16",
 "gh-tangogameworks-7760931002": "2026-12-11",
@@ -5570,6 +5573,7 @@
 "sr-CDPROJEKTRED-744000167829386": "2026-12-18",
 "sr-CDPROJEKTRED-744000167829880": "2026-12-18",
 "sr-CDPROJEKTRED-744000167830167": "2026-12-18",
+"sr-CDPROJEKTRED-744000167855299": "2026-12-18",
 "sr-DONTNOD-743999960623744": "2026-12-11",
 "sr-DONTNOD-744000056999405": "2026-12-11",
 "sr-DONTNOD-744000056999494": "2026-12-11",
@@ -8712,7 +8716,20 @@
 "https://gracklehq.com/rd/385992": "2026-12-18",
 "https://gracklehq.com/rd/385993": "2026-12-18",
 "https://gracklehq.com/rd/385994": "2026-12-18",
-"https://gracklehq.com/rd/385995": "2026-12-18"
+"https://gracklehq.com/rd/385995": "2026-12-18",
+"https://gracklehq.com/rd/385996": "2026-12-18",
+"https://gracklehq.com/rd/385997": "2026-12-18",
+"https://gracklehq.com/rd/385998": "2026-12-18",
+"https://gracklehq.com/rd/385999": "2026-12-18",
+"https://gracklehq.com/rd/386000": "2026-12-18",
+"https://gracklehq.com/rd/386001": "2026-12-18",
+"https://gracklehq.com/rd/386002": "2026-12-18",
+"https://gracklehq.com/rd/386003": "2026-12-18",
+"https://gracklehq.com/rd/386004": "2026-12-18",
+"https://gracklehq.com/rd/386005": "2026-12-18",
+"https://gracklehq.com/rd/386006": "2026-12-18",
+"https://gracklehq.com/rd/386007": "2026-12-18",
+"https://gracklehq.com/rd/386008": "2026-12-18"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -32639,15 +32656,15 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 7,
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797590759,
-"GrackleHQ": 1797592572,
-"Remote OK": 1797590884
+"DevQuest": 1797594372,
+"GrackleHQ": 1797594444,
+"Remote OK": 1797594487
 },
 "pending": [],
 "last_digest": 1797578422
