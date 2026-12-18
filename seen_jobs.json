@@ -109,6 +109,7 @@
 "8227014003": "2026-12-11",
 "8227731003": "2026-12-15",
 "8231784003": "2026-12-12",
+"8232114003": "2026-12-18",
 "8234711003": "2026-12-17",
 "8236520003": "2026-12-18"
 },
@@ -9796,10 +9797,12 @@
 "8456855": "2026-12-15",
 "8457757": "2026-12-16",
 "8469702": "2026-12-11",
+"8469704": "2026-12-18",
 "8469893": "2026-12-18",
 "8470079": "2026-12-16",
 "8473612": "2026-12-15",
 "8474122": "2026-12-15",
+"8475761": "2026-12-18",
 "8486186": "2026-12-15",
 "8487851": "2026-12-15"
 },
@@ -10623,6 +10626,14 @@
 "2k|associatemanagercontentlocalization": [
 "2K (studio)",
 "2026-12-03"
+],
+"2k|associatemanagerintegratedmarketingnba2k": [
+"2K (studio)",
+"2026-12-18",
+[
+"california",
+"novato"
+]
 ],
 "2k|associatemarketingmanager": [
 "2K (studio)",
@@ -23936,9 +23947,25 @@
 "Roblox (studio)",
 "2026-12-03"
 ],
+"roblox|softwareengineerauthentication": [
+"Roblox (studio)",
+"2026-12-18",
+[
+"mateo",
+"san"
+]
+],
 "roblox|softwareengineercommunicationsafety": [
 "Roblox (studio)",
 "2026-12-03"
+],
+"roblox|softwareengineercreatorcontent": [
+"Roblox (studio)",
+"2026-12-18",
+[
+"mateo",
+"san"
+]
 ],
 "roblox|softwareengineercreatorservicescommunication": [
 "Roblox (studio)",
@@ -32849,15 +32876,19 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 3,
+"failures": 4,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797619561,
-"GrackleHQ": 1797619645,
+"GrackleHQ": 1797622319,
 "Remote OK": 1797619733
 },
 "pending": [],
-"last_digest": 1797617164
+"last_digest": 1797622562
 }
