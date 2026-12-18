@@ -729,6 +729,7 @@
 "ashby-voodoo-ee013fb9-3719-430a-b07a-78a25b500370": "2026-12-11",
 "ashby-voodoo-ee2589f2-d47a-45d8-86f2-98d5456d25f2": "2026-12-03",
 "ashby-voodoo-efa492d2-1133-4fbf-b8b7-dc2dc4df0cad": "2026-12-11",
+"ashby-voodoo-f4f03ec8-16d0-44e5-8a28-e07e08e38ce4": "2026-12-18",
 "ashby-voodoo-f548d510-51b8-4629-8ef2-c126614f0432": "2026-12-11",
 "ashby-voodoo-f6e9eea1-a995-41f1-9271-733fe77de7e5": "2026-12-11",
 "ashby-voodoo-f8231db6-ec7c-47ad-86ae-7ba48b01f94e": "2026-12-11",
@@ -1462,10 +1463,13 @@
 "ef-netflix-790320072049": "2026-12-15",
 "ef-netflix-790320171050": "2026-12-17",
 "ef-netflix-790320171313": "2026-12-17",
+"ef-netflix-790320197220": "2026-12-18",
+"ef-netflix-790320197406": "2026-12-18",
 "eidos-2388": "2026-12-03",
 "eidos-2404": "2026-12-11",
 "flix-animation-director-kuala-lumpur": "2026-12-11",
 "flix-art-director-kuala-lumpur": "2026-12-11",
+"flix-associate-producer": "2026-12-18",
 "flix-design-director-kuala-lumpur": "2026-12-11",
 "flix-lead-gameplay-designer": "2026-12-11",
 "flix-lead-producer-2": "2026-12-11",
@@ -2654,6 +2658,7 @@
 "gh-roblox-8099958": "2026-12-11",
 "gh-roblox-8104808": "2026-12-11",
 "gh-roblox-8107206": "2026-12-11",
+"gh-roblox-8115877": "2026-12-18",
 "gh-roblox-8120054": "2026-12-11",
 "gh-roblox-8121877": "2026-12-03",
 "gh-roblox-8127033": "2026-12-11",
@@ -2895,6 +2900,7 @@
 "gh-rockstargames-8014479003": "2026-12-11",
 "gh-rockstargames-8228632003": "2026-12-16",
 "gh-rockstargames-8229627003": "2026-12-14",
+"gh-rockstargames-8235603003": "2026-12-18",
 "gh-rockstargames-8236740003": "2026-12-16",
 "gh-rushdownstudios-4093292009": "2026-12-11",
 "gh-rushdownstudios-4457371009": "2026-12-03",
@@ -6074,6 +6080,8 @@
 "sr-Ubisoft2-744000167825531": "2026-12-18",
 "sr-Ubisoft2-744000167882248": "2026-12-18",
 "sr-Ubisoft2-744000167931327": "2026-12-18",
+"sr-Ubisoft2-744000167944409": "2026-12-18",
+"sr-Ubisoft2-744000167944459": "2026-12-18",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-11",
@@ -6737,6 +6745,7 @@
 "wk-high-voltage-software-9FE430036F": "2026-12-03",
 "wk-high-voltage-software-AB8A1048FA": "2026-12-11",
 "wk-high-voltage-software-EEA0FCB69E": "2026-12-03",
+"wk-homa-games-1B192F4FDA": "2026-12-18",
 "wk-homa-games-1FB4EAD7A6": "2026-12-11",
 "wk-homa-games-25E684DA8E": "2026-12-03",
 "wk-homa-games-26F5B5EA13": "2026-12-11",
@@ -6751,6 +6760,7 @@
 "wk-homa-games-8FDD4C25D9": "2026-12-11",
 "wk-homa-games-AA9BC37C4A": "2026-12-03",
 "wk-homa-games-C1D310D8DB": "2026-12-11",
+"wk-homa-games-CFF2AAB9F0": "2026-12-18",
 "wk-hutch-8ED1F48160": "2026-12-11",
 "wk-hutch-E97EF72F56": "2026-12-11",
 "wk-jagex-limited-022EB6F24F": "2026-12-03",
@@ -9780,6 +9790,7 @@
 "8456855": "2026-12-15",
 "8457757": "2026-12-16",
 "8469702": "2026-12-11",
+"8469893": "2026-12-18",
 "8470079": "2026-12-16",
 "8473612": "2026-12-15",
 "8474122": "2026-12-15",
@@ -15640,6 +15651,14 @@
 "flixinteractive|artdirectorkualalumpur": [
 "DevQuest",
 "2026-12-03"
+],
+"flixinteractive|associateproducer": [
+"DevQuest",
+"2026-12-18",
+[
+"midlands",
+"west"
+]
 ],
 "flixinteractive|designdirectorkualalumpur": [
 "DevQuest",
@@ -32822,14 +32841,14 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 2,
+"failures": 3,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797615954,
-"GrackleHQ": 1797616906,
-"Remote OK": 1797616079
+"DevQuest": 1797619561,
+"GrackleHQ": 1797619645,
+"Remote OK": 1797619733
 },
 "pending": [],
 "last_digest": 1797617164
