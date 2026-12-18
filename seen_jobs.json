@@ -8938,7 +8938,35 @@
 "https://gracklehq.com/rd/386017": "2026-12-18",
 "https://gracklehq.com/rd/386018": "2026-12-18",
 "https://gracklehq.com/rd/386019": "2026-12-18",
-"https://gracklehq.com/rd/386020": "2026-12-18"
+"https://gracklehq.com/rd/386020": "2026-12-18",
+"https://gracklehq.com/rd/386021": "2026-12-18",
+"https://gracklehq.com/rd/386022": "2026-12-18",
+"https://gracklehq.com/rd/386023": "2026-12-18",
+"https://gracklehq.com/rd/386024": "2026-12-18",
+"https://gracklehq.com/rd/386025": "2026-12-18",
+"https://gracklehq.com/rd/386026": "2026-12-18",
+"https://gracklehq.com/rd/386027": "2026-12-18",
+"https://gracklehq.com/rd/386028": "2026-12-18",
+"https://gracklehq.com/rd/386029": "2026-12-18",
+"https://gracklehq.com/rd/386030": "2026-12-18",
+"https://gracklehq.com/rd/386031": "2026-12-18",
+"https://gracklehq.com/rd/386032": "2026-12-18",
+"https://gracklehq.com/rd/386033": "2026-12-18",
+"https://gracklehq.com/rd/386034": "2026-12-18",
+"https://gracklehq.com/rd/386035": "2026-12-18",
+"https://gracklehq.com/rd/386036": "2026-12-18",
+"https://gracklehq.com/rd/386037": "2026-12-18",
+"https://gracklehq.com/rd/386038": "2026-12-18",
+"https://gracklehq.com/rd/386039": "2026-12-18",
+"https://gracklehq.com/rd/386040": "2026-12-18",
+"https://gracklehq.com/rd/386041": "2026-12-18",
+"https://gracklehq.com/rd/386042": "2026-12-18",
+"https://gracklehq.com/rd/386043": "2026-12-18",
+"https://gracklehq.com/rd/386044": "2026-12-18",
+"https://gracklehq.com/rd/386045": "2026-12-18",
+"https://gracklehq.com/rd/386046": "2026-12-18",
+"https://gracklehq.com/rd/386047": "2026-12-18",
+"https://gracklehq.com/rd/386048": "2026-12-18"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-11",
@@ -10675,6 +10703,13 @@
 "11bitstudios|seniorgameplayprogrammerunannouncedproject": [
 "DevQuest",
 "2026-12-03"
+],
+"2kgames|associatemanagerbrandmarketing2ksports": [
+"GrackleHQ",
+"2026-12-18",
+[
+"london"
+]
 ],
 "2kgames|juniorgamecaptureartist": [
 "GrackleHQ",
@@ -33065,56 +33100,16 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 8,
-"alerted": true
-},
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797633957,
-"GrackleHQ": 1797634042,
+"GrackleHQ": 1797636707,
 "Remote OK": 1797634209
 },
-"pending": [
-{
-"title": "Development QA II",
-"company": "Crystal Dynamics",
-"location": "Remote/Flexible - United States",
-"url": "https://devquest.gg/job/gh-crystaldynamics-4765933005",
-"why": "livello Mid (Unreal) - DevQuest"
-},
-{
-"title": "Beenox Stage Été 2027 - Stagiaire Programmation de Moteur",
-"company": "Beenox",
-"location": "Montreal, Quebec, Canada",
-"url": "https://devquest.gg/job/ph-activision-R028420",
-"why": "livello Mid (Stage) - DevQuest"
-},
-{
-"title": "Beenox Stage Été 2027 - Programmation en Jouabilité",
-"company": "Beenox",
-"location": "Montreal, Quebec, Canada",
-"url": "https://devquest.gg/job/ph-activision-R028424",
-"why": "livello Mid (Stage) - DevQuest"
-},
-{
-"title": "Stage Beenox Été 2027 - Stagiaire en production - Beenox",
-"company": "Beenox",
-"location": "Quebec, Canada",
-"url": "https://devquest.gg/job/ph-activision-R028419",
-"why": "livello Mid (Stage) - DevQuest"
-},
-{
-"title": "Beenox Stage Été 2027 - Stagiaire en effets spéciaux",
-"company": "Beenox",
-"location": "Montreal, Quebec, Canada",
-"url": "https://devquest.gg/job/ph-activision-R028421",
-"why": "livello Mid (Stage) - DevQuest"
-}
-],
-"last_digest": 1797633224
+"pending": [],
+"last_digest": 1797636822
 }
