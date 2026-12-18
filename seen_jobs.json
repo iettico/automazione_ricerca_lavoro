@@ -7295,6 +7295,7 @@
 "https://gamejobs.co/Digital-Project-Manager-SEA-Pakistan-at-Gameloft": "2026-12-04",
 "https://gamejobs.co/Digital-Project-Manager-SEA-Pakistan-at-Gameloft-8763": "2026-12-07",
 "https://gamejobs.co/Digital-Project-Manager-at-Gameloft-9145": "2026-12-10",
+"https://gamejobs.co/Director-Americas-APAC-Accounts-Receivable-at-Aristocrat": "2026-12-18",
 "https://gamejobs.co/Director-Application-Owner-Product-Lifecycle-Management-at-Aristocrat-8764": "2026-12-10",
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Director-Business-Development-Canada-at-Aristocrat": "2026-12-17",
@@ -8002,6 +8003,7 @@
 "https://gamejobs.co/Sr-Data-Analyst-Data-Science-at-2K": "2026-12-15",
 "https://gamejobs.co/Sr-Data-Developer-at-Ubisoft-6861": "2026-12-03",
 "https://gamejobs.co/Sr-Data-Engineer-at-Unity": "2026-12-03",
+"https://gamejobs.co/Sr-Director-Source-to-Pay-at-Aristocrat": "2026-12-18",
 "https://gamejobs.co/Sr-Engineer-I-at-Aristocrat-4602": "2026-12-03",
 "https://gamejobs.co/Sr-Engineer-NTD-at-Nintendo": "2026-12-16",
 "https://gamejobs.co/Sr-Game-Designer-D-D-at-Hasbro-1071": "2026-12-03",
@@ -9591,6 +9593,7 @@
 "8440816": "2026-12-17",
 "8443420": "2026-12-04",
 "8443488": "2026-12-15",
+"8443993": "2026-12-18",
 "8444252": "2026-12-11",
 "8444254": "2026-12-11",
 "8445237": "2026-12-16",
@@ -23188,7 +23191,11 @@
 ],
 "roblox|qualityanalyst": [
 "Roblox (studio)",
-"2026-12-03"
+"2026-12-18",
+[
+"gurugram",
+"haryana"
+]
 ],
 "roblox|receptionist": [
 "Roblox (studio)",
@@ -32573,13 +32580,17 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797576369,
-"GrackleHQ": 1797575502,
+"GrackleHQ": 1797578177,
 "Remote OK": 1797576506
 },
 "pending": [],
-"last_digest": 1797545065
+"last_digest": 1797578422
 }
