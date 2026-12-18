@@ -2820,6 +2820,7 @@
 "gh-roblox-8440816": "2026-12-17",
 "gh-roblox-8443420": "2026-12-04",
 "gh-roblox-8443488": "2026-12-15",
+"gh-roblox-8443993": "2026-12-18",
 "gh-roblox-8444252": "2026-12-11",
 "gh-roblox-8444254": "2026-12-11",
 "gh-roblox-8445237": "2026-12-16",
@@ -4071,6 +4072,7 @@
 "jvite-capcomusa-o6MaBfwn": "2026-12-12",
 "jvite-capcomusa-oq6cBfw3": "2026-12-11",
 "jvite-probablymonsters-oaSlzfwG": "2026-12-11",
+"keka-lightfury-101027": "2026-12-18",
 "keka-lightfury-21860": "2026-12-11",
 "keka-lightfury-32908": "2026-12-11",
 "keka-lightfury-56609": "2026-12-11",
@@ -9854,6 +9856,7 @@
 "964aa0bf-fb8c-4a7e-b145-587b13f701f3": "2026-12-03",
 "9d949cee-bd53-4070-b1dd-ed41b571dbcc": "2026-12-11",
 "a91f0f17-3e71-4767-a448-94bd86dbb525": "2026-12-11",
+"afac0f22-9b86-4c60-8fe7-29f0e024126f": "2026-12-18",
 "b6b931a4-1fd8-4351-9381-e2c3e1c7cfee": "2026-12-11",
 "b9c005e5-63ae-4a68-94c6-db2ba6e08a9e": "2026-12-15",
 "bdc0c3c3-f381-48c7-bcb1-101cc21b1466": "2026-12-11",
@@ -32582,14 +32585,18 @@
 "alerted": true
 },
 "GrackleHQ": {
+"failures": 2,
+"alerted": false
+},
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797576369,
-"GrackleHQ": 1797578177,
-"Remote OK": 1797576506
+"DevQuest": 1797579971,
+"GrackleHQ": 1797580055,
+"Remote OK": 1797580222
 },
 "pending": [],
 "last_digest": 1797578422
