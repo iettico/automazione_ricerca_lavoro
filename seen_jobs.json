@@ -472,6 +472,7 @@
 "ashby-hyperhug-49668c23-bc49-4923-8fc2-c9d14cb8fb61": "2026-12-11",
 "ashby-hyperhug-5470c42c-1502-42aa-a3de-3ce213fb62d8": "2026-12-11",
 "ashby-hyperhug-8b40b18d-d98f-4927-8362-69aaf1c845ae": "2026-12-11",
+"ashby-hyperhug-8cd760fa-0612-42a7-923e-8f2c033b3ea0": "2026-12-18",
 "ashby-hyperhug-a5c0399d-d4c0-4532-b7a1-9e51c996a8d6": "2026-12-14",
 "ashby-hyperhug-b8956252-6d26-400e-971e-f1b68c7fa860": "2026-12-11",
 "ashby-hyperhug-bd5519f4-95f9-4c0b-90f2-b191e290b1af": "2026-12-11",
@@ -3093,6 +3094,7 @@
 "gh-scopely-5511246008": "2026-12-16",
 "gh-scopely-5511720008": "2026-12-15",
 "gh-scopely-5512428008": "2026-12-16",
+"gh-scopely-5513782008": "2026-12-18",
 "gh-singularitysix-8918115002": "2026-12-12",
 "gh-singularitysix-8918239002": "2026-12-12",
 "gh-singularitysix-8930493002": "2026-12-12",
@@ -6188,7 +6190,7 @@
 "tt-cigames-7918450": "2026-12-11",
 "tt-cinnamonsoftware-7824035": "2026-12-11",
 "tt-cinnamonsoftware-8645894": "2026-12-11",
-"tt-cinnamonsoftware-8794174": "2026-12-03",
+"tt-cinnamonsoftware-8794174": "2026-12-18",
 "tt-cinnamonsoftware-8831335": "2026-12-11",
 "tt-coffeestain-8614940": "2026-12-11",
 "tt-dashystudios-3382522": "2026-12-11",
@@ -6728,6 +6730,7 @@
 "wk-homa-games-1FB4EAD7A6": "2026-12-11",
 "wk-homa-games-25E684DA8E": "2026-12-03",
 "wk-homa-games-26F5B5EA13": "2026-12-11",
+"wk-homa-games-2EA17AF0CC": "2026-12-18",
 "wk-homa-games-2FBBFD7D2E": "2026-12-14",
 "wk-homa-games-4959AB03BD": "2026-12-11",
 "wk-homa-games-4C002B4690": "2026-12-11",
@@ -6759,6 +6762,7 @@
 "wk-lighthousegames-26DF4756B0": "2026-12-11",
 "wk-lighthousegames-2E8906E73E": "2026-12-11",
 "wk-lighthousegames-3C151DE079": "2026-12-11",
+"wk-lighthousegames-3EAFD034AA": "2026-12-18",
 "wk-lighthousegames-45148B2878": "2026-12-11",
 "wk-lighthousegames-4BED14CF76": "2026-12-11",
 "wk-lighthousegames-743584F2A2": "2026-12-11",
@@ -10349,7 +10353,8 @@
 "744000167723939": "2026-12-17",
 "744000167823685": "2026-12-18",
 "744000167825531": "2026-12-18",
-"744000167882248": "2026-12-18"
+"744000167882248": "2026-12-18",
+"744000167931327": "2026-12-18"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-11",
@@ -32758,16 +32763,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797608752,
-"GrackleHQ": 1797609709,
-"Remote OK": 1797608884
+"DevQuest": 1797612355,
+"GrackleHQ": 1797612436,
+"Remote OK": 1797612498
 },
 "pending": [],
 "last_digest": 1797608965
