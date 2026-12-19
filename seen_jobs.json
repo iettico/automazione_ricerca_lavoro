@@ -7690,6 +7690,7 @@
 "https://gamejobs.co/Lead-Character-Artist-at-Epic-Games-6710": "2026-12-10",
 "https://gamejobs.co/Lead-Character-Artist-at-Epic-Games-8165": "2026-12-10",
 "https://gamejobs.co/Lead-Combat-Designer-at-Crystal-Dynamics-2253": "2026-12-14",
+"https://gamejobs.co/Lead-Creative-Producer-Puzzle-at-Homa": "2026-12-19",
 "https://gamejobs.co/Lead-Data-Engineer-at-Lockwood-Publishing": "2026-12-14",
 "https://gamejobs.co/Lead-Environment-Artist-at-Bulkhead": "2026-12-03",
 "https://gamejobs.co/Lead-Experience-Designer-Immersive-Experiences-at-WETA-Gameshop": "2026-12-18",
@@ -33243,14 +33244,14 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797691386,
-"GrackleHQ": 1797692506,
-"Remote OK": 1797691510
+"DevQuest": 1797695156,
+"GrackleHQ": 1797695235,
+"Remote OK": 1797695404
 },
 "pending": [],
 "last_digest": 1797692741
