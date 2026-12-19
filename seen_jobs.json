@@ -33244,14 +33244,14 @@
 "alerted": true
 },
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797702370,
+"DevQuest": 1797705973,
 "GrackleHQ": 1797705114,
-"Remote OK": 1797702612
+"Remote OK": 1797706111
 },
 "pending": [],
 "last_digest": 1797692741
