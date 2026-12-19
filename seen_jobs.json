@@ -7541,8 +7541,10 @@
 "https://gamejobs.co/Field-Engineering-Supervisor-at-Aristocrat-7411": "2026-12-09",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-1736": "2026-12-17",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-4235": "2026-12-03",
+"https://gamejobs.co/Field-Service-Technician-at-Aristocrat-5345": "2026-12-19",
 "https://gamejobs.co/Field-Service-Technician-at-Aristocrat-7731": "2026-12-03",
 "https://gamejobs.co/FinOps-Cloud-Engineer-II-at-Take-Two-Interactive": "2026-12-17",
+"https://gamejobs.co/Finance-Business-Partner-Marketing-Product-at-Aristocrat": "2026-12-19",
 "https://gamejobs.co/Financial-Aid-COD-Specialist-at-Full-Sail-University": "2026-12-14",
 "https://gamejobs.co/Financial-Controller-Game-Development-at-CD-Projekt-2264": "2026-12-18",
 "https://gamejobs.co/Financial-Controller-Marketing-at-CD-Projekt-517": "2026-12-18",
@@ -7580,6 +7582,7 @@
 "https://gamejobs.co/Game-Translator-Spanish-Latin-America-Consultant-Japan-based-at-Nex": "2026-12-16",
 "https://gamejobs.co/Game-UI-UX-Designer-at-Virtuos": "2026-12-16",
 "https://gamejobs.co/GameOps-Intern-3-Month-Internship-at-Aristocrat": "2026-12-04",
+"https://gamejobs.co/GameOps-Manager-at-Aristocrat-3024": "2026-12-19",
 "https://gamejobs.co/Gameplay-AI-Programmer-at-Side-164": "2026-12-03",
 "https://gamejobs.co/Gameplay-Animator-at-Studio-Wildcard-2178": "2026-12-14",
 "https://gamejobs.co/Gameplay-Engineer-at-2K-1244": "2026-12-11",
@@ -8230,6 +8233,7 @@
 "https://gamejobs.co/Senior-World-Designer-at-Madfinger-Games": "2026-12-03",
 "https://gamejobs.co/Service-Operations-Engineer-at-Aristocrat-8150": "2026-12-10",
 "https://gamejobs.co/Service-Operations-Engineer-at-Aristocrat-9812": "2026-12-10",
+"https://gamejobs.co/Service-Support-Parts-Representative-at-Aristocrat-7354": "2026-12-19",
 "https://gamejobs.co/Shared-Tech-QA-Lead-at-CD-Projekt-3162": "2026-12-17",
 "https://gamejobs.co/Site-Reliability-Engineer-II-at-Sony-Playstation-3037": "2026-12-07",
 "https://gamejobs.co/Slot-Game-Designer-at-Stepico-Games": "2026-12-04",
@@ -8406,6 +8410,7 @@
 "https://gamejobs.co/Workday-Analyst-at-Aristocrat": "2026-12-15",
 "https://gamejobs.co/Workday-Systems-Analyst-at-Full-Sail-University": "2026-12-08",
 "https://gamejobs.co/Workplace-Experience-Coordinator-at-Roblox-2217": "2026-12-03",
+"https://gamejobs.co/Workplace-Facilities-Lead-at-Aristocrat": "2026-12-19",
 "https://gamejobs.co/Workplace-Manager-at-Ubisoft-8616": "2026-12-10",
 "https://gamejobs.co/World-Designer-Cultivation-Fantasy-at-Snail-Games": "2026-12-05",
 "https://gamejobs.co/Writer-native-English-at-Techland": "2026-12-17",
@@ -11808,8 +11813,9 @@
 ],
 "aristocrat|fieldservicetechnician": [
 "GameJobs.co",
-"2026-12-17",
+"2026-12-19",
 [
+"grant",
 "islip"
 ]
 ],
@@ -33222,9 +33228,9 @@
 },
 "last_run": {
 "DevQuest": 1797673557,
-"GrackleHQ": 1797673634,
+"GrackleHQ": 1797676293,
 "Remote OK": 1797673680
 },
 "pending": [],
-"last_digest": 1797647624
+"last_digest": 1797676422
 }
