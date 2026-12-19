@@ -9340,6 +9340,7 @@
 "https://remotegamejobs.com/jobs/gardens-gameplay-engineer-remote-job": "2026-12-19",
 "https://remotegamejobs.com/jobs/gardens-gameplay-tools-engineer-remote-job": "2026-12-19",
 "https://remotegamejobs.com/jobs/gardens-lead-backend-engineer-remote-job": "2026-12-19",
+"https://remotegamejobs.com/jobs/half-mermaid-productions-generalist-platforms-programmer-remote-job-20c424b5-c747-4d80-9e36-411391ac9356": "2026-12-19",
 "https://remotegamejobs.com/jobs/half-mermaid-productions-senior-gameplay-animator-remote-job-39f27cb0-cbb9-4ddc-b122-81e780b442c0": "2026-12-19",
 "https://remotegamejobs.com/jobs/hugecalf-studios-systems-designer-remote-job": "2026-12-19",
 "https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0": "2026-12-14",
@@ -17095,6 +17096,13 @@
 "gunghoonlineentertainment|3danimatorfulltime": [
 "DevQuest",
 "2026-12-03"
+],
+"halfmermaidproductions|generalistplatformsprogrammer": [
+"Remote Game Jobs",
+"2026-12-19",
+[
+"timezones"
+]
 ],
 "halfmermaidproductions|seniorgameplayanimator": [
 "Remote Game Jobs",
@@ -33144,6 +33152,14 @@
 "GrackleHQ": 1797643917,
 "Remote OK": 1797644876
 },
-"pending": [],
+"pending": [
+{
+"title": "Generalist / Platforms Programmer",
+"company": "Half Mermaid Productions",
+"location": "NA & EU Timezones",
+"url": "https://remotegamejobs.com/jobs/half-mermaid-productions-generalist-platforms-programmer-remote-job-20c424b5-c747-4d80-9e36-411391ac9356",
+"why": "keyword solo nella descrizione (Unreal) - Remote Game Jobs"
+}
+],
 "last_digest": 1797644155
 }
