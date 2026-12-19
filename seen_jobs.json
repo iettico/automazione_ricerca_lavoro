@@ -2339,7 +2339,7 @@
 "gh-pokemoncareers-8206843003": "2026-12-19",
 "gh-pokemoncareers-8207559003": "2026-12-19",
 "gh-pokemoncareers-8208547003": "2026-12-19",
-"gh-pokemoncareers-8208860003": "2026-12-11",
+"gh-pokemoncareers-8208860003": "2026-12-19",
 "gh-pokemoncareers-8210770003": "2026-12-19",
 "gh-pokemoncareers-8214343003": "2026-12-19",
 "gh-pokemoncareers-8219777003": "2026-12-03",
@@ -33244,15 +33244,15 @@
 "failures": 8,
 "alerted": true
 },
-"SGDA Svizzera": {
+"GrackleHQ": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797720355,
-"GrackleHQ": 1797721314,
-"Remote OK": 1797720470
+"DevQuest": 1797723959,
+"GrackleHQ": 1797724043,
+"Remote OK": 1797724207
 },
 "pending": [],
 "last_digest": 1797692741
