@@ -10000,6 +10000,7 @@
 "8469893": "2026-12-18",
 "8470079": "2026-12-16",
 "8473612": "2026-12-15",
+"8473879": "2026-12-20",
 "8474122": "2026-12-15",
 "8475761": "2026-12-18",
 "8486186": "2026-12-15",
@@ -23485,6 +23486,14 @@
 "Roblox (studio)",
 "2026-12-03"
 ],
+"roblox|generalmanagerindia": [
+"Roblox (studio)",
+"2026-12-20",
+[
+"gurugram",
+"haryana"
+]
+],
 "roblox|globaldeveloperengagementrepresentativeparttimecontractor": [
 "Roblox (studio)",
 "2026-12-03"
@@ -33251,5 +33260,5 @@
 "Remote OK": 1797727682
 },
 "pending": [],
-"last_digest": 1797692741
+"last_digest": 1797729516
 }
