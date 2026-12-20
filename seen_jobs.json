@@ -5160,6 +5160,7 @@
 "pg-playground-780": "2026-12-19",
 "ph-activision-R025769": "2026-12-19",
 "ph-activision-R026708": "2026-12-19",
+"ph-activision-R026757": "2026-12-20",
 "ph-activision-R026825": "2026-12-19",
 "ph-activision-R026827": "2026-12-03",
 "ph-activision-R026872": "2026-12-19",
@@ -10786,6 +10787,7 @@
 "https://www.workwithindies.com/careers/wooster-games-steam-launch-marketing-lead": "2026-12-19",
 "https://www.workwithindies.com/careers/yoyo-studios-head-of-ugc-creators": "2026-12-19",
 "https://www.workwithindies.com/careers/yoyo-studios-liveops-lead": "2026-12-19",
+"https://www.workwithindies.com/careers/zeitgeist-studio-2d-game-animator": "2026-12-20",
 "https://www.workwithindies.com/careers/zovian-games-freelance-ui-ux-designer-web": "2026-12-11",
 "https://www.workwithindies.com/careers/zovian-games-gaming-event-organizer": "2026-12-14"
 },
@@ -33299,9 +33301,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797785163,
+"DevQuest": 1797788757,
 "GrackleHQ": 1797787895,
-"Remote OK": 1797785288
+"Remote OK": 1797788891
 },
 "pending": [],
 "last_digest": 1797729516
