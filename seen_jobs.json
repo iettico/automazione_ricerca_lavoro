@@ -10729,6 +10729,7 @@
 "https://www.workwithindies.com/careers/jestr-community-manager": "2026-12-19",
 "https://www.workwithindies.com/careers/jestr-marketing-lead": "2026-12-19",
 "https://www.workwithindies.com/careers/jestr-product-designer": "2026-12-19",
+"https://www.workwithindies.com/careers/krashkurs-mid-sr-environment-3d-artist-low-poly": "2026-12-20",
 "https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist": "2026-12-19",
 "https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist": "2026-12-19",
 "https://www.workwithindies.com/careers/makrp-game-artist-concept-3d": "2026-12-03",
@@ -33294,10 +33295,6 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
