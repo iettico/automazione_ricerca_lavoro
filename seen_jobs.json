@@ -7294,6 +7294,7 @@
 "https://gamejobs.co/Activision-2027-Summer-Internships-Tech-Animation-at-Activision": "2026-12-10",
 "https://gamejobs.co/Activision-2027-Summer-Internships-UI-UX-Tech-Design-at-Activision": "2026-12-14",
 "https://gamejobs.co/Ad-Tech-Operations-Manager-at-Sony-Playstation": "2026-12-03",
+"https://gamejobs.co/Adjunct-Faculty-Information-Technology-at-Full-Sail-University": "2026-12-20",
 "https://gamejobs.co/Adjunct-Faculty-Sportscasting-at-Full-Sail-University-1699": "2026-12-18",
 "https://gamejobs.co/Adjunct-Faculty-User-Experience-at-Full-Sail-University-8953": "2026-12-16",
 "https://gamejobs.co/Administr%c3%a1tor-ka-cloudu-a-identit-at-Warhorse-Studios": "2026-12-14",
@@ -33290,10 +33291,6 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
