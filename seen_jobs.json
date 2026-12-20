@@ -33300,14 +33300,14 @@
 "alerted": true
 },
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797792361,
+"DevQuest": 1797795970,
 "GrackleHQ": 1797795091,
-"Remote OK": 1797792501
+"Remote OK": 1797796097
 },
 "pending": [],
 "last_digest": 1797729516
