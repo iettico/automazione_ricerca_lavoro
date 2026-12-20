@@ -6700,7 +6700,7 @@
 "wd-unity-JOBREQ-2616819": "2026-12-19",
 "wd-unity-JOBREQ-2616823": "2026-12-20",
 "wd-unity-JOBREQ-2616825": "2026-12-04",
-"wd-unity-JOBREQ-2616830": "2026-12-12",
+"wd-unity-JOBREQ-2616830": "2026-12-20",
 "wd-unity-JOBREQ-2616831": "2026-12-19",
 "wd-unity-JOBREQ-2616832": "2026-12-11",
 "wd-unity-JOBREQ-2616833": "2026-12-19",
@@ -33287,12 +33287,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797734759,
-"GrackleHQ": 1797735704,
-"Remote OK": 1797734889
+"DevQuest": 1797738375,
+"GrackleHQ": 1797738449,
+"Remote OK": 1797738499
 },
 "pending": [],
 "last_digest": 1797729516
