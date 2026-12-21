@@ -9462,7 +9462,8 @@
 "https://www.pocketgamer.biz/jobs/68251/art-lead-live-service-team-games/": "2026-12-19",
 "https://www.pocketgamer.biz/jobs/68252/content-creator/": "2026-12-19",
 "https://www.pocketgamer.biz/jobs/68253/global-marketing-sales-ai-run-team/": "2026-12-20",
-"https://www.pocketgamer.biz/jobs/68254/business-development-director-f-m-d/": "2026-12-21"
+"https://www.pocketgamer.biz/jobs/68254/business-development-director-f-m-d/": "2026-12-21",
+"https://www.pocketgamer.biz/jobs/68255/unreal-engine-developer/": "2026-12-21"
 },
 "Remedy (studio)": {
 "8527060002": "2026-12-19",
@@ -10703,7 +10704,8 @@
 "744000167958318": "2026-12-18",
 "744000167966654": "2026-12-18",
 "744000167966707": "2026-12-18",
-"744000168187609": "2026-12-21"
+"744000168187609": "2026-12-21",
+"744000168195169": "2026-12-21"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-19",
@@ -21363,6 +21365,11 @@
 "onlyplay|middlelegalcounsel": [
 "InGame Job",
 "2026-12-03"
+],
+"opentrainai|unrealenginedeveloper": [
+"PocketGamer.biz Jobs",
+"2026-12-21",
+[]
 ],
 "outfit7|admonetizationexpert": [
 "DevQuest",
@@ -33359,7 +33366,7 @@
 },
 "last_run": {
 "DevQuest": 1797846367,
-"GrackleHQ": 1797845494,
+"GrackleHQ": 1797847310,
 "Remote OK": 1797846496
 },
 "pending": [],
