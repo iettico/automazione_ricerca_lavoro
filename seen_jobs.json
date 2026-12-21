@@ -3390,6 +3390,7 @@
 "gh-sonyinteractiveentertainmentglobal-6288445004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6288750004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-15",
+"gh-sonyinteractiveentertainmentglobal-6291146004": "2026-12-21",
 "gh-sonyinteractiveentertainmentglobal-6291148004": "2026-12-21",
 "gh-sonyinteractiveentertainmentglobal-6298256004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6301877004": "2026-12-18",
@@ -5705,6 +5706,7 @@
 "sr-CDPROJEKTRED-744000167992309": "2026-12-19",
 "sr-CDPROJEKTRED-744000167992399": "2026-12-19",
 "sr-CDPROJEKTRED-744000167992499": "2026-12-19",
+"sr-CDPROJEKTRED-744000168236629": "2026-12-21",
 "sr-DONTNOD-743999960623744": "2026-12-19",
 "sr-DONTNOD-744000056999405": "2026-12-19",
 "sr-DONTNOD-744000056999494": "2026-12-19",
@@ -10740,7 +10742,9 @@
 "744000167966707": "2026-12-18",
 "744000168187609": "2026-12-21",
 "744000168195169": "2026-12-21",
-"744000168246179": "2026-12-21"
+"744000168246179": "2026-12-21",
+"744000168247530": "2026-12-21",
+"744000168248530": "2026-12-21"
 },
 "Wildlife Studios (studio)": {
 "8631628002": "2026-12-19",
@@ -33408,12 +33412,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797860762,
-"GrackleHQ": 1797861710,
-"Remote OK": 1797860886
+"DevQuest": 1797864378,
+"GrackleHQ": 1797864460,
+"Remote OK": 1797864519
 },
 "pending": [],
 "last_digest": 1797846564
