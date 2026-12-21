@@ -1146,6 +1146,7 @@
 "av-ea-217004": "2026-12-18",
 "av-ea-217006": "2026-12-21",
 "av-ea-217010": "2026-12-15",
+"av-ea-217013": "2026-12-21",
 "av-ea-217014": "2026-12-17",
 "av-ea-217019": "2026-12-15",
 "av-ea-217028": "2026-12-17",
@@ -3356,6 +3357,7 @@
 "gh-sonyinteractiveentertainmentglobal-6260713004": "2026-12-03",
 "gh-sonyinteractiveentertainmentglobal-6260715004": "2026-12-20",
 "gh-sonyinteractiveentertainmentglobal-6260717004": "2026-12-03",
+"gh-sonyinteractiveentertainmentglobal-6260720004": "2026-12-21",
 "gh-sonyinteractiveentertainmentglobal-6260722004": "2026-12-19",
 "gh-sonyinteractiveentertainmentglobal-6261573004": "2026-12-19",
 "gh-sonyinteractiveentertainmentglobal-6261577004": "2026-12-19",
@@ -7980,6 +7982,7 @@
 "https://gamejobs.co/QA-Analyst-at-East-Side-Games-5867": "2026-12-08",
 "https://gamejobs.co/QA-Analyst-at-MobilityWare-6053": "2026-12-09",
 "https://gamejobs.co/QA-Automation-Engineer-Oracle-ERP-at-Discord": "2026-12-15",
+"https://gamejobs.co/QA-Automation-Specialist-at-Overwolf": "2026-12-21",
 "https://gamejobs.co/QA-Engineer-Unpublished-R-D-Product-at-Riot-Games-149": "2026-12-09",
 "https://gamejobs.co/QA-Engineer-at-Aristocrat-3844": "2026-12-08",
 "https://gamejobs.co/QA-Engineer-at-Artifex-Mundi": "2026-12-09",
@@ -33506,16 +33509,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797878772,
+"DevQuest": 1797882359,
 "GrackleHQ": 1797881506,
-"Remote OK": 1797879041
+"Remote OK": 1797882483
 },
 "pending": [],
 "last_digest": 1797879116
