@@ -736,6 +736,7 @@
 "ashby-voodoo-d266b35c-ef05-4689-9389-f3c4b8aa0ae5": "2026-12-19",
 "ashby-voodoo-d284a256-2429-4c44-ab5d-a50642f4bfc6": "2026-12-14",
 "ashby-voodoo-d3d1a993-3a5b-41b1-95c0-9c4ea3642caa": "2026-12-19",
+"ashby-voodoo-d4d591ae-0ac4-411a-9948-0e808b004d25": "2026-12-21",
 "ashby-voodoo-d5b907af-9ea4-416d-b32d-22986ded58bd": "2026-12-19",
 "ashby-voodoo-d633533c-ac08-440e-a6b6-33351b3ad005": "2026-12-19",
 "ashby-voodoo-daea8965-39ba-44d2-90d8-f6412d4254bb": "2026-12-19",
@@ -2203,6 +2204,7 @@
 "gh-nex-5512292008": "2026-12-16",
 "gh-nex-5512294008": "2026-12-16",
 "gh-nex-5512298008": "2026-12-16",
+"gh-nex-5516725008": "2026-12-21",
 "gh-nintendo-4094467009": "2026-12-19",
 "gh-nintendo-4094751009": "2026-12-19",
 "gh-nintendo-4101334009": "2026-12-03",
@@ -6709,6 +6711,7 @@
 "wd-unity-JOBREQ-2616831": "2026-12-19",
 "wd-unity-JOBREQ-2616832": "2026-12-11",
 "wd-unity-JOBREQ-2616833": "2026-12-19",
+"wd-unity-JOBREQ-2616836": "2026-12-21",
 "wd-unity-JOBREQ-2616837": "2026-12-15",
 "wd-unity-JOBREQ-2616841": "2026-12-19",
 "wd-unity-JOBREQ-2616842": "2026-12-08",
@@ -6923,6 +6926,7 @@
 "wk-rebellion-7DA712F769": "2026-12-19",
 "wk-rebellion-7DDC80E0FE": "2026-12-19",
 "wk-rebellion-822C716BF5": "2026-12-03",
+"wk-rebellion-9BD018E8D0": "2026-12-21",
 "wk-rebellion-9EEFE17BC0": "2026-12-19",
 "wk-rebellion-DEDF1D420A": "2026-12-19",
 "wk-rebellion-E89E574AA2": "2026-12-19",
@@ -9457,7 +9461,8 @@
 "https://www.pocketgamer.biz/jobs/68250/associate-development-director/": "2026-12-19",
 "https://www.pocketgamer.biz/jobs/68251/art-lead-live-service-team-games/": "2026-12-19",
 "https://www.pocketgamer.biz/jobs/68252/content-creator/": "2026-12-19",
-"https://www.pocketgamer.biz/jobs/68253/global-marketing-sales-ai-run-team/": "2026-12-20"
+"https://www.pocketgamer.biz/jobs/68253/global-marketing-sales-ai-run-team/": "2026-12-20",
+"https://www.pocketgamer.biz/jobs/68254/business-development-director-f-m-d/": "2026-12-21"
 },
 "Remedy (studio)": {
 "8527060002": "2026-12-19",
@@ -10293,6 +10298,7 @@
 "5500836008": "2026-12-20",
 "5500865008": "2026-12-16",
 "5501436008": "2026-12-20",
+"5501988008": "2026-12-21",
 "5501990008": "2026-12-17",
 "5501992008": "2026-12-19",
 "5502044008": "2026-12-16",
@@ -25279,6 +25285,13 @@
 "Scopely (studio)",
 "2026-12-03"
 ],
+"scopely|softwareengineerbackendwwechampions": [
+"Scopely (studio)",
+"2026-12-21",
+[
+"bangalore"
+]
+],
 "scopely|softwareengineerdatainfrastructure": [
 "Scopely (studio)",
 "2026-12-03"
@@ -33345,10 +33358,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1797842753,
+"DevQuest": 1797846367,
 "GrackleHQ": 1797845494,
-"Remote OK": 1797842890
+"Remote OK": 1797846496
 },
 "pending": [],
-"last_digest": 1797729516
+"last_digest": 1797846564
 }
