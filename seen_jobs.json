@@ -3389,6 +3389,7 @@
 "gh-sonyinteractiveentertainmentglobal-6288445004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6288750004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-15",
+"gh-sonyinteractiveentertainmentglobal-6291148004": "2026-12-21",
 "gh-sonyinteractiveentertainmentglobal-6298256004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6301877004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6302101004": "2026-12-21",
@@ -5139,6 +5140,7 @@
 "personio-remotecontrol-2926463": "2026-12-16",
 "personio-remotecontrol-2933844": "2026-12-14",
 "personio-remotecontrol-2941761": "2026-12-17",
+"personio-traviangames-2776934": "2026-12-21",
 "pg-playground-747": "2026-12-11",
 "pg-playground-748": "2026-12-11",
 "pg-playground-749": "2026-12-11",
@@ -7605,6 +7607,7 @@
 "https://gamejobs.co/Full-Stack-Developer-PHP-Unity-gaming-experience-Game-of-Thrones-Slots-at-Zynga": "2026-12-09",
 "https://gamejobs.co/Full-Stack-Software-Developer-Application-Security-AppSec-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Game-Artist-at-Aristocrat-9884": "2026-12-04",
+"https://gamejobs.co/Game-Artist-at-Funday-Games": "2026-12-21",
 "https://gamejobs.co/Game-Designer-Assistant-Stage-6-mois-The-Crew-Motorfest-F-H-NB-at-Ubisoft": "2026-12-10",
 "https://gamejobs.co/Game-Designer-Contract-Temporary-D-D-Universes-Beyond-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/Game-Designer-at-Ubisoft-2647": "2026-12-10",
@@ -7779,6 +7782,7 @@
 "https://gamejobs.co/Legal-Counsel-Contracts-Distribution-Partnerships-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Legal-Officer-at-CrazyGames": "2026-12-18",
 "https://gamejobs.co/Level-Designer-Assassin-s-Creed-Franchise-at-Ubisoft": "2026-12-11",
+"https://gamejobs.co/Level-Designer-at-Sony-Playstation-8253": "2026-12-21",
 "https://gamejobs.co/Level-Designer-at-Ubisoft-2435": "2026-12-10",
 "https://gamejobs.co/Licensing-Manager-at-Bandai-Namco-2156": "2026-12-18",
 "https://gamejobs.co/Licensing-Specialist-at-Aristocrat-388": "2026-12-04",
@@ -7800,6 +7804,7 @@
 "https://gamejobs.co/Manager-EMEA-Demand-at-Mistplay": "2026-12-09",
 "https://gamejobs.co/Manager-Finance-at-Blizzard-Entertainment-8267": "2026-12-15",
 "https://gamejobs.co/Manager-ITSM-at-Take-Two-Interactive": "2026-12-07",
+"https://gamejobs.co/Manager-Infrastructure-Platform-Engineering-at-Team17": "2026-12-21",
 "https://gamejobs.co/Manager-Logistics-Data-Analytics-at-Hasbro": "2026-12-17",
 "https://gamejobs.co/Manager-Master-Data-and-Reporting-Governance-at-Activision": "2026-12-11",
 "https://gamejobs.co/Manager-Sr-Manager-Partnerships-Japan-at-Xsolla": "2026-12-04",
@@ -7880,6 +7885,7 @@
 "https://gamejobs.co/Principal-Producer-Live-Operations-Economy-6-Month-contract-Electric-Square-at-Keywords-Studios": "2026-12-11",
 "https://gamejobs.co/Principal-Product-Advocate-at-Roblox": "2026-12-15",
 "https://gamejobs.co/Principal-Product-Manager-Game-Monetization-at-Roblox": "2026-12-18",
+"https://gamejobs.co/Principal-Production-Systems-Operations-at-Story-Toys": "2026-12-21",
 "https://gamejobs.co/Principal-Rendering-Engineer-6-Month-Freelance-FTC-Contract-Electric-Square-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Principal-Rendering-Technical-Artist-Optimization-Unpublished-R-D-Product-at-Riot-Games": "2026-12-09",
 "https://gamejobs.co/Principal-Software-Engineer-Around-Game-League-of-Legends-at-Riot-Games": "2026-12-17",
@@ -8118,6 +8124,7 @@
 "https://gamejobs.co/Senior-Level-Designer-at-CD-Projekt-2562": "2026-12-11",
 "https://gamejobs.co/Senior-Level-Designer-at-CD-Projekt-9254": "2026-12-19",
 "https://gamejobs.co/Senior-Level-Designer-at-Crytek-3023": "2026-12-18",
+"https://gamejobs.co/Senior-Level-Designer-at-Sony-Playstation-6548": "2026-12-21",
 "https://gamejobs.co/Senior-Level-Designer-at-Sumo-Digital-9808": "2026-12-03",
 "https://gamejobs.co/Senior-Lighting-Artist-at-2K-8643": "2026-12-15",
 "https://gamejobs.co/Senior-Lighting-Artist-at-31st-Union-3099": "2026-12-15",
@@ -33401,9 +33408,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797857179,
+"DevQuest": 1797860762,
 "GrackleHQ": 1797859906,
-"Remote OK": 1797857314
+"Remote OK": 1797860886
 },
 "pending": [],
 "last_digest": 1797846564
