@@ -7615,6 +7615,7 @@
 "https://gamejobs.co/Financial-Controller-Marketing-at-CD-Projekt-517": "2026-12-18",
 "https://gamejobs.co/Financial-Reporting-Accountant-UK-France-at-Side": "2026-12-05",
 "https://gamejobs.co/Financial-specialist-at-Xsolla-1820": "2026-12-16",
+"https://gamejobs.co/Forward-Deployed-Engineer-at-Innovecs-Games": "2026-12-21",
 "https://gamejobs.co/Forward-Deployed-Marketer-Embodied-AI-at-Niantic": "2026-12-09",
 "https://gamejobs.co/Fraud-Risk-Operator-at-Aristocrat-8703": "2026-12-16",
 "https://gamejobs.co/Freelance-Audio-Description-Narrator-Czech-New-York-based-at-Keywords-Studios": "2026-12-21",
@@ -33533,13 +33534,13 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797885979,
-"GrackleHQ": 1797885114,
+"GrackleHQ": 1797887789,
 "Remote OK": 1797886121
 },
 "pending": [],
