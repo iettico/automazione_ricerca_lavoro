@@ -393,7 +393,8 @@
 "744000167992199": "2026-12-19",
 "744000167992309": "2026-12-19",
 "744000167992399": "2026-12-19",
-"744000167992499": "2026-12-19"
+"744000167992499": "2026-12-19",
+"744000168236629": "2026-12-21"
 },
 "DevQuest": {
 "ashby-Pocket Worlds-70b93eb4-0689-479a-bd3b-0b5902cd86e9": "2026-12-19",
@@ -9204,6 +9205,7 @@
 "https://ingamejob.com/en/job/creative-producerstrategist-ua-creatives-mobile-games": "2026-12-03",
 "https://ingamejob.com/en/job/crm-manager-2": "2026-12-15",
 "https://ingamejob.com/en/job/crm-retention-marketing-manager": "2026-12-15",
+"https://ingamejob.com/en/job/executive-game-producer-4": "2026-12-21",
 "https://ingamejob.com/en/job/freelance-localization-project-manager": "2026-12-16",
 "https://ingamejob.com/en/job/full-stack-developer-26": "2026-12-15",
 "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games": "2026-12-11",
@@ -33409,7 +33411,7 @@
 },
 "last_run": {
 "DevQuest": 1797860762,
-"GrackleHQ": 1797859906,
+"GrackleHQ": 1797861710,
 "Remote OK": 1797860886
 },
 "pending": [],
