@@ -7411,6 +7411,7 @@
 "https://gamejobs.co/Audio-Director-at-Keywords-Studios": "2026-12-08",
 "https://gamejobs.co/Audio-Engineer-Part-Time-On-Call-Los-Angeles-at-Side": "2026-12-08",
 "https://gamejobs.co/Audio-QA-Lead-at-CD-Projekt-1507": "2026-12-17",
+"https://gamejobs.co/Audit-Support-Specialist-II-at-Konami-Gaming": "2026-12-21",
 "https://gamejobs.co/Automation-Technical-Lead-at-Side": "2026-12-11",
 "https://gamejobs.co/Backend-Developer-Web-Game-Infrastructure-Contract-PRELOADED-at-Preloaded-7038": "2026-12-17",
 "https://gamejobs.co/Backend-Engineer-at-Rushdown-Studios": "2026-12-15",
@@ -33528,11 +33529,19 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797882359,
-"GrackleHQ": 1797883307,
+"GrackleHQ": 1797885114,
 "Remote OK": 1797882483
 },
 "pending": [],
