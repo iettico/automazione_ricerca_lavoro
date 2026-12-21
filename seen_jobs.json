@@ -4744,6 +4744,7 @@
 "lever-xsolla-0017fccd-82d6-42a8-8231-ccda407463f9": "2026-12-14",
 "lever-xsolla-0059c21b-e431-486d-babd-e87d212a835e": "2026-12-19",
 "lever-xsolla-00caa189-33e6-4f65-84de-47145a3ebf39": "2026-12-19",
+"lever-xsolla-02ece2f6-240e-4d28-8f6b-a25c13454896": "2026-12-21",
 "lever-xsolla-0340b92a-5e8e-49f6-ab2a-4ace439c5bb9": "2026-12-19",
 "lever-xsolla-03e001dc-7fa9-4aa0-8a40-09cce0a323b8": "2026-12-19",
 "lever-xsolla-042a53e3-5466-4661-a093-f928545f8ed4": "2026-12-19",
@@ -4931,6 +4932,7 @@
 "lever-xsolla-f4053c02-bf05-415c-89ce-eafabb325a06": "2026-12-19",
 "lever-xsolla-f50d3ad0-d831-4012-bc24-b707df990bd6": "2026-12-19",
 "lever-xsolla-f5349e52-94b9-4eb7-aaea-e83b001854a3": "2026-12-19",
+"lever-xsolla-f62bb156-2fbf-4520-8b39-fe560d5958c5": "2026-12-21",
 "lever-xsolla-f696cfff-72ff-4efc-886b-023d1f4450ac": "2026-12-19",
 "lever-xsolla-fb8d393e-dc96-4dd4-9148-bf6467e5f42d": "2026-12-19",
 "lever-xsolla-fe065e86-bf17-4d50-b630-c7b375c4edb5": "2026-12-19",
@@ -5329,6 +5331,7 @@
 "ph-blizzard-R028465": "2026-12-04",
 "ph-blizzard-R028474": "2026-12-17",
 "ph-blizzard-R028477": "2026-12-17",
+"ph-blizzard-R028489": "2026-12-21",
 "ph-blizzard-R028493": "2026-12-18",
 "ph-king-R027659": "2026-12-19",
 "ph-king-R028354": "2026-12-11",
@@ -12749,6 +12752,14 @@
 "blizzardentertainment|associateproducertempaudiopostproductionsfdcinematics": [
 "DevQuest",
 "2026-12-17",
+[
+"california",
+"irvine"
+]
+],
+"blizzardentertainment|associateproducertempsfdcinematics": [
+"DevQuest",
+"2026-12-21",
 [
 "california",
 "irvine"
@@ -33544,16 +33555,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797893160,
-"GrackleHQ": 1797894130,
-"Remote OK": 1797893284
+"DevQuest": 1797896761,
+"GrackleHQ": 1797896837,
+"Remote OK": 1797896879
 },
 "pending": [],
 "last_digest": 1797883474
