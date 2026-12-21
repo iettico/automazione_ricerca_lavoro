@@ -3399,6 +3399,7 @@
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-15",
 "gh-sonyinteractiveentertainmentglobal-6291146004": "2026-12-21",
 "gh-sonyinteractiveentertainmentglobal-6291148004": "2026-12-21",
+"gh-sonyinteractiveentertainmentglobal-6296803004": "2026-12-21",
 "gh-sonyinteractiveentertainmentglobal-6298256004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6301877004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6302101004": "2026-12-21",
@@ -4524,6 +4525,7 @@
 "lever-kabam-0f341ed2-d024-4f7e-801c-a744727ae160": "2026-12-19",
 "lever-kabam-10f1dba0-43e4-46a3-aa36-8497e9b1d277": "2026-12-14",
 "lever-kabam-111cd653-b42b-4017-903b-b0762480e716": "2026-12-21",
+"lever-kabam-1213de6f-a7dc-46c6-8de2-c61036882ac6": "2026-12-21",
 "lever-kabam-1c709072-b282-4c55-a860-8cc44e28ba07": "2026-12-19",
 "lever-kabam-20523f91-a4e9-49f6-ae3b-d41b891ed8d4": "2026-12-03",
 "lever-kabam-2ad08d8e-ab01-42b2-81b4-13da45d75f20": "2026-12-19",
@@ -4840,6 +4842,7 @@
 "lever-xsolla-8e985aa9-d28d-4e22-81f8-c8eebc6de43b": "2026-12-19",
 "lever-xsolla-9005e9cc-8b1b-4262-b2f7-3f0ceb04447a": "2026-12-19",
 "lever-xsolla-91ac4595-beec-49c5-881a-2c23fc506ad4": "2026-12-19",
+"lever-xsolla-932b44de-90a6-4633-a4cf-e82836298d04": "2026-12-21",
 "lever-xsolla-99125d4d-0896-4c51-ac14-70affe9d8493": "2026-12-19",
 "lever-xsolla-9ba6638f-9cac-4306-a92d-5d7b0f9c5def": "2026-12-19",
 "lever-xsolla-9dbcf96b-6598-4cfa-a601-f1588066a5a2": "2026-12-19",
@@ -8120,6 +8123,7 @@
 "https://gamejobs.co/Senior-FX-TD-at-Framestore-VR-Studio": "2026-12-14",
 "https://gamejobs.co/Senior-FinOps-Specialist-at-Supercell": "2026-12-18",
 "https://gamejobs.co/Senior-Fraud-Strategist-at-Sony-Playstation-6552": "2026-12-18",
+"https://gamejobs.co/Senior-Full-Stack-Engineer-Unified-Ads-Platform-at-Unity": "2026-12-21",
 "https://gamejobs.co/Senior-Game-BI-Specialist-at-Aristocrat": "2026-12-12",
 "https://gamejobs.co/Senior-Game-Designer-Characters-VALORANT-at-Riot-Games": "2026-12-16",
 "https://gamejobs.co/Senior-Game-Designer-Competitive-Systems-VALORANT-at-Riot-Games": "2026-12-16",
@@ -33534,15 +33538,15 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 2,
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797885979,
-"GrackleHQ": 1797887789,
-"Remote OK": 1797886121
+"DevQuest": 1797889577,
+"GrackleHQ": 1797889656,
+"Remote OK": 1797889718
 },
 "pending": [],
 "last_digest": 1797883474
