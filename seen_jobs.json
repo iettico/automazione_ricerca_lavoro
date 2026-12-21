@@ -1589,6 +1589,7 @@
 "garena-J02222286": "2026-12-19",
 "garena-J02223644": "2026-12-16",
 "garena-J02224652": "2026-12-18",
+"garena-J02224879": "2026-12-21",
 "ggg-customer-support": "2026-12-19",
 "ggg-vfx-artist-games": "2026-12-19",
 "ggg-web-programmer": "2026-12-19",
@@ -9207,6 +9208,7 @@
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
 "https://ingamejob.com/en/job/middle-level": "2026-12-16",
 "https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-15",
+"https://ingamejob.com/en/job/motion-designer-126": "2026-12-21",
 "https://ingamejob.com/en/job/motion-designer-middlesenior-2": "2026-12-17",
 "https://ingamejob.com/en/job/motion-designer-unity": "2026-12-16",
 "https://ingamejob.com/en/job/part-time-treasury-banking-manager": "2026-12-16",
@@ -33340,15 +33342,15 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797839156,
-"GrackleHQ": 1797840114,
-"Remote OK": 1797839275
+"DevQuest": 1797842753,
+"GrackleHQ": 1797842834,
+"Remote OK": 1797842890
 },
 "pending": [],
 "last_digest": 1797729516
