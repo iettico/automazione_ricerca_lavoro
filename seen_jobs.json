@@ -10178,10 +10178,12 @@
 "7864691003": "2026-12-16",
 "8009072003": "2026-12-19",
 "8014479003": "2026-12-19",
+"8215530003": "2026-12-21",
 "8228632003": "2026-12-16",
 "8229627003": "2026-12-14",
 "8235603003": "2026-12-18",
-"8236740003": "2026-12-16"
+"8236740003": "2026-12-16",
+"8240767003": "2026-12-21"
 },
 "SGDA Svizzera": {},
 "Scopely (studio)": {
@@ -24699,7 +24701,13 @@
 ],
 "rockstargames|graphicsprogrammer": [
 "Rockstar Games (studio)",
-"2026-12-03"
+"2026-12-21",
+[
+"new",
+"south",
+"sydney",
+"wales"
+]
 ],
 "rockstargames|securitycomplianceoperationslead": [
 "Rockstar Games (studio)",
@@ -33476,9 +33484,17 @@
 },
 "last_run": {
 "DevQuest": 1797875162,
-"GrackleHQ": 1797874311,
+"GrackleHQ": 1797876918,
 "Remote OK": 1797875304
 },
-"pending": [],
+"pending": [
+{
+"title": "Graphics Programmer",
+"company": "Rockstar Games",
+"location": "Sydney, New South Wales, Australia",
+"url": "https://job-boards.greenhouse.io/rockstargames/jobs/8215530003",
+"why": "keyword solo nella descrizione (Unreal, 3D) - Rockstar Games (studio)"
+}
+],
 "last_digest": 1797875373
 }
