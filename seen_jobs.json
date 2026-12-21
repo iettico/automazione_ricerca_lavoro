@@ -404,6 +404,7 @@
 "ashby-agavegames-8cb5ad0f-84de-415b-bf08-325c6acc72d6": "2026-12-19",
 "ashby-agavegames-9eba232b-8c17-4861-9437-990f242709a4": "2026-12-19",
 "ashby-agavegames-a18b0cbf-f990-43ac-837e-2927370f9ec3": "2026-12-19",
+"ashby-agavegames-c44d01f9-31e1-4238-9ff2-142a55edf4d1": "2026-12-21",
 "ashby-agavegames-f96db32e-0bf9-454a-841a-80f81da4c9ac": "2026-12-19",
 "ashby-amber-0afd753f-f6d7-4f38-b4d1-47c9b0f49575": "2026-12-19",
 "ashby-amber-0bc2001e-74ac-451e-a66a-4c7577666602": "2026-12-19",
@@ -3065,7 +3066,7 @@
 "gh-scopely-5454516008": "2026-12-19",
 "gh-scopely-5454917008": "2026-12-19",
 "gh-scopely-5454996008": "2026-12-11",
-"gh-scopely-5455004008": "2026-12-11",
+"gh-scopely-5455004008": "2026-12-21",
 "gh-scopely-5456049008": "2026-12-11",
 "gh-scopely-5457022008": "2026-12-19",
 "gh-scopely-5457578008": "2026-12-19",
@@ -3079,7 +3080,7 @@
 "gh-scopely-5467729008": "2026-12-19",
 "gh-scopely-5467929008": "2026-12-14",
 "gh-scopely-5467931008": "2026-12-19",
-"gh-scopely-5468476008": "2026-12-11",
+"gh-scopely-5468476008": "2026-12-21",
 "gh-scopely-5469479008": "2026-12-11",
 "gh-scopely-5469902008": "2026-12-19",
 "gh-scopely-5469968008": "2026-12-11",
@@ -4167,6 +4168,7 @@
 "jazz-nextlevelgames-7fu2ZmhPCj": "2026-12-03",
 "jazz-nextlevelgames-B0x5YkheKo": "2026-12-21",
 "jazz-nextlevelgames-KHhqbSGhLE": "2026-12-03",
+"jazz-nextlevelgames-T5uroftQ8Y": "2026-12-21",
 "jazz-nextlevelgames-W3sEjX1ybG": "2026-12-11",
 "jazz-nextlevelgames-a4AwvnSwyl": "2026-12-03",
 "jazz-nextlevelgames-xKjpFRJ0Yc": "2026-12-21",
@@ -5450,6 +5452,7 @@
 "segac-creative-assembly-executive-producer": "2026-12-19",
 "segac-creative-assembly-franchise-design-director": "2026-12-19",
 "segac-creative-assembly-head-of-uiux": "2026-12-19",
+"segac-creative-assembly-senior-release-manager": "2026-12-21",
 "segac-sports-interactive-senior-producer-design": "2026-12-19",
 "segac-sports-interactive-senior-software-engineer-match-ai-simulation": "2026-12-19",
 "segac-sports-interactive-senior-uiux-designer": "2026-12-03",
@@ -33469,32 +33472,13 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797871567,
+"DevQuest": 1797875162,
 "GrackleHQ": 1797874311,
-"Remote OK": 1797871727
+"Remote OK": 1797875304
 },
-"pending": [
-{
-"title": "Development Tester",
-"company": "Ubisoft",
-"location": "Montreal, Quebec",
-"url": "https://gamejobs.co/Development-Tester-at-Ubisoft-9355",
-"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
-},
-{
-"title": "Testeur.euse de développement",
-"company": "Ubisoft",
-"location": "Montreal, Quebec",
-"url": "https://gamejobs.co/Testeur-euse-de-d%c3%a9veloppement-at-Ubisoft-4658",
-"why": "keyword solo nella descrizione (Unity, Unreal) - GameJobs.co"
-}
-],
-"last_digest": 1797871796
+"pending": [],
+"last_digest": 1797875373
 }
