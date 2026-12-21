@@ -2945,10 +2945,12 @@
 "gh-rockstargames-7864691003": "2026-12-16",
 "gh-rockstargames-8009072003": "2026-12-19",
 "gh-rockstargames-8014479003": "2026-12-19",
+"gh-rockstargames-8215530003": "2026-12-21",
 "gh-rockstargames-8228632003": "2026-12-16",
 "gh-rockstargames-8229627003": "2026-12-14",
 "gh-rockstargames-8235603003": "2026-12-18",
 "gh-rockstargames-8236740003": "2026-12-16",
+"gh-rockstargames-8240767003": "2026-12-21",
 "gh-rushdownstudios-4093292009": "2026-12-19",
 "gh-rushdownstudios-4457371009": "2026-12-03",
 "gh-rushdownstudios-4503214009": "2026-12-19",
@@ -3154,6 +3156,7 @@
 "gh-scopely-5512428008": "2026-12-16",
 "gh-scopely-5513782008": "2026-12-18",
 "gh-scopely-5515114008": "2026-12-18",
+"gh-scopely-5515935008": "2026-12-21",
 "gh-scopely-5516421008": "2026-12-20",
 "gh-singularitysix-8918115002": "2026-12-20",
 "gh-singularitysix-8918239002": "2026-12-20",
@@ -6601,6 +6604,7 @@
 "wd-sega-JR100235": "2026-12-19",
 "wd-sega-JR100237": "2026-12-18",
 "wd-sega-JR100239": "2026-12-14",
+"wd-sega-JR100244": "2026-12-21",
 "wd-unity-JOBREQ-2514972": "2026-12-19",
 "wd-unity-JOBREQ-2515085": "2026-12-19",
 "wd-unity-JOBREQ-2615595": "2026-12-03",
@@ -10819,6 +10823,8 @@
 "https://www.workwithindies.com/careers/creature-senior-producer": "2026-12-11",
 "https://www.workwithindies.com/careers/creature-social-media-manager-marketing-coordinator": "2026-12-19",
 "https://www.workwithindies.com/careers/creature-unity-gameplay-tools-programmer": "2026-12-19",
+"https://www.workwithindies.com/careers/critical-path-studios-2d-artist-designer": "2026-12-21",
+"https://www.workwithindies.com/careers/critical-path-studios-3d-artist-ps1-style": "2026-12-21",
 "https://www.workwithindies.com/careers/dead-mage-pixel-art-animator": "2026-12-19",
 "https://www.workwithindies.com/careers/drinkbox-studios-qa-specialist": "2026-12-03",
 "https://www.workwithindies.com/careers/eleon-co-2d-artist": "2026-12-19",
@@ -10831,6 +10837,7 @@
 "https://www.workwithindies.com/careers/extremely-normal-studios-marketing-lead": "2026-12-19",
 "https://www.workwithindies.com/careers/extropia-labs-marketing-influencer-partnerships": "2026-12-11",
 "https://www.workwithindies.com/careers/fawkes-game-designer": "2026-12-19",
+"https://www.workwithindies.com/careers/first-bite-games-sprite-artist": "2026-12-21",
 "https://www.workwithindies.com/careers/folded-reality-game-designer": "2026-12-11",
 "https://www.workwithindies.com/careers/forgotten-bastions-voice-actor": "2026-12-11",
 "https://www.workwithindies.com/careers/forklift-interactive-publishing-producer": "2026-12-17",
@@ -13783,6 +13790,16 @@
 "creature|unitygameplaytoolsprogrammer": [
 "Work With Indies",
 "2026-12-03"
+],
+"criticalpathstudios|2dartistdesigner": [
+"Work With Indies",
+"2026-12-21",
+[]
+],
+"criticalpathstudios|3dartistps1style": [
+"Work With Indies",
+"2026-12-21",
+[]
 ],
 "crunchysip|leadcontentcreator": [
 "Remote OK",
@@ -33480,21 +33497,17 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797875162,
-"GrackleHQ": 1797876918,
-"Remote OK": 1797875304
+"DevQuest": 1797878772,
+"GrackleHQ": 1797878860,
+"Remote OK": 1797879041
 },
-"pending": [
-{
-"title": "Graphics Programmer",
-"company": "Rockstar Games",
-"location": "Sydney, New South Wales, Australia",
-"url": "https://job-boards.greenhouse.io/rockstargames/jobs/8215530003",
-"why": "keyword solo nella descrizione (Unreal, 3D) - Rockstar Games (studio)"
-}
-],
-"last_digest": 1797875373
+"pending": [],
+"last_digest": 1797879116
 }
