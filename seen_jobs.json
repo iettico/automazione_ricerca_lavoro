@@ -4523,6 +4523,7 @@
 "lever-jamcity-d514ca9e-a3bb-45fc-8de1-74c873cba180": "2026-12-19",
 "lever-kabam-0f341ed2-d024-4f7e-801c-a744727ae160": "2026-12-19",
 "lever-kabam-10f1dba0-43e4-46a3-aa36-8497e9b1d277": "2026-12-14",
+"lever-kabam-111cd653-b42b-4017-903b-b0762480e716": "2026-12-21",
 "lever-kabam-1c709072-b282-4c55-a860-8cc44e28ba07": "2026-12-19",
 "lever-kabam-20523f91-a4e9-49f6-ae3b-d41b891ed8d4": "2026-12-03",
 "lever-kabam-2ad08d8e-ab01-42b2-81b4-13da45d75f20": "2026-12-19",
@@ -4554,6 +4555,7 @@
 "lever-kabam-d8ae6abe-4199-4e29-b732-980409820c19": "2026-12-03",
 "lever-kabam-de608e5d-c2b3-47c2-b77b-f85527822add": "2026-12-19",
 "lever-kabam-df6fabf1-7bcf-4b1a-9103-530a0e855864": "2026-12-03",
+"lever-kabam-e068dbb8-2710-444c-b75d-f79bcea625f7": "2026-12-21",
 "lever-kabam-e98c8efd-b82f-414a-a1ad-a5ec3b672f13": "2026-12-19",
 "lever-kabam-eaaa53e0-9586-4646-a352-6c327d582aec": "2026-12-15",
 "lever-kabam-f8195161-473a-4b0a-b9f1-0c22d6106fd1": "2026-12-18",
@@ -33535,14 +33537,14 @@
 "alerted": false
 },
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797882359,
+"DevQuest": 1797885979,
 "GrackleHQ": 1797885114,
-"Remote OK": 1797882483
+"Remote OK": 1797886121
 },
 "pending": [],
 "last_digest": 1797883474
