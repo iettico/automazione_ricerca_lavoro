@@ -6953,10 +6953,13 @@
 "wk-snk-0714382086": "2026-12-19",
 "wk-snk-2A839A90E6": "2026-12-11",
 "wk-snk-2B19690DE8": "2026-12-19",
+"wk-snk-38D6974274": "2026-12-21",
 "wk-snk-70EA77D3BF": "2026-12-19",
 "wk-snk-87A297FA1F": "2026-12-18",
 "wk-snk-A46AF682DB": "2026-12-19",
+"wk-snk-A674943608": "2026-12-21",
 "wk-snk-B32178F4B3": "2026-12-19",
+"wk-snk-D52A2E1C42": "2026-12-21",
 "wk-snk-D75A4F359D": "2026-12-18",
 "wk-snk-EEB498C036": "2026-12-18",
 "wk-snowed-in-studios-3-BA8A437D62": "2026-12-11",
@@ -33325,16 +33328,12 @@
 "GrackleHQ": {
 "failures": 2,
 "alerted": false
-},
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797828358,
+"DevQuest": 1797831958,
 "GrackleHQ": 1797831110,
-"Remote OK": 1797828614
+"Remote OK": 1797832091
 },
 "pending": [],
 "last_digest": 1797729516
