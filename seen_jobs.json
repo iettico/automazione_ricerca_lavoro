@@ -10381,6 +10381,7 @@
 "5512428008": "2026-12-16",
 "5513782008": "2026-12-18",
 "5515114008": "2026-12-18",
+"5515935008": "2026-12-21",
 "5516421008": "2026-12-20"
 },
 "Supercell (studio)": {
@@ -33468,11 +33469,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797871567,
-"GrackleHQ": 1797871657,
+"GrackleHQ": 1797874311,
 "Remote OK": 1797871727
 },
 "pending": [
