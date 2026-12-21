@@ -4171,6 +4171,7 @@
 "jazz-gamedistrict-t7Y0EWO0GI": "2026-12-19",
 "jazz-gamedistrict-u99I3HTL1K": "2026-12-15",
 "jazz-gamedistrict-wqmsqq7Brv": "2026-12-19",
+"jazz-nextlevelgames-4MTtUxQKcP": "2026-12-21",
 "jazz-nextlevelgames-7fu2ZmhPCj": "2026-12-03",
 "jazz-nextlevelgames-B0x5YkheKo": "2026-12-21",
 "jazz-nextlevelgames-KHhqbSGhLE": "2026-12-03",
@@ -4834,6 +4835,7 @@
 "lever-xsolla-84534808-093b-4d8c-a028-f3b3d72427a6": "2026-12-19",
 "lever-xsolla-858a40b3-0799-40ac-bbb9-c2b6c2fef113": "2026-12-03",
 "lever-xsolla-879ee29c-910a-4945-ab6a-e29dc0dc0b11": "2026-12-19",
+"lever-xsolla-884fb237-d223-41d6-8edb-06c060016f69": "2026-12-21",
 "lever-xsolla-890966e8-3b75-48e2-866f-1acc05484a77": "2026-12-03",
 "lever-xsolla-89827fb8-d3bc-4007-b459-a3020044ea06": "2026-12-19",
 "lever-xsolla-8a583c9b-e7b7-4828-9055-52c4fed00fd0": "2026-12-11",
@@ -33544,9 +33546,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797889577,
+"DevQuest": 1797893160,
 "GrackleHQ": 1797892294,
-"Remote OK": 1797889718
+"Remote OK": 1797893284
 },
 "pending": [],
 "last_digest": 1797883474
