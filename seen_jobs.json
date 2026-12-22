@@ -6217,6 +6217,7 @@
 "sr-Ubisoft2-744000168248530": "2026-12-21",
 "sr-Ubisoft2-744000168472824": "2026-12-22",
 "sr-Ubisoft2-744000168473045": "2026-12-22",
+"sr-Ubisoft2-744000168616390": "2026-12-22",
 "sr-WetaWorkshop-744000038934955": "2026-12-11",
 "sr-WetaWorkshop-744000057470185": "2026-12-11",
 "sr-frimastudio-744000089730414": "2026-12-19",
@@ -33692,12 +33693,20 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797975716,
-"GrackleHQ": 1797976910,
-"Remote OK": 1797975836
+"DevQuest": 1797979575,
+"GrackleHQ": 1797979655,
+"Remote OK": 1797979802
 },
 "pending": [],
 "last_digest": 1797972562
