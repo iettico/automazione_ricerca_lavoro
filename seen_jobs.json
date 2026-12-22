@@ -7147,6 +7147,7 @@
 "871d048d-92e1-43f5-ab4a-2b62c67d3b61": "2026-12-19",
 "9905ab64-0fc7-4def-ac9b-a68c6c501a80": "2026-12-19",
 "aa34d0f0-09d7-4024-b34b-ef545e6c5543": "2026-12-19",
+"b18dd438-c2ff-42db-a7bd-7054fb89cb03": "2026-12-22",
 "b5aaf9f6-ee26-443e-855a-2777e6fc8708": "2026-12-19",
 "dc798d6d-34a8-4784-aea7-e4c3c69d20bd": "2026-12-19",
 "ddd317b1-11f6-4477-9ca0-d35dd0a279fe": "2026-12-19",
@@ -33609,10 +33610,6 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
