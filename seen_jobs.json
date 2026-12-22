@@ -7624,6 +7624,7 @@
 "https://gamejobs.co/Esports-Product-Manager-III-VCT-Americas-at-Riot-Games": "2026-12-16",
 "https://gamejobs.co/Esports-Web-Developer-Rainbow-Six-Siege-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/European-Spanish-Localization-Specialist-Osaka-at-SNK-Playmore-Corporation": "2026-12-18",
+"https://gamejobs.co/Executive-Assistant-at-Side-1172": "2026-12-22",
 "https://gamejobs.co/Executive-Assistant-at-Stillfront-Group": "2026-12-08",
 "https://gamejobs.co/Executive-Business-Partner-Data-Science-and-Analytics-at-Roblox": "2026-12-05",
 "https://gamejobs.co/Executive-Producer-VFX-Business-Development-Hybride-at-Ubisoft": "2026-12-09",
@@ -8450,6 +8451,7 @@
 "https://gamejobs.co/Sp%c3%a9cialiste-s%c3%a9curit%c3%a9-at-Ubisoft-9061": "2026-12-11",
 "https://gamejobs.co/Sp%c3%a9cialiste-s%c3%a9curit%c3%a9-infonuagique-at-Ubisoft-9385": "2026-12-09",
 "https://gamejobs.co/Specialist-Global-Philanthropy-Social-Impact-at-Hasbro": "2026-12-18",
+"https://gamejobs.co/Specialist-Sales-Operations-at-Hasbro-6192": "2026-12-22",
 "https://gamejobs.co/Specialista-specialistka-u%c5%beivatelsk%c3%a9-podpory-at-Warhorse-Studios": "2026-12-14",
 "https://gamejobs.co/Sr-Analyst-Platform-Business-Strategy-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Sr-Data-Analyst-Data-Science-at-2K": "2026-12-15",
@@ -33671,18 +33673,14 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797957963,
-"GrackleHQ": 1797958914,
+"GrackleHQ": 1797960720,
 "Remote OK": 1797958091
 },
 "pending": [],
