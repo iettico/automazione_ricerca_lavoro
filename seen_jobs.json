@@ -7489,6 +7489,7 @@
 "https://gamejobs.co/Character-Artist-at-Side": "2026-12-18",
 "https://gamejobs.co/Character-Concept-Artist-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Character-Concept-Artist-Unannounced-Game-at-Supercell": "2026-12-09",
+"https://gamejobs.co/Chef-fe-Technique-Donn%c3%a9es-TGQF-at-Ubisoft-5014": "2026-12-22",
 "https://gamejobs.co/Chef-fe-d-%c3%a9quipe-S%c3%a9curit%c3%a9-Solution-Int%c3%a9gration-at-Ubisoft": "2026-12-11",
 "https://gamejobs.co/Chef-fe-d-%c3%a9quipe-S%c3%a9curit%c3%a9-Solution-Int%c3%a9gration-at-Ubisoft-1594": "2026-12-16",
 "https://gamejobs.co/Chinese-English-Customer-Support-Agent-Gaming-at-Keywords-Studios": "2026-12-04",
@@ -7595,6 +7596,8 @@
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Director-Business-Development-Canada-at-Aristocrat": "2026-12-17",
 "https://gamejobs.co/Director-Business-Development-Platform-Partnerships-at-Discord": "2026-12-22",
+"https://gamejobs.co/Director-Commercial-EU-UK-at-Aristocrat": "2026-12-22",
+"https://gamejobs.co/Director-Commercial-Strategy-Execution-APAC-at-Aristocrat": "2026-12-22",
 "https://gamejobs.co/Director-Content-Operations-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Director-Global-Legal-Response-Operations-at-Discord": "2026-12-03",
 "https://gamejobs.co/Director-Internationalization-Engineering-at-Nex": "2026-12-11",
@@ -8080,6 +8083,7 @@
 "https://gamejobs.co/Release-and-Build-Specialist-F-H-NB-The-Crew-at-Ubisoft-6675": "2026-12-15",
 "https://gamejobs.co/Rendering-Engineer-Methodical-Games-at-Activision": "2026-12-11",
 "https://gamejobs.co/Research-Engineer-Rendering-Graphics-at-Sony-Playstation": "2026-12-09",
+"https://gamejobs.co/Resource-and-Product-Manager-at-Aristocrat": "2026-12-22",
 "https://gamejobs.co/Responsable-QA-Lead-QA-at-Cloud-Imperium-Games": "2026-12-16",
 "https://gamejobs.co/Responsable-QA-Lead-QA-at-Cloud-Imperium-Games-6018": "2026-12-16",
 "https://gamejobs.co/Responsable-n%c3%a9gociations-collectives-H-F-NB-at-Ubisoft-1257": "2026-12-09",
@@ -8308,6 +8312,7 @@
 "https://gamejobs.co/Senior-Product-Manager-Security-RICOCHET-Central-Technology-at-Activision": "2026-12-11",
 "https://gamejobs.co/Senior-Product-Manager-Wallets-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Senior-Product-Manager-and-Designer-at-Jam-City": "2026-12-14",
+"https://gamejobs.co/Senior-Product-Manager-at-Aristocrat-4718": "2026-12-22",
 "https://gamejobs.co/Senior-Product-Manager-at-Outfit7-7842": "2026-12-16",
 "https://gamejobs.co/Senior-Product-Manager-at-Tripledot-Studios-6769": "2026-12-09",
 "https://gamejobs.co/Senior-Product-Security-Engineer-at-Take-Two-Interactive-7145": "2026-12-09",
@@ -33699,9 +33704,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797979575,
+"DevQuest": 1797983163,
 "GrackleHQ": 1797982306,
-"Remote OK": 1797979802
+"Remote OK": 1797983296
 },
 "pending": [],
 "last_digest": 1797972562
