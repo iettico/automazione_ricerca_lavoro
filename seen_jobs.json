@@ -2376,6 +2376,7 @@
 "gh-ravenwakegames-8949426002": "2026-12-19",
 "gh-ravenwakegames-8949428002": "2026-12-19",
 "gh-ravenwakegames-8971849002": "2026-12-21",
+"gh-ravenwakegames-8996000002": "2026-12-22",
 "gh-riotgames-4519009": "2026-12-19",
 "gh-riotgames-6197738": "2026-12-19",
 "gh-riotgames-7015284": "2026-12-11",
@@ -5280,6 +5281,9 @@
 "ph-activision-R028457": "2026-12-19",
 "ph-activision-R028468": "2026-12-16",
 "ph-activision-R028471": "2026-12-17",
+"ph-activision-R028495": "2026-12-22",
+"ph-activision-R028499": "2026-12-22",
+"ph-activision-R028500": "2026-12-22",
 "ph-blizzard-R026702": "2026-12-19",
 "ph-blizzard-R027305": "2026-12-19",
 "ph-blizzard-R027383": "2026-12-19",
@@ -33695,9 +33699,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1797972360,
+"DevQuest": 1797975716,
 "GrackleHQ": 1797975102,
-"Remote OK": 1797972492
+"Remote OK": 1797975836
 },
 "pending": [],
 "last_digest": 1797972562
