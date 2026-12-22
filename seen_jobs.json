@@ -1729,6 +1729,7 @@
 "gh-absurdventures-5316186007": "2026-12-11",
 "gh-absurdventures-5317184007": "2026-12-20",
 "gh-absurdventures-5329298007": "2026-12-16",
+"gh-absurdventures-5334131007": "2026-12-22",
 "gh-aspyrmediainc-5780620004": "2026-12-19",
 "gh-aspyrmediainc-5784256004": "2026-12-19",
 "gh-aspyrmediainc-5986882004": "2026-12-19",
@@ -5349,7 +5350,7 @@
 "ph-wbgames-R000107473": "2026-12-19",
 "ph-wbgames-R000107616": "2026-12-19",
 "ph-wbgames-R000108894": "2026-12-19",
-"ph-wbgames-R000108926": "2026-12-14",
+"ph-wbgames-R000108926": "2026-12-22",
 "ph-wbgames-R000109059": "2026-12-19",
 "ph-wbgames-R000109226": "2026-12-11",
 "ph-wbgames-R000109849": "2026-12-19",
@@ -9247,7 +9248,10 @@
 "https://gracklehq.com/rd/386157": "2026-12-21",
 "https://gracklehq.com/rd/386158": "2026-12-21",
 "https://gracklehq.com/rd/386159": "2026-12-21",
-"https://gracklehq.com/rd/386160": "2026-12-21"
+"https://gracklehq.com/rd/386160": "2026-12-21",
+"https://gracklehq.com/rd/386161": "2026-12-22",
+"https://gracklehq.com/rd/386162": "2026-12-22",
+"https://gracklehq.com/rd/386163": "2026-12-22"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -11409,6 +11413,14 @@
 "9bstudio|9bstudiotuna5": [
 "DevQuest",
 "2026-12-03"
+],
+"absurdventures|encounterdesigner": [
+"DevQuest",
+"2026-12-22",
+[
+"monica",
+"santa"
+]
 ],
 "absurdventures|generalanimatedseriesapplication": [
 "DevQuest",
@@ -33556,13 +33568,17 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797900363,
-"GrackleHQ": 1797901468,
-"Remote OK": 1797900479
+"DevQuest": 1797903979,
+"GrackleHQ": 1797904058,
+"Remote OK": 1797904119
 },
 "pending": [],
-"last_digest": 1797883474
+"last_digest": 1797904189
 }
