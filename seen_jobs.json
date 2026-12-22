@@ -9308,7 +9308,8 @@
 "https://gracklehq.com/rd/386167": "2026-12-22",
 "https://gracklehq.com/rd/386168": "2026-12-22",
 "https://gracklehq.com/rd/386169": "2026-12-22",
-"https://gracklehq.com/rd/386170": "2026-12-22"
+"https://gracklehq.com/rd/386170": "2026-12-22",
+"https://gracklehq.com/rd/386171": "2026-12-22"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -9392,6 +9393,7 @@
 "https://ingamejob.com/en/job/motion-designer-unity": "2026-12-16",
 "https://ingamejob.com/en/job/part-time-treasury-banking-manager": "2026-12-16",
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-19",
+"https://ingamejob.com/en/job/pr-manager-middle-senior": "2026-12-22",
 "https://ingamejob.com/en/job/producer-level-gameplay": "2026-12-18",
 "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-03",
 "https://ingamejob.com/en/job/project-manager-268": "2026-12-03",
@@ -33672,11 +33674,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797965163,
-"GrackleHQ": 1797965252,
+"GrackleHQ": 1797967925,
 "Remote OK": 1797965300
 },
 "pending": [],
