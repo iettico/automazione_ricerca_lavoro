@@ -971,7 +971,7 @@
 "av-ea-216555": "2026-12-19",
 "av-ea-216558": "2026-12-19",
 "av-ea-216563": "2026-12-03",
-"av-ea-216564": "2026-12-11",
+"av-ea-216564": "2026-12-22",
 "av-ea-216565": "2026-12-19",
 "av-ea-216566": "2026-12-03",
 "av-ea-216567": "2026-12-03",
@@ -33672,16 +33672,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797957963,
+"DevQuest": 1797961558,
 "GrackleHQ": 1797960720,
-"Remote OK": 1797958091
+"Remote OK": 1797961681
 },
 "pending": [],
 "last_digest": 1797959897
