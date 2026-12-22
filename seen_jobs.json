@@ -8517,6 +8517,7 @@
 "https://gamejobs.co/Systems-Administrator-II-at-Take-Two-Interactive-8632": "2026-12-18",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation": "2026-12-07",
 "https://gamejobs.co/Systems-Security-Analyst-18m-FTC-at-Sony-Playstation-5440": "2026-12-07",
+"https://gamejobs.co/Systems-Support-Assistant-at-Framestore-VR-Studio": "2026-12-22",
 "https://gamejobs.co/Tax-Expert-at-CD-Projekt-7491": "2026-12-18",
 "https://gamejobs.co/Team-Lead-Comptable-Fournisseur-F-H-NB-at-Ubisoft": "2026-12-14",
 "https://gamejobs.co/Team-Lead-Security-Operations-at-Aristocrat": "2026-12-08",
@@ -16387,6 +16388,13 @@
 [
 "montreal",
 "quebec"
+]
+],
+"framestorevrstudio|systemssupportassistant": [
+"GameJobs.co",
+"2026-12-22",
+[
+"mumbai"
 ]
 ],
 "freedompay|strategicaccountexecutivelodging": [
@@ -33650,9 +33658,9 @@
 },
 "last_run": {
 "DevQuest": 1797947163,
-"GrackleHQ": 1797947239,
+"GrackleHQ": 1797949910,
 "Remote OK": 1797947293
 },
 "pending": [],
-"last_digest": 1797943777
+"last_digest": 1797950022
 }
