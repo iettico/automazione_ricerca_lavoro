@@ -1065,6 +1065,7 @@
 "av-ea-216755": "2026-12-15",
 "av-ea-216757": "2026-12-15",
 "av-ea-216759": "2026-12-19",
+"av-ea-216762": "2026-12-22",
 "av-ea-216765": "2026-12-11",
 "av-ea-216766": "2026-12-19",
 "av-ea-216778": "2026-12-19",
@@ -4501,6 +4502,7 @@
 "lever-frontier-d81e0934-8f97-4f45-b89f-e6d7c3916b35": "2026-12-19",
 "lever-frontier-dbb8358f-e297-48d0-b144-66f4e85811df": "2026-12-17",
 "lever-frontier-de121486-4c06-4186-8c2c-c2f086619cc3": "2026-12-19",
+"lever-frontier-e2bd7cf5-2737-4b71-bf41-417793d22039": "2026-12-22",
 "lever-frontier-efc83fcf-d205-4c81-bdf0-ac99dd7f4653": "2026-12-16",
 "lever-frontier-f9a9ce5b-eabd-48c6-ad82-b236df177e84": "2026-12-19",
 "lever-grand-2583f776-7aea-4923-a98c-cc76c3a53589": "2026-12-19",
@@ -14861,6 +14863,13 @@
 "easports|renderingsoftwareengineereasportsnhl": [
 "DevQuest",
 "2026-12-03"
+],
+"easports|renderingvfxengineereasportsformula1": [
+"DevQuest",
+"2026-12-22",
+[
+"birmingham"
+]
 ],
 "easports|senioranimatoreasportsfc": [
 "DevQuest",
@@ -33637,10 +33646,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1797939979,
+"DevQuest": 1797943566,
 "GrackleHQ": 1797942707,
-"Remote OK": 1797940099
+"Remote OK": 1797943699
 },
 "pending": [],
-"last_digest": 1797928434
+"last_digest": 1797943777
 }
