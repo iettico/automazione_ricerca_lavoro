@@ -9292,7 +9292,9 @@
 "https://gracklehq.com/rd/386165": "2026-12-22",
 "https://gracklehq.com/rd/386166": "2026-12-22",
 "https://gracklehq.com/rd/386167": "2026-12-22",
-"https://gracklehq.com/rd/386168": "2026-12-22"
+"https://gracklehq.com/rd/386168": "2026-12-22",
+"https://gracklehq.com/rd/386169": "2026-12-22",
+"https://gracklehq.com/rd/386170": "2026-12-22"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -33643,20 +33645,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797943566,
-"GrackleHQ": 1797945380,
-"Remote OK": 1797943699
+"DevQuest": 1797947163,
+"GrackleHQ": 1797947239,
+"Remote OK": 1797947293
 },
 "pending": [],
 "last_digest": 1797943777
