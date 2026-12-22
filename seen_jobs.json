@@ -33692,15 +33692,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1797975716,
-"GrackleHQ": 1797975102,
+"GrackleHQ": 1797976910,
 "Remote OK": 1797975836
 },
 "pending": [],
