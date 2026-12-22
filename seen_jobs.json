@@ -7562,6 +7562,7 @@
 "https://gamejobs.co/Director-Application-Owner-Product-Lifecycle-Management-at-Aristocrat-8764": "2026-12-10",
 "https://gamejobs.co/Director-Brand-Designer-Short-Term-at-Roblox": "2026-12-04",
 "https://gamejobs.co/Director-Business-Development-Canada-at-Aristocrat": "2026-12-17",
+"https://gamejobs.co/Director-Business-Development-Platform-Partnerships-at-Discord": "2026-12-22",
 "https://gamejobs.co/Director-Content-Operations-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Director-Global-Legal-Response-Operations-at-Discord": "2026-12-03",
 "https://gamejobs.co/Director-Internationalization-Engineering-at-Nex": "2026-12-11",
@@ -7732,6 +7733,8 @@
 "https://gamejobs.co/IT-System-Administrator-at-Side": "2026-12-15",
 "https://gamejobs.co/Illustration-Art-Intern-Teamfight-Tactics-Summer-2027-at-Riot-Games": "2026-12-09",
 "https://gamejobs.co/Incident-and-Security-Operations-Engineer-at-Xsolla": "2026-12-21",
+"https://gamejobs.co/Incident-and-Security-Operations-Lead-at-Xsolla": "2026-12-22",
+"https://gamejobs.co/Incident-and-Security-Operations-Lead-at-Xsolla-943": "2026-12-22",
 "https://gamejobs.co/Independent-Accountant-Accounts-Payable-AP-at-CD-Projekt-2614": "2026-12-17",
 "https://gamejobs.co/Independent-Accountant-Accounts-Payable-AP-at-CD-Projekt-5832": "2026-12-09",
 "https://gamejobs.co/Influencer-Content-Associate-at-Voodoo-557": "2026-12-11",
@@ -7775,6 +7778,7 @@
 "https://gamejobs.co/Key-Account-Specialist-T%c3%bcrkiye-at-Hasbro": "2026-12-10",
 "https://gamejobs.co/Ko%c3%a7-University-Product-Engineering-Meetup-at-Grand-Games": "2026-12-14",
 "https://gamejobs.co/LQA-Game-Tester-Dutch-Full-Time-Onsite-at-Side": "2026-12-09",
+"https://gamejobs.co/Lab-Specialist-Film-Production-Part-time-at-Full-Sail-University": "2026-12-22",
 "https://gamejobs.co/Lab-Specialist-Live-Event-Production-Part-Time-at-Full-Sail-University": "2026-12-15",
 "https://gamejobs.co/Lab-Specialist-Live-Event-Production-Part-Time-at-Full-Sail-University-591": "2026-12-17",
 "https://gamejobs.co/Lab-Specialist-Sportscasting-Part-Time-at-Full-Sail-University": "2026-12-17",
@@ -8276,6 +8280,7 @@
 "https://gamejobs.co/Senior-Quality-Analyst-at-Sumo-Digital-4639": "2026-12-07",
 "https://gamejobs.co/Senior-Reconciliation-Controller-at-Aristocrat-4029": "2026-12-08",
 "https://gamejobs.co/Senior-Regional-Marketing-Manager-India-at-Xsolla": "2026-12-03",
+"https://gamejobs.co/Senior-Release-Manager-at-Sega": "2026-12-22",
 "https://gamejobs.co/Senior-Release-Producer-Dragonwilds-at-Jagex": "2026-12-08",
 "https://gamejobs.co/Senior-Rendering-Engineer-at-CD-Projekt-8363": "2026-12-19",
 "https://gamejobs.co/Senior-Rendering-Engineer-at-Tanglewood-Games": "2026-12-16",
@@ -16469,6 +16474,14 @@
 "fullcircle|seniorleadproductmanager": [
 "DevQuest",
 "2026-12-03"
+],
+"fullsailuniversity|labspecialistfilmproductionparttime": [
+"GameJobs.co",
+"2026-12-22",
+[
+"park",
+"winter"
+]
 ],
 "fusegames|leadaudiodesigner": [
 "DevQuest",
@@ -33568,10 +33581,6 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
@@ -33579,6 +33588,14 @@
 "GrackleHQ": 1797904058,
 "Remote OK": 1797904119
 },
-"pending": [],
+"pending": [
+{
+"title": "Lab Specialist– Film Production (Part-time)",
+"company": "Full Sail University",
+"location": "Winter Park, FL",
+"url": "https://gamejobs.co/Lab-Specialist-Film-Production-Part-time-at-Full-Sail-University",
+"why": "keyword solo nella descrizione (Graduate) - GameJobs.co"
+}
+],
 "last_digest": 1797904189
 }
