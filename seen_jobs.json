@@ -5850,6 +5850,8 @@
 "sr-KeywordsStudios-744000165903439": "2026-12-16",
 "sr-KeywordsStudios-744000167086779": "2026-12-23",
 "sr-KeywordsStudios-744000167585442": "2026-12-17",
+"sr-KeywordsStudios-744000168676069": "2026-12-23",
+"sr-KeywordsStudios-744000168676109": "2026-12-23",
 "sr-OldSkullGames1-744000015062055": "2026-12-19",
 "sr-OldSkullGames1-744000145459199": "2026-12-19",
 "sr-OldSkullGames1-744000153747534": "2026-12-19",
@@ -33717,12 +33719,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1797997558,
-"GrackleHQ": 1797999383,
-"Remote OK": 1797997676
+"DevQuest": 1798001159,
+"GrackleHQ": 1798001240,
+"Remote OK": 1798001283
 },
 "pending": [],
 "last_digest": 1797972562
