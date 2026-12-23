@@ -7759,6 +7759,7 @@
 "https://gamejobs.co/HCM-FC-Mobile-Campaign-Marketing-at-Garena": "2026-12-08",
 "https://gamejobs.co/HCM-FC-Mobile-Senior-Marketing-at-Garena": "2026-12-08",
 "https://gamejobs.co/HCM-FC-Online-Product-Specialist-at-Garena": "2026-12-09",
+"https://gamejobs.co/HN-Delta-Force-Senior-Marketing-at-Garena": "2026-12-23",
 "https://gamejobs.co/HN-Free-Fire-Senior-Graphic-Designer-at-Garena": "2026-12-11",
 "https://gamejobs.co/HR-Business-Partner-at-Quantic-Dream": "2026-12-10",
 "https://gamejobs.co/HR-Business-Partner-at-Riot-Games-3118": "2026-12-14",
@@ -33772,15 +33773,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798026361,
-"GrackleHQ": 1798025501,
+"GrackleHQ": 1798027309,
 "Remote OK": 1798026491
 },
 "pending": [],
