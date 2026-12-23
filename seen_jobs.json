@@ -7579,6 +7579,7 @@
 "https://gamejobs.co/Consumer-Products-Manager-LATAM-at-Ubisoft": "2026-12-15",
 "https://gamejobs.co/Content-Artist-at-Activision": "2026-12-11",
 "https://gamejobs.co/Contract-IT-Support-Specialist-at-Sony-Playstation-573": "2026-12-03",
+"https://gamejobs.co/Contract-Narrative-Writer-Part-time-at-Owlchemy-Labs": "2026-12-23",
 "https://gamejobs.co/Coordinateur-trice-ressources-humaines-Human-Resources-Coordinator-at-Framestore-VR-Studio": "2026-12-14",
 "https://gamejobs.co/Coordonnateur-trice-administratif-ve-at-Ubisoft-2710": "2026-12-04",
 "https://gamejobs.co/Coordonnateur-trice-de-studio-at-Keywords-Studios": "2026-12-03",
@@ -7806,6 +7807,7 @@
 "https://gamejobs.co/HRBP-Officer-Bacolod-Onsite-at-Keywords-Studios": "2026-12-21",
 "https://gamejobs.co/HRBP-f-m-d-at-Aesir-Interactive": "2026-12-12",
 "https://gamejobs.co/HRIS-Generalist-at-Jam-City": "2026-12-19",
+"https://gamejobs.co/Hair-Groom-Artist-at-4A-Games": "2026-12-23",
 "https://gamejobs.co/Head-of-Communications-Strategic-Initiatives-Operations-at-Ubisoft": "2026-12-18",
 "https://gamejobs.co/Head-of-Creative-Services-at-Story-Toys": "2026-12-08",
 "https://gamejobs.co/Head-of-Data-Driven-Insights-at-Square-Enix-4832": "2026-12-03",
@@ -8346,6 +8348,7 @@
 "https://gamejobs.co/Senior-Marketing-Analyst-at-Hyperhug": "2026-12-18",
 "https://gamejobs.co/Senior-Marketing-Manager-w-d-m-at-Hologate": "2026-12-18",
 "https://gamejobs.co/Senior-Marketing-Partnerships-Manager-at-CD-Projekt-2216": "2026-12-18",
+"https://gamejobs.co/Senior-Materials-Artist-at-2K-643": "2026-12-23",
 "https://gamejobs.co/Senior-Materials-Artist-at-31st-Union-9773": "2026-12-23",
 "https://gamejobs.co/Senior-Merchandise-Manager-at-Jagex": "2026-12-04",
 "https://gamejobs.co/Senior-Mission-Designer-STARCRAFT-at-Blizzard-Entertainment": "2026-12-07",
@@ -11579,6 +11582,13 @@
 "42bits|missionprogrammer": [
 "Work With Indies",
 "2026-12-03"
+],
+"4agames|hairgroomartist": [
+"GameJobs.co",
+"2026-12-23",
+[
+"malta"
+]
 ],
 "4agames|peoplerecruitmentspecialist": [
 "GameJobs.co",
@@ -33877,5 +33887,5 @@
 "Remote OK": 1798058886
 },
 "pending": [],
-"last_digest": 1798055352
+"last_digest": 1798060710
 }
