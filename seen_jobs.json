@@ -3170,6 +3170,8 @@
 "gh-scopely-5515114008": "2026-12-18",
 "gh-scopely-5515935008": "2026-12-21",
 "gh-scopely-5516421008": "2026-12-20",
+"gh-scopely-5519127008": "2026-12-23",
+"gh-scopely-5519128008": "2026-12-23",
 "gh-singularitysix-8918115002": "2026-12-20",
 "gh-singularitysix-8918239002": "2026-12-20",
 "gh-singularitysix-8930493002": "2026-12-20",
@@ -33736,12 +33738,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798004777,
-"GrackleHQ": 1798005715,
-"Remote OK": 1798004899
+"DevQuest": 1798008371,
+"GrackleHQ": 1798008451,
+"Remote OK": 1798008502
 },
 "pending": [],
 "last_digest": 1798004143
