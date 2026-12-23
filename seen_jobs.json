@@ -7506,6 +7506,7 @@
 "https://gamejobs.co/Brand-Campaign-Manager-W-M-NB-at-Ubisoft": "2026-12-17",
 "https://gamejobs.co/Brand-Creative-Expert-at-CD-Projekt-5700": "2026-12-17",
 "https://gamejobs.co/Brand-Manager-Japan-Market-at-thatgamecompany-4190": "2026-12-04",
+"https://gamejobs.co/Budget-and-Reporting-Intern-at-Agate": "2026-12-23",
 "https://gamejobs.co/Build-Engineer-DevOps-at-CD-Projekt-5164": "2026-12-04",
 "https://gamejobs.co/Build-Engineer-DevOps-at-CD-Projekt-8302": "2026-12-15",
 "https://gamejobs.co/Build-Engineer-DevOps-at-CD-Projekt-8608": "2026-12-19",
@@ -11862,6 +11863,11 @@
 "advantstudio|artistgeneralist3d": [
 "InGame Job",
 "2026-12-03"
+],
+"agate|budgetandreportingintern": [
+"GameJobs.co",
+"2026-12-23",
+[]
 ],
 "agate|projectmanagerintern": [
 "GameJobs.co",
@@ -33883,7 +33889,7 @@
 },
 "last_run": {
 "DevQuest": 1798058760,
-"GrackleHQ": 1798058839,
+"GrackleHQ": 1798061507,
 "Remote OK": 1798058886
 },
 "pending": [],
