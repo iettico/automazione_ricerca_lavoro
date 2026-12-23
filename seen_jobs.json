@@ -6997,21 +6997,26 @@
 "wk-rebellion-16E47C04EE": "2026-12-19",
 "wk-rebellion-211E332232": "2026-12-19",
 "wk-rebellion-21A746E658": "2026-12-17",
+"wk-rebellion-29287AD35E": "2026-12-23",
 "wk-rebellion-3301C02015": "2026-12-19",
 "wk-rebellion-336E965FE5": "2026-12-19",
 "wk-rebellion-449E2573F0": "2026-12-19",
 "wk-rebellion-510668DF1F": "2026-12-19",
 "wk-rebellion-5AAAB2FA24": "2026-12-18",
+"wk-rebellion-6943B09E1C": "2026-12-23",
 "wk-rebellion-6C5CF621AE": "2026-12-03",
 "wk-rebellion-7DA712F769": "2026-12-19",
 "wk-rebellion-7DDC80E0FE": "2026-12-19",
 "wk-rebellion-822C716BF5": "2026-12-03",
+"wk-rebellion-9889BB6A3E": "2026-12-23",
 "wk-rebellion-9BD018E8D0": "2026-12-21",
 "wk-rebellion-9EEFE17BC0": "2026-12-19",
+"wk-rebellion-CDE15BBA2C": "2026-12-23",
 "wk-rebellion-DEDF1D420A": "2026-12-19",
 "wk-rebellion-E89E574AA2": "2026-12-19",
 "wk-rebellion-F230698690": "2026-12-19",
 "wk-rebellion-F55B29DCFD": "2026-12-19",
+"wk-rebellion-F5A3F2A9B9": "2026-12-23",
 "wk-rebellion-F5EF8217CE": "2026-12-19",
 "wk-sawhorse-productions-0B4E56638B": "2026-12-21",
 "wk-sawhorse-productions-0F87DE4031": "2026-12-19",
@@ -9461,6 +9466,7 @@
 "https://ingamejob.com/en/job/senior-publishing-producer-puzzle": "2026-12-03",
 "https://ingamejob.com/en/job/senior-technical-animator-1": "2026-12-17",
 "https://ingamejob.com/en/job/senior-technical-artist-21": "2026-12-16",
+"https://ingamejob.com/en/job/senior-ui2d-artist-1": "2026-12-23",
 "https://ingamejob.com/en/job/senior-user-acquisition-manager-62": "2026-12-18",
 "https://ingamejob.com/en/job/seniormiddle-3d-modeler-unity": "2026-12-11",
 "https://ingamejob.com/en/job/smm-manager-24": "2026-12-11",
@@ -22630,7 +22636,10 @@
 ],
 "rebellion|environmentartist": [
 "DevQuest",
-"2026-12-03"
+"2026-12-23",
+[
+"runcorn"
+]
 ],
 "rebellion|leadgamesecurityengineer": [
 "DevQuest",
@@ -33744,13 +33753,21 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798019161,
-"GrackleHQ": 1798020119,
-"Remote OK": 1798019287
+"DevQuest": 1798022763,
+"GrackleHQ": 1798022840,
+"Remote OK": 1798023007
 },
 "pending": [],
-"last_digest": 1798004143
+"last_digest": 1798023081
 }
