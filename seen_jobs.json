@@ -8096,6 +8096,7 @@
 "https://gamejobs.co/Responsable-QA-Lead-QA-at-Cloud-Imperium-Games-6018": "2026-12-16",
 "https://gamejobs.co/Responsable-n%c3%a9gociations-collectives-H-F-NB-at-Ubisoft-1257": "2026-12-09",
 "https://gamejobs.co/Retail-Development-Manager-Contract-at-Hasbro": "2026-12-07",
+"https://gamejobs.co/Retail-Manager-W%c4%93t%c4%81-Cave-at-WETA-Gameshop": "2026-12-23",
 "https://gamejobs.co/Retainer-Art-Director-at-Ubisoft": "2026-12-17",
 "https://gamejobs.co/Russian-Localization-Specialist-Osaka-at-SNK-Playmore-Corporation": "2026-12-21",
 "https://gamejobs.co/SCI123-Community-Creator-Manager-at-Steel-City-Interactive": "2026-12-11",
@@ -8271,6 +8272,8 @@
 "https://gamejobs.co/Senior-Manager-Global-Telco-Commercial-Planning-at-Sony-Playstation": "2026-12-07",
 "https://gamejobs.co/Senior-Manager-Global-Telco-Commercial-Planning-at-Sony-Playstation-8352": "2026-12-07",
 "https://gamejobs.co/Senior-Manager-North-America-Transportation-at-Hasbro": "2026-12-17",
+"https://gamejobs.co/Senior-Manager-Product-Marketing-Royal-Lounge-Casino-at-Scopely": "2026-12-23",
+"https://gamejobs.co/Senior-Manager-Product-Marketing-Royal-Lounge-Casino-at-Scopely-181": "2026-12-23",
 "https://gamejobs.co/Senior-Manager-Product-Marketing-at-Blizzard-Entertainment": "2026-12-03",
 "https://gamejobs.co/Senior-Manager-Program-Management-Global-Event-Broadcast-Production-at-Riot-Games": "2026-12-18",
 "https://gamejobs.co/Senior-Manager-Publishing-Product-Management-TFT-at-Riot-Games": "2026-12-18",
@@ -8447,6 +8450,7 @@
 "https://gamejobs.co/Social-Media-Manager-Bungie-Contract-at-Bungie": "2026-12-08",
 "https://gamejobs.co/Social-Media-Manager-at-Grove-Street-Games": "2026-12-04",
 "https://gamejobs.co/Software-Architect-at-Zynga-3268": "2026-12-17",
+"https://gamejobs.co/Software-Developer-Animatronics-at-WETA-Gameshop": "2026-12-23",
 "https://gamejobs.co/Software-Developer-at-Side": "2026-12-03",
 "https://gamejobs.co/Software-Eng-II-Platform-Core-Solutions-Shared-Frameworks-Services-at-Sony-Playstation": "2026-12-03",
 "https://gamejobs.co/Software-Eng-II-Platform-Core-Solutions-Shared-Frameworks-Services-at-Sony-Playstation-7958": "2026-12-03",
@@ -10537,7 +10541,9 @@
 "5513782008": "2026-12-18",
 "5515114008": "2026-12-18",
 "5515935008": "2026-12-21",
-"5516421008": "2026-12-20"
+"5516421008": "2026-12-20",
+"5519127008": "2026-12-23",
+"5519128008": "2026-12-23"
 },
 "Supercell (studio)": {
 "02a78110-9325-467a-aa3f-cb0519d6adf4": "2026-12-19",
@@ -32564,6 +32570,15 @@
 "2026-12-07",
 []
 ],
+"wetagameshop|softwaredeveloperanimatronics": [
+"GameJobs.co",
+"2026-12-23",
+[
+"new",
+"wellington",
+"zealand"
+]
+],
 "wetaworkshop|immersiveexperiencesexpressionsofinterestwelcome": [
 "DevQuest",
 "2026-12-03"
@@ -33719,13 +33734,17 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798001159,
-"GrackleHQ": 1798001240,
+"GrackleHQ": 1798003898,
 "Remote OK": 1798001283
 },
 "pending": [],
-"last_digest": 1797972562
+"last_digest": 1798004143
 }
