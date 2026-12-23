@@ -8005,6 +8005,7 @@
 "https://gamejobs.co/Partnership-Marketing-Manager-at-Zwift-1373": "2026-12-22",
 "https://gamejobs.co/Payroll-Specialist-at-People-Can-Fly-4632": "2026-12-11",
 "https://gamejobs.co/Payroll-Specialist-at-People-Can-Fly-5816": "2026-12-21",
+"https://gamejobs.co/Payroll-and-Compliance-Specialist-at-Pipeworks": "2026-12-23",
 "https://gamejobs.co/People-Coordinator-at-Rebellion": "2026-12-11",
 "https://gamejobs.co/People-Director-APAC-at-Scopely": "2026-12-03",
 "https://gamejobs.co/People-Recruitment-Specialist-at-4A-Games": "2026-12-11",
@@ -9405,7 +9406,14 @@
 "https://gracklehq.com/rd/386174": "2026-12-23",
 "https://gracklehq.com/rd/386175": "2026-12-23",
 "https://gracklehq.com/rd/386176": "2026-12-23",
-"https://gracklehq.com/rd/386177": "2026-12-23"
+"https://gracklehq.com/rd/386177": "2026-12-23",
+"https://gracklehq.com/rd/386178": "2026-12-23",
+"https://gracklehq.com/rd/386179": "2026-12-23",
+"https://gracklehq.com/rd/386180": "2026-12-23",
+"https://gracklehq.com/rd/386181": "2026-12-23",
+"https://gracklehq.com/rd/386182": "2026-12-23",
+"https://gracklehq.com/rd/386183": "2026-12-23",
+"https://gracklehq.com/rd/386184": "2026-12-23"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -33843,15 +33851,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798051573,
-"GrackleHQ": 1798051656,
+"GrackleHQ": 1798054300,
 "Remote OK": 1798051821
 },
 "pending": [],
