@@ -33941,10 +33941,6 @@
 "failures": 8,
 "alerted": true
 },
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
-},
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
