@@ -7956,6 +7956,7 @@
 "https://gamejobs.co/Lead-Product-Manager-Asphalt-Legends-at-Gameloft-407": "2026-12-03",
 "https://gamejobs.co/Lead-Product-Manager-Asphalt-Legends-at-Gameloft-6681": "2026-12-03",
 "https://gamejobs.co/Lead-Product-Manager-NaturalMotion-at-Zynga": "2026-12-11",
+"https://gamejobs.co/Lead-Software-Engineer-AI-at-Aspyr-Media": "2026-12-24",
 "https://gamejobs.co/Lead-Software-Engineer-Data-Platform-at-Skillz": "2026-12-08",
 "https://gamejobs.co/Lead-Technical-Artist-at-Lucid-Games": "2026-12-09",
 "https://gamejobs.co/Lead-Technical-Artist-at-Rebellion-7355": "2026-12-10",
@@ -8099,6 +8100,7 @@
 "https://gamejobs.co/Principal-QA-Engineer-Wordscapes-Peoplefun-at-Tripledot-Studios": "2026-12-23",
 "https://gamejobs.co/Principal-Rendering-Engineer-6-Month-Freelance-FTC-Contract-Electric-Square-at-Keywords-Studios": "2026-12-07",
 "https://gamejobs.co/Principal-Rendering-Technical-Artist-Optimization-Unpublished-R-D-Product-at-Riot-Games": "2026-12-09",
+"https://gamejobs.co/Principal-Software-Engineer-AI-Architect-at-Aspyr-Media": "2026-12-24",
 "https://gamejobs.co/Principal-Software-Engineer-Around-Game-League-of-Legends-at-Riot-Games": "2026-12-17",
 "https://gamejobs.co/Principal-Software-Engineer-Communication-Safety-at-Roblox-1800": "2026-12-07",
 "https://gamejobs.co/Principal-Software-Engineer-Data-Ingestion-at-Roblox": "2026-12-03",
@@ -8486,6 +8488,8 @@
 "https://gamejobs.co/Senior-Software-Engineer-Graphics-at-2K-6160": "2026-12-15",
 "https://gamejobs.co/Senior-Software-Engineer-I-at-Zynga-797": "2026-12-14",
 "https://gamejobs.co/Senior-Software-Engineer-IAM-at-Roblox": "2026-12-03",
+"https://gamejobs.co/Senior-Software-Engineer-Infrastructure-at-Aspyr-Media": "2026-12-24",
+"https://gamejobs.co/Senior-Software-Engineer-LLM-AI-Research-at-Aspyr-Media": "2026-12-24",
 "https://gamejobs.co/Senior-Software-Engineer-League-of-Legends-at-Riot-Games-3008": "2026-12-17",
 "https://gamejobs.co/Senior-Software-Engineer-Matchmaking-at-Roblox-7359": "2026-12-16",
 "https://gamejobs.co/Senior-Software-Engineer-Notifications-at-Roblox-1453": "2026-12-09",
@@ -34008,16 +34012,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798145161,
+"DevQuest": 1798148761,
 "GrackleHQ": 1798147906,
-"Remote OK": 1798145286
+"Remote OK": 1798148881
 },
 "pending": [],
 "last_digest": 1798138184
