@@ -1610,6 +1610,7 @@
 "garena-J02224879": "2026-12-21",
 "garena-J02225285": "2026-12-22",
 "garena-J02225871": "2026-12-23",
+"garena-J02225909": "2026-12-24",
 "ggg-customer-support": "2026-12-19",
 "ggg-vfx-artist-games": "2026-12-19",
 "ggg-web-programmer": "2026-12-19",
@@ -2171,6 +2172,8 @@
 "gh-neteasegames-5307678007": "2026-12-19",
 "gh-neteasegames-5309032007": "2026-12-19",
 "gh-neteasegames-5313914007": "2026-12-19",
+"gh-neteasegames-5324115007": "2026-12-24",
+"gh-neteasegames-5324116007": "2026-12-24",
 "gh-nex-4928723008": "2026-12-19",
 "gh-nex-4988440008": "2026-12-19",
 "gh-nex-5031452008": "2026-12-19",
@@ -17172,6 +17175,13 @@
 "garena|associategameoperationsantihackoperationscontract": [
 "DevQuest",
 "2026-12-03"
+],
+"garena|associategraphicdesigner": [
+"DevQuest",
+"2026-12-24",
+[
+"singapore"
+]
 ],
 "garena|associatemarketingsocialmedia": [
 "DevQuest",
@@ -33928,9 +33938,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1798076763,
+"DevQuest": 1798080363,
 "GrackleHQ": 1798079500,
-"Remote OK": 1798076894
+"Remote OK": 1798080487
 },
 "pending": [],
 "last_digest": 1798060710
