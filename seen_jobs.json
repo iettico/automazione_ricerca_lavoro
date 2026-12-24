@@ -9469,6 +9469,9 @@
 "https://gracklehq.com/rd/386182": "2026-12-23",
 "https://gracklehq.com/rd/386183": "2026-12-23",
 "https://gracklehq.com/rd/386184": "2026-12-23",
+"https://gracklehq.com/rd/386185": "2026-12-24",
+"https://gracklehq.com/rd/386186": "2026-12-24",
+"https://gracklehq.com/rd/386187": "2026-12-24",
 "https://gracklehq.com/rd/386233": "2026-12-24",
 "https://gracklehq.com/rd/386234": "2026-12-24",
 "https://gracklehq.com/rd/386235": "2026-12-24",
@@ -9500,7 +9503,8 @@
 "https://gracklehq.com/rd/386261": "2026-12-24",
 "https://gracklehq.com/rd/386262": "2026-12-24",
 "https://gracklehq.com/rd/386263": "2026-12-24",
-"https://gracklehq.com/rd/386264": "2026-12-24"
+"https://gracklehq.com/rd/386264": "2026-12-24",
+"https://gracklehq.com/rd/386265": "2026-12-24"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -33996,11 +34000,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798137962,
-"GrackleHQ": 1798138907,
+"GrackleHQ": 1798140715,
 "Remote OK": 1798138103
 },
 "pending": [],
