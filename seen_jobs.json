@@ -7492,6 +7492,7 @@
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-5915": "2026-12-15",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
 "https://gamejobs.co/Associate-Games-Designer-at-Aristocrat": "2026-12-09",
+"https://gamejobs.co/Associate-Graphic-Designer-at-Garena": "2026-12-24",
 "https://gamejobs.co/Associate-Manager-Brand-Marketing-2K-Sports-at-2K": "2026-12-18",
 "https://gamejobs.co/Associate-Manager-Community-Team-Assassin-s-Creed-at-Ubisoft-201": "2026-12-16",
 "https://gamejobs.co/Associate-Manager-Community-Team-at-Ubisoft-344": "2026-12-09",
@@ -33938,10 +33939,6 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
