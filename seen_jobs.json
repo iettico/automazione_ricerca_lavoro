@@ -1611,6 +1611,8 @@
 "garena-J02225285": "2026-12-22",
 "garena-J02225871": "2026-12-23",
 "garena-J02225909": "2026-12-24",
+"garena-J02226051": "2026-12-24",
+"garena-J02226109": "2026-12-24",
 "ggg-customer-support": "2026-12-19",
 "ggg-vfx-artist-games": "2026-12-19",
 "ggg-web-programmer": "2026-12-19",
@@ -1758,6 +1760,7 @@
 "gh-aspyrmediainc-6265270004": "2026-12-19",
 "gh-aspyrmediainc-6270659004": "2026-12-19",
 "gh-aspyrmediainc-6271355004": "2026-12-19",
+"gh-aspyrmediainc-6306688004": "2026-12-24",
 "gh-atariinc-5365269008": "2026-12-19",
 "gh-atariinc-5399441008": "2026-12-19",
 "gh-atariinc-5414807008": "2026-12-19",
@@ -34000,16 +34003,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798137962,
+"DevQuest": 1798141558,
 "GrackleHQ": 1798140715,
-"Remote OK": 1798138103
+"Remote OK": 1798141689
 },
 "pending": [],
 "last_digest": 1798138184
