@@ -4123,6 +4123,7 @@
 "hrmos-square-enix-210103016": "2026-12-19",
 "hrmos-square-enix-210103019": "2026-12-19",
 "hrmos-square-enix-220100002": "2026-12-19",
+"hrmos-square-enix-220100003": "2026-12-24",
 "hrmos-square-enix-230100006": "2026-12-19",
 "hrmos-square-enix-230100007": "2026-12-19",
 "hrmos-square-enix-230100009": "2026-12-19",
@@ -33941,14 +33942,18 @@
 "alerted": true
 },
 "SGDA Svizzera": {
+"failures": 2,
+"alerted": false
+},
+"GrackleHQ": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798087558,
-"GrackleHQ": 1798088508,
-"Remote OK": 1798087693
+"DevQuest": 1798091165,
+"GrackleHQ": 1798091248,
+"Remote OK": 1798091414
 },
 "pending": [],
 "last_digest": 1798060710
