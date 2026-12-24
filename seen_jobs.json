@@ -8512,6 +8512,7 @@
 "https://gamejobs.co/Senior-Technical-Animator-at-Shapefarm-26": "2026-12-11",
 "https://gamejobs.co/Senior-Technical-Artist-Environments-at-Skybox-Labs": "2026-12-15",
 "https://gamejobs.co/Senior-Technical-Artist-Generalist-at-Skybox-Labs-6964": "2026-12-15",
+"https://gamejobs.co/Senior-Technical-Artist-Generalist-at-Skybox-Labs-7086": "2026-12-24",
 "https://gamejobs.co/Senior-Technical-Artist-Graphics-at-Skybox-Labs-1801": "2026-12-15",
 "https://gamejobs.co/Senior-Technical-Artist-Rigging-Unpublished-R-D-Product-at-Riot-Games": "2026-12-11",
 "https://gamejobs.co/Senior-Technical-Artist-at-LightSpeed-Studios-2853": "2026-12-04",
@@ -34007,11 +34008,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798145161,
-"GrackleHQ": 1798145238,
+"GrackleHQ": 1798147906,
 "Remote OK": 1798145286
 },
 "pending": [],
