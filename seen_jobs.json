@@ -5102,6 +5102,7 @@
 "nekki-tech-art-spine": "2026-12-19",
 "nekki-technical-game-designer-3c-camera": "2026-12-23",
 "nekki-technical-game-designer-4": "2026-12-11",
+"nekki-unreal-engine-developer": "2026-12-24",
 "ob-obsidian-21Ud1IGKcj-general-application": "2026-12-19",
 "ob-obsidian-X6taER0xDK-it-director": "2026-12-18",
 "ob-obsidian-xOGDWFZmyi-senior-gameplay-engineer-contract-to-fte": "2026-12-19",
@@ -5196,6 +5197,7 @@
 "owlcat-302": "2026-12-23",
 "owlcat-303": "2026-12-22",
 "owlcat-304": "2026-12-24",
+"owlcat-305": "2026-12-24",
 "personio-airbornstudios-2846358": "2026-12-19",
 "personio-gvc2u-2812941": "2026-12-19",
 "personio-gvc2u-2812964": "2026-12-19",
@@ -33971,12 +33973,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798116363,
-"GrackleHQ": 1798117317,
-"Remote OK": 1798116483
+"DevQuest": 1798119964,
+"GrackleHQ": 1798120049,
+"Remote OK": 1798120220
 },
 "pending": [],
 "last_digest": 1798114712
