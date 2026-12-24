@@ -3190,6 +3190,7 @@
 "gh-scopely-5517242008": "2026-12-23",
 "gh-scopely-5519127008": "2026-12-23",
 "gh-scopely-5519128008": "2026-12-23",
+"gh-scopely-5519200008": "2026-12-24",
 "gh-singularitysix-8918115002": "2026-12-20",
 "gh-singularitysix-8918239002": "2026-12-20",
 "gh-singularitysix-8930493002": "2026-12-20",
@@ -4969,6 +4970,7 @@
 "lever-xsolla-ed247956-f43a-48d4-8385-64c2d6e45001": "2026-12-19",
 "lever-xsolla-edc9a5f4-4162-4989-932c-4ebf28707783": "2026-12-19",
 "lever-xsolla-ee949808-4794-443f-8772-c1f2087e4fee": "2026-12-19",
+"lever-xsolla-efdc3f6a-3eed-4460-a260-038f28efcf47": "2026-12-24",
 "lever-xsolla-f09f1562-aacf-4923-aab5-56fda58a6e4b": "2026-12-19",
 "lever-xsolla-f1c5d5ca-04ff-482e-87af-405e4a1414c8": "2026-12-19",
 "lever-xsolla-f39ad965-50d7-447c-9820-463a5818c9b8": "2026-12-19",
@@ -33958,12 +33960,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798109169,
-"GrackleHQ": 1798110112,
-"Remote OK": 1798109289
+"DevQuest": 1798112761,
+"GrackleHQ": 1798112837,
+"Remote OK": 1798113002
 },
 "pending": [],
 "last_digest": 1798109369
