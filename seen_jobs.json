@@ -7790,6 +7790,7 @@
 "https://gamejobs.co/Gestionnaire-de-projet-Conception-et-construction-Project-Manager-Design-and-Construction-at-Unity": "2026-12-06",
 "https://gamejobs.co/Gift-Card-Expansion-Lead-APAC-at-Xsolla": "2026-12-10",
 "https://gamejobs.co/Gift-Card-Expansion-Lead-LatAm-at-Xsolla": "2026-12-10",
+"https://gamejobs.co/Global-Influencer-Creator-Partnerships-at-NetEase": "2026-12-24",
 "https://gamejobs.co/Global-Integrated-Marketing-Manager-NBA-2K-at-2K-9330": "2026-12-18",
 "https://gamejobs.co/Go-to-Market-Manager-The-Crew-Motorfest-W-M-NB-at-Ubisoft": "2026-12-21",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-4341": "2026-12-03",
@@ -8354,6 +8355,7 @@
 "https://gamejobs.co/Senior-Manager-Publishing-Product-Management-TFT-at-Riot-Games": "2026-12-18",
 "https://gamejobs.co/Senior-Manager-Quality-Assurance-QA-at-Riot-Games": "2026-12-18",
 "https://gamejobs.co/Senior-Manager-Store-Promotions-Strategy-at-Sony-Playstation": "2026-12-04",
+"https://gamejobs.co/Senior-Manager-Trust-Safety-Engineering-at-Chess-com": "2026-12-24",
 "https://gamejobs.co/Senior-Manager-Worldwide-Mobile-Platform-Partnerships-at-Blizzard-Entertainment": "2026-12-10",
 "https://gamejobs.co/Senior-Manual-Software-Tester-Remote-at-Side": "2026-12-10",
 "https://gamejobs.co/Senior-Marketing-Analyst-at-Hyperhug": "2026-12-18",
@@ -8363,6 +8365,7 @@
 "https://gamejobs.co/Senior-Materials-Artist-at-31st-Union-9773": "2026-12-23",
 "https://gamejobs.co/Senior-Merchandise-Manager-at-Jagex": "2026-12-04",
 "https://gamejobs.co/Senior-Mission-Designer-STARCRAFT-at-Blizzard-Entertainment": "2026-12-07",
+"https://gamejobs.co/Senior-Monetization-Designer-at-NetEase": "2026-12-24",
 "https://gamejobs.co/Senior-Narrative-Designer-Ember-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Senior-Narrative-Designer-Unannounced-Game-at-Supercell": "2026-12-09",
 "https://gamejobs.co/Senior-Narrative-Designer-at-CD-Projekt-1681": "2026-12-21",
@@ -33935,11 +33938,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798080363,
-"GrackleHQ": 1798079500,
+"GrackleHQ": 1798081314,
 "Remote OK": 1798080487
 },
 "pending": [],
