@@ -2354,6 +2354,7 @@
 "gh-pokemoncareers-7859838003": "2026-12-19",
 "gh-pokemoncareers-7982463003": "2026-12-19",
 "gh-pokemoncareers-7984872003": "2026-12-19",
+"gh-pokemoncareers-7990262003": "2026-12-24",
 "gh-pokemoncareers-8001102003": "2026-12-03",
 "gh-pokemoncareers-8001149003": "2026-12-19",
 "gh-pokemoncareers-8008570003": "2026-12-19",
@@ -7417,11 +7418,14 @@
 "https://gamejobs.co/AI-Content-Intern-at-Homa": "2026-12-18",
 "https://gamejobs.co/AI-Developer-Platform-Games-at-Atari": "2026-12-21",
 "https://gamejobs.co/AI-Engineer-Intern-Project-Talking-Toy-at-Gameloft-3225": "2026-12-09",
+"https://gamejobs.co/AI-Full-Stack-Engineer-at-Garena": "2026-12-24",
 "https://gamejobs.co/AI-Game-Creator-Art-at-Tripledot-Studios": "2026-12-18",
 "https://gamejobs.co/AI-Game-Designer-at-Vira-Games": "2026-12-04",
 "https://gamejobs.co/AI-Game-Engine-Engineer-at-Garena": "2026-12-16",
 "https://gamejobs.co/AI-Gamedev-Agents-Engineer-at-Vira-Games": "2026-12-16",
 "https://gamejobs.co/AI-Model-Product-Manager-Data-Evaluation-at-Garena": "2026-12-16",
+"https://gamejobs.co/AI-Product-Operations-at-Garena": "2026-12-24",
+"https://gamejobs.co/AI-Product-Strategy-and-Management-at-Garena": "2026-12-24",
 "https://gamejobs.co/AI-Strategic-Project-Manager-Intern-at-Homa": "2026-12-18",
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord": "2026-12-11",
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord-6556": "2026-12-15",
@@ -7987,6 +7991,7 @@
 "https://gamejobs.co/Machine-Learning-Game-Tech-Developer-at-CD-Projekt": "2026-12-04",
 "https://gamejobs.co/Machine-Learning-Game-Tech-Developer-at-CD-Projekt-455": "2026-12-19",
 "https://gamejobs.co/Machine-Learning-Research-Engineer-Graphics-Compute-Accel-at-Apple": "2026-12-22",
+"https://gamejobs.co/Machine-Learning-Research-Engineer-at-Garena": "2026-12-24",
 "https://gamejobs.co/Major-Incident-and-Problem-Manager-at-Aristocrat": "2026-12-17",
 "https://gamejobs.co/Manager-Customer-Experience-at-Rockstar": "2026-12-16",
 "https://gamejobs.co/Manager-Data-Center-at-Take-Two-Interactive": "2026-12-18",
@@ -17179,6 +17184,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"garena|aifullstackengineer": [
+"GameJobs.co",
+"2026-12-24",
+[
+"singapore"
+]
+],
 "garena|aiproductengineer": [
 "DevQuest",
 "2026-12-03"
@@ -17381,6 +17393,13 @@
 "garena|linguisticspecialistkoreancontract": [
 "DevQuest",
 "2026-12-03"
+],
+"garena|machinelearningresearchengineer": [
+"GameJobs.co",
+"2026-12-24",
+[
+"singapore"
+]
 ],
 "garena|marketingandcommunityspecialistcontract": [
 "DevQuest",
@@ -33980,10 +33999,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1798134361,
+"DevQuest": 1798137962,
 "GrackleHQ": 1798137100,
-"Remote OK": 1798134609
+"Remote OK": 1798138103
 },
 "pending": [],
-"last_digest": 1798114712
+"last_digest": 1798138184
 }
