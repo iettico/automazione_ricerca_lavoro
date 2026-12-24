@@ -8458,6 +8458,7 @@
 "https://gamejobs.co/Senior-Salesforce-Developer-at-Innovecs-Games": "2026-12-09",
 "https://gamejobs.co/Senior-Salesforce-Developer-at-Innovecs-Games-9567": "2026-12-16",
 "https://gamejobs.co/Senior-Security-Software-Engineer-Enterprise-IAM-at-Roblox": "2026-12-09",
+"https://gamejobs.co/Senior-Software-Eng-at-Sony-Playstation-9178": "2026-12-24",
 "https://gamejobs.co/Senior-Software-Engineer-Account-Authentication-at-Roblox-9319": "2026-12-11",
 "https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-App-Performance-at-Roblox-8850": "2026-12-08",
@@ -33976,19 +33977,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798134361,
-"GrackleHQ": 1798134441,
+"GrackleHQ": 1798137100,
 "Remote OK": 1798134609
 },
 "pending": [],
