@@ -7632,6 +7632,7 @@
 "https://gamejobs.co/D%c3%a9veloppeuse-d%c3%a9veloppeur-Web-Esport-Rainbow-Six-Siege-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/D2C-Payments-Lead-at-Scopely": "2026-12-20",
 "https://gamejobs.co/D2C-Payments-Lead-at-Scopely-1434": "2026-12-20",
+"https://gamejobs.co/DARELARK-Studio-QA%eb%8b%b4%eb%8b%b9%ec%9e%90-%ec%9d%b8%ed%84%b4-at-Neowiz": "2026-12-24",
 "https://gamejobs.co/Data-Analyst-Team-Lead-equivalent-role-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Data-Analyst-The-Division-2-at-Ubisoft": "2026-12-16",
 "https://gamejobs.co/Data-Analyst-at-Ubisoft-8790": "2026-12-09",
@@ -8124,6 +8125,7 @@
 "https://gamejobs.co/Production-Manager-at-Ubisoft-4875": "2026-12-17",
 "https://gamejobs.co/Production-Planner-at-The-Pok%c3%a9mon-Company-International-1275": "2026-12-03",
 "https://gamejobs.co/Program-Manager-Licensed-Consumer-Products-at-Hasbro": "2026-12-07",
+"https://gamejobs.co/Program-Manager-Shop-Builder-at-Xsolla": "2026-12-24",
 "https://gamejobs.co/Programmer-Manager-at-Paradox-Interactive": "2026-12-07",
 "https://gamejobs.co/Programmeur-Unreal-Engine-interm%c3%a9diaire-%c3%a0-senior-at-Devoted-Studios": "2026-12-12",
 "https://gamejobs.co/Programmeur-euse-Anti-triche-March-of-Giants-at-Ubisoft-2153": "2026-12-16",
@@ -8368,6 +8370,7 @@
 "https://gamejobs.co/Senior-Manager-Store-Promotions-Strategy-at-Sony-Playstation": "2026-12-04",
 "https://gamejobs.co/Senior-Manager-Trust-Safety-Engineering-at-Chess-com": "2026-12-24",
 "https://gamejobs.co/Senior-Manager-Worldwide-Mobile-Platform-Partnerships-at-Blizzard-Entertainment": "2026-12-10",
+"https://gamejobs.co/Senior-Manager-of-Game-Economy-Yahtzee-With-Buddies-at-Scopely": "2026-12-24",
 "https://gamejobs.co/Senior-Manual-Software-Tester-Remote-at-Side": "2026-12-10",
 "https://gamejobs.co/Senior-Marketing-Analyst-at-Hyperhug": "2026-12-18",
 "https://gamejobs.co/Senior-Marketing-Manager-w-d-m-at-Hologate": "2026-12-18",
@@ -20806,6 +20809,13 @@
 "neowiz|corporatebrandstrategist": [
 "DevQuest",
 "2026-12-03"
+],
+"neowiz|darelarkstudioqa": [
+"GameJobs.co",
+"2026-12-24",
+[
+"neowiz"
+]
 ],
 "neowiz|linguist": [
 "DevQuest",
@@ -33972,5 +33982,5 @@
 "Remote OK": 1798113002
 },
 "pending": [],
-"last_digest": 1798109369
+"last_digest": 1798114712
 }
