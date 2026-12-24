@@ -2386,6 +2386,8 @@
 "gh-pokemoncareers-8210770003": "2026-12-19",
 "gh-pokemoncareers-8214343003": "2026-12-19",
 "gh-pokemoncareers-8219777003": "2026-12-03",
+"gh-pokemoncareers-8227862003": "2026-12-24",
+"gh-pokemoncareers-8227864003": "2026-12-24",
 "gh-pokemoncareers-8231185003": "2026-12-18",
 "gh-pokemoncareers-8242677003": "2026-12-23",
 "gh-ravenwakegames-8381898002": "2026-12-19",
@@ -34012,12 +34014,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798148761,
-"GrackleHQ": 1798149722,
-"Remote OK": 1798148881
+"DevQuest": 1798152357,
+"GrackleHQ": 1798152439,
+"Remote OK": 1798152488
 },
 "pending": [],
 "last_digest": 1798138184
