@@ -7977,6 +7977,7 @@
 "https://gamejobs.co/Localization-Specialist-English-to-Russian-Project-Based-at-Side": "2026-12-21",
 "https://gamejobs.co/Localization-Specialist-Japanese-to-English-Remote-at-Side": "2026-12-21",
 "https://gamejobs.co/Localization-manager-at-Side": "2026-12-16",
+"https://gamejobs.co/Logistics-Operations-Partner-at-Aristocrat": "2026-12-24",
 "https://gamejobs.co/ML-Engineer-at-Epic-Games-7939": "2026-12-18",
 "https://gamejobs.co/Machine-Learning-Engineer-Feed-Recommendation-at-AppLovin": "2026-12-18",
 "https://gamejobs.co/Machine-Learning-Game-Tech-Developer-at-CD-Projekt": "2026-12-04",
@@ -9607,7 +9608,7 @@
 "https://ingamejob.com/en/job/ua-manager-18": "2026-12-03",
 "https://ingamejob.com/en/job/unity-developer-447": "2026-12-11",
 "https://ingamejob.com/en/job/unity-tech-lead-13": "2026-12-03",
-"https://ingamejob.com/en/job/unreal-developer-6": "2026-12-03",
+"https://ingamejob.com/en/job/unreal-developer-6": "2026-12-24",
 "https://ingamejob.com/en/job/user-acquisition-manager-107": "2026-12-23",
 "https://ingamejob.com/en/job/user-acquisition-manager-122": "2026-12-11",
 "https://ingamejob.com/en/job/uxui-designer-40": "2026-12-17",
@@ -33970,15 +33971,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798112761,
-"GrackleHQ": 1798112837,
+"GrackleHQ": 1798115500,
 "Remote OK": 1798113002
 },
 "pending": [],
