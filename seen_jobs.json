@@ -3427,6 +3427,7 @@
 "gh-sonyinteractiveentertainmentglobal-6282010004": "2026-12-23",
 "gh-sonyinteractiveentertainmentglobal-6282401004": "2026-12-23",
 "gh-sonyinteractiveentertainmentglobal-6284008004": "2026-12-22",
+"gh-sonyinteractiveentertainmentglobal-6286139004": "2026-12-24",
 "gh-sonyinteractiveentertainmentglobal-6288445004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6288750004": "2026-12-18",
 "gh-sonyinteractiveentertainmentglobal-6290628004": "2026-12-23",
@@ -33975,12 +33976,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798130766,
-"GrackleHQ": 1798131713,
-"Remote OK": 1798130891
+"DevQuest": 1798134361,
+"GrackleHQ": 1798134441,
+"Remote OK": 1798134609
 },
 "pending": [],
 "last_digest": 1798114712
