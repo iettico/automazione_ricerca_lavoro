@@ -9437,7 +9437,37 @@
 "https://gracklehq.com/rd/386181": "2026-12-23",
 "https://gracklehq.com/rd/386182": "2026-12-23",
 "https://gracklehq.com/rd/386183": "2026-12-23",
-"https://gracklehq.com/rd/386184": "2026-12-23"
+"https://gracklehq.com/rd/386184": "2026-12-23",
+"https://gracklehq.com/rd/386233": "2026-12-24",
+"https://gracklehq.com/rd/386234": "2026-12-24",
+"https://gracklehq.com/rd/386235": "2026-12-24",
+"https://gracklehq.com/rd/386236": "2026-12-24",
+"https://gracklehq.com/rd/386237": "2026-12-24",
+"https://gracklehq.com/rd/386238": "2026-12-24",
+"https://gracklehq.com/rd/386239": "2026-12-24",
+"https://gracklehq.com/rd/386240": "2026-12-24",
+"https://gracklehq.com/rd/386241": "2026-12-24",
+"https://gracklehq.com/rd/386242": "2026-12-24",
+"https://gracklehq.com/rd/386243": "2026-12-24",
+"https://gracklehq.com/rd/386244": "2026-12-24",
+"https://gracklehq.com/rd/386245": "2026-12-24",
+"https://gracklehq.com/rd/386246": "2026-12-24",
+"https://gracklehq.com/rd/386247": "2026-12-24",
+"https://gracklehq.com/rd/386248": "2026-12-24",
+"https://gracklehq.com/rd/386249": "2026-12-24",
+"https://gracklehq.com/rd/386250": "2026-12-24",
+"https://gracklehq.com/rd/386251": "2026-12-24",
+"https://gracklehq.com/rd/386252": "2026-12-24",
+"https://gracklehq.com/rd/386253": "2026-12-24",
+"https://gracklehq.com/rd/386254": "2026-12-24",
+"https://gracklehq.com/rd/386255": "2026-12-24",
+"https://gracklehq.com/rd/386256": "2026-12-24",
+"https://gracklehq.com/rd/386257": "2026-12-24",
+"https://gracklehq.com/rd/386258": "2026-12-24",
+"https://gracklehq.com/rd/386259": "2026-12-24",
+"https://gracklehq.com/rd/386260": "2026-12-24",
+"https://gracklehq.com/rd/386261": "2026-12-24",
+"https://gracklehq.com/rd/386262": "2026-12-24"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -33895,16 +33925,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798073174,
-"GrackleHQ": 1798074987,
-"Remote OK": 1798073301
+"DevQuest": 1798076763,
+"GrackleHQ": 1798076842,
+"Remote OK": 1798076894
 },
 "pending": [],
 "last_digest": 1798060710
