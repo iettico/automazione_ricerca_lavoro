@@ -9491,7 +9491,8 @@
 "https://gracklehq.com/rd/386260": "2026-12-24",
 "https://gracklehq.com/rd/386261": "2026-12-24",
 "https://gracklehq.com/rd/386262": "2026-12-24",
-"https://gracklehq.com/rd/386263": "2026-12-24"
+"https://gracklehq.com/rd/386263": "2026-12-24",
+"https://gracklehq.com/rd/386264": "2026-12-24"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -33974,14 +33975,14 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798119964,
-"GrackleHQ": 1798120049,
+"GrackleHQ": 1798122711,
 "Remote OK": 1798120220
 },
 "pending": [],
