@@ -1,14 +1,4 @@
 data_utc,sito,titolo,studio,luogo,motivo,link
-2026-12-08 02:31,DevQuest,[AI Frontier Div.] Senior Product Designer (10년 이상),KRAFTON,Seoul,parola esclusa 'Senior',https://devquest.gg/job/krafton-5228
-2026-12-08 02:31,DevQuest,[Global Creative Div.] Senior Art Director (7년 이상 / 계약직),KRAFTON,Seoul,parola esclusa 'Senior',https://devquest.gg/job/krafton-5232
-2026-12-08 02:31,DevQuest,[AI Research Div.] ML Infrastructure Engineer (5년 이하),KRAFTON,Seoul,luogo escluso: Seoul,https://devquest.gg/job/krafton-5229
-2026-12-08 02:31,DevQuest,プロジェクトマネージャー（商品開発・生産進行管理）,Square Enix (Japan),"Tokyo, Japan",parola esclusa 'Lead',https://devquest.gg/job/hrmos-square-enix-230100015
-2026-12-08 03:31,DevQuest,[LiveOps Team] Product Lead (Based in HCMC),Amanotes,"Ho Chi Minh City, Vietnam",parola esclusa 'Lead',https://devquest.gg/job/lever-amanotes-9c9416dd-bff1-4cf8-a4a7-b11150e37526
-2026-12-08 03:31,DevQuest,Multimedia Designer - for Mobile Music Game (Based in HCM),Amanotes,"Ho Chi Minh City, Vietnam","luogo escluso: Ho Chi Minh City, Vietnam",https://devquest.gg/job/lever-amanotes-4524a726-14ff-4f9c-844f-5ec43b22bfc5
-2026-12-08 03:31,DevQuest,Senior Character Artist,Electronic Arts (HQ),"Kuala Lumpur, Malaysia; Kuala Lumpur, Malaysia, Wilayah Persekutuan Kuala Lumpur",parola esclusa 'Senior',https://devquest.gg/job/av-ea-216840
-2026-12-08 03:31,DevQuest,Character Artist II,Electronic Arts (HQ),"Kuala Lumpur, Malaysia; Kuala Lumpur, Malaysia, Wilayah Persekutuan Kuala Lumpur",richiede 4+ anni,https://devquest.gg/job/av-ea-216844
-2026-12-08 03:32,GameJobs.co,"Senior Technical Support Specialist, Store Systems",Sandbox VR,"Vancouver, British Columbia",parola esclusa 'Senior',https://gamejobs.co/Senior-Technical-Support-Specialist-Store-Systems-at-Sandbox-VR
-2026-12-08 03:46,GameJobs.co,[네오위즈] 총무 담당자 (Employee Experience / 계약직),Neowiz,NEOWIZ,nessuna keyword,https://gamejobs.co/%eb%84%a4%ec%98%a4%ec%9c%84%ec%a6%88-%ec%b4%9d%eb%ac%b4-%eb%8b%b4%eb%8b%b9%ec%9e%90-Employee-Experience-%ea%b3%84%ec%95%bd%ec%a7%81-at-Neowiz
 2026-12-08 04:02,GameJobs.co,Workday Systems Analyst,Full Sail University,"Winter Park, FL",nessuna keyword,https://gamejobs.co/Workday-Systems-Analyst-at-Full-Sail-University
 2026-12-08 04:19,Keywords Studios (studio),Audio Director,Keywords Studios,"Melbourne, VIC, Australia",parola esclusa 'Director',https://jobs.smartrecruiters.com/Keywordsstudios/744000165903439
 2026-12-08 04:31,DevQuest,Audio Director,Keywords Studios,"Melbourne, Australia",parola esclusa 'Director',https://devquest.gg/job/sr-KeywordsStudios-744000165903439
@@ -2999,3 +2989,13 @@ data_utc,sito,titolo,studio,luogo,motivo,link
 2026-12-24 22:46,DevQuest,Information Security Incident Response Engineer,The Pokémon Company,"Bellevue, Washington, United States",nessuna keyword,https://devquest.gg/job/gh-pokemoncareers-8227862003
 2026-12-25 00:31,GameJobs.co,Cloud Security Engineer,The Pokémon Company International,"Bellevue, WA",nessuna keyword,https://gamejobs.co/Cloud-Security-Engineer-at-The-Pok%c3%a9mon-Company-International-8893
 2026-12-25 00:31,GameJobs.co,Information Security Incident Response Engineer,The Pokémon Company International,"Bellevue, WA",nessuna keyword,https://gamejobs.co/Information-Security-Incident-Response-Engineer-at-The-Pok%c3%a9mon-Company-International
+2026-12-25 00:46,DevQuest,Client Partner / Account Manager – Aura from Unity,Unity,"Beijing, China","luogo escluso: Beijing, China",https://devquest.gg/job/wd-unity-JOBREQ-2616844
+2026-12-25 00:46,DevQuest,"Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)",Xsolla,"Montreal; Baku; Kuala Lumpur; London, United Kingdom; Serbia",parola esclusa 'Senior',https://devquest.gg/job/lever-xsolla-55a57577-993f-4cf4-bdbb-27219e761584
+2026-12-25 00:46,DevQuest,Detection Engineer (Mid-level / Senior),Xsolla,"Montreal; Baku; Kuala Lumpur; London, United Kingdom; Serbia",parola esclusa 'Senior',https://devquest.gg/job/lever-xsolla-aae7e509-575c-4c60-a216-c7a30f997871
+2026-12-25 00:46,DevQuest,DevSecOps Engineer (Mid-level / Senior),Xsolla,"Montreal; Baku; Kuala Lumpur; London, United Kingdom; Serbia",parola esclusa 'Senior',https://devquest.gg/job/lever-xsolla-24e21ad5-573d-4ae0-9356-950ce61d0bc7
+2026-12-25 00:46,DevQuest,Application Security Engineer (Mid-level / Senior),Xsolla,"Montreal; Baku; Kuala Lumpur; London, United Kingdom; Serbia",parola esclusa 'Senior',https://devquest.gg/job/lever-xsolla-1088ba62-a43d-4bf5-bb2a-ed3946047eba
+2026-12-25 00:47,GameJobs.co,Sr Tech Lead - Cyber Security Engineer,Aristocrat,"Gurugram, India",parola esclusa 'Sr',https://gamejobs.co/Sr-Tech-Lead-Cyber-Security-Engineer-at-Aristocrat-7144
+2026-12-25 00:47,GameJobs.co,Application Security Engineer (Mid-level / Senior),Xsolla,"Montreal, Quebec",parola esclusa 'Senior',https://gamejobs.co/Application-Security-Engineer-Mid-level-Senior-at-Xsolla
+2026-12-25 00:47,GameJobs.co,Detection Engineer (Mid-level / Senior),Xsolla,"Montreal, Quebec",parola esclusa 'Senior',https://gamejobs.co/Detection-Engineer-Mid-level-Senior-at-Xsolla
+2026-12-25 00:47,GameJobs.co,DevSecOps Engineer (Mid-level / Senior),Xsolla,"Montreal, Quebec",parola esclusa 'Senior',https://gamejobs.co/DevSecOps-Engineer-Mid-level-Senior-at-Xsolla
+2026-12-25 00:47,GameJobs.co,"Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)",Xsolla,"Montreal, Quebec",parola esclusa 'Senior',https://gamejobs.co/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior-at-Xsolla
