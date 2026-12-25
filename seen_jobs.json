@@ -7428,6 +7428,9 @@
 "https://gamejobs.co/2027-Machine-Learning-Engineer-Early-Career-at-Roblox": "2026-12-16",
 "https://gamejobs.co/2027-Security-Software-Engineer-Early-Career-at-Roblox": "2026-12-16",
 "https://gamejobs.co/2027-Software-Engineer-Rendering-Early-Career-at-Roblox": "2026-12-16",
+"https://gamejobs.co/2027-Summer-Co-Ops-Data-Analytics-Demonware-at-Activision": "2026-12-25",
+"https://gamejobs.co/2027-Summer-Co-Ops-Software-Development-Demonware-at-Activision": "2026-12-25",
+"https://gamejobs.co/2027-Summer-Co-Ops-Software-Development-Demonware-at-Activision-5279": "2026-12-25",
 "https://gamejobs.co/2D-Animator-at-Dynamite-Games": "2026-12-11",
 "https://gamejobs.co/2D-Animator-at-Playrix": "2026-12-11",
 "https://gamejobs.co/2D-UI-Artist-Midcore-Game-at-Voodoo": "2026-12-11",
@@ -7527,6 +7530,7 @@
 "https://gamejobs.co/Assoc-Engineer-NTD-at-Nintendo": "2026-12-18",
 "https://gamejobs.co/Associate-Backend-Engineer-at-Rushdown-Studios": "2026-12-07",
 "https://gamejobs.co/Associate-Community-Director-Directeur-rice-de-communaut%c3%a9-associ%c3%a9-e-Dead-By-Daylight-at-Behaviour-Interactive": "2026-12-17",
+"https://gamejobs.co/Associate-Content-Artist-at-Activision": "2026-12-25",
 "https://gamejobs.co/Associate-Creative-Manager-at-Hasbro": "2026-12-11",
 "https://gamejobs.co/Associate-Creative-Producer-Digital-Licensing-Mobile-Gaming-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/Associate-Director-Counsel-IP-Enforcement-at-Take-Two-Interactive": "2026-12-16",
@@ -7553,6 +7557,9 @@
 "https://gamejobs.co/Automation-Technical-Lead-at-Side": "2026-12-11",
 "https://gamejobs.co/Backend-Developer-Web-Game-Infrastructure-Contract-PRELOADED-at-Preloaded-7038": "2026-12-17",
 "https://gamejobs.co/Backend-Engineer-at-Rushdown-Studios": "2026-12-15",
+"https://gamejobs.co/Beenox-%c3%89t%c3%a9-2027-Stagiaire-en-programmation-et-automatisation-at-Activision": "2026-12-25",
+"https://gamejobs.co/Beenox-Stage-%c3%89t%c3%a9-2027-Programmation-en-Jouabilit%c3%a9-at-Activision": "2026-12-25",
+"https://gamejobs.co/Beenox-Stage-%c3%89t%c3%a9-2027-Stagiaire-artiste-UI-at-Activision": "2026-12-25",
 "https://gamejobs.co/Brand-Art-Director-at-CD-Projekt-6554": "2026-12-17",
 "https://gamejobs.co/Brand-Campaign-Manager-W-M-NB-at-Ubisoft": "2026-12-17",
 "https://gamejobs.co/Brand-Creative-Expert-at-CD-Projekt-5700": "2026-12-17",
@@ -8035,6 +8042,7 @@
 "https://gamejobs.co/Manager-Infrastructure-Platform-Engineering-at-Team17": "2026-12-21",
 "https://gamejobs.co/Manager-Logistics-Data-Analytics-at-Hasbro": "2026-12-17",
 "https://gamejobs.co/Manager-Master-Data-and-Reporting-Governance-at-Activision": "2026-12-11",
+"https://gamejobs.co/Manager-Senior-Manager-Strategy-Operations-at-Activision": "2026-12-25",
 "https://gamejobs.co/Manager-Sr-Manager-Partnerships-Japan-at-Xsolla": "2026-12-04",
 "https://gamejobs.co/Manager-Test-at-2K": "2026-12-04",
 "https://gamejobs.co/Manufacturing-Engineer-at-Aristocrat-1742": "2026-12-09",
@@ -8663,6 +8671,10 @@
 "https://gamejobs.co/Staff-Technical-Product-Manager-Runtime-AI-at-Unity": "2026-12-20",
 "https://gamejobs.co/Staff-Technical-Project-Manager-at-Sony-Playstation-8105": "2026-12-21",
 "https://gamejobs.co/Staff-UX-Designer-Design-System-at-Sony-Playstation": "2026-12-16",
+"https://gamejobs.co/Stage-Beenox-%c3%89t%c3%a9-2027-Stagiaire-en-programmation-UI-at-Activision": "2026-12-25",
+"https://gamejobs.co/Stagiaire-Programmation-de-Moteur-at-Activision": "2026-12-25",
+"https://gamejobs.co/Stagiaire-en-effets-sp%c3%a9ciaux-at-Activision": "2026-12-25",
+"https://gamejobs.co/Stagiaire-en-production-at-Activision-3945": "2026-12-25",
 "https://gamejobs.co/Statutory-Accountant-at-Kepler-Interactive": "2026-12-08",
 "https://gamejobs.co/Strategic-Project-Manager-Growth-at-Homa": "2026-12-14",
 "https://gamejobs.co/Strategic-Project-Manager-Intern-at-Homa-575": "2026-12-18",
@@ -11939,6 +11951,25 @@
 "DevQuest",
 "2026-12-03"
 ],
+"activision|2027summercoopsdataanalyticsdemonware": [
+"GameJobs.co",
+"2026-12-25",
+[
+"british",
+"columbia",
+"vancouver"
+]
+],
+"activision|2027summercoopssoftwaredevelopmentdemonware": [
+"GameJobs.co",
+"2026-12-25",
+[
+"british",
+"columbia",
+"dublin",
+"vancouver"
+]
+],
 "activision|activision2027summerinternshipsphysicalhealthsafetydataanalytics": [
 "GameJobs.co",
 "2026-12-11",
@@ -11961,6 +11992,11 @@
 "middleton"
 ]
 ],
+"activision|associatecontentartist": [
+"GameJobs.co",
+"2026-12-25",
+[]
+],
 "activision|associatecontentartistcontractsledgehammergames": [
 "GrackleHQ",
 "2026-12-16",
@@ -11979,6 +12015,13 @@
 "montreal"
 ]
 ],
+"activision|beenoxstaget2027stagiaireartisteui": [
+"GameJobs.co",
+"2026-12-25",
+[
+"quebec"
+]
+],
 "activision|beenoxstaget2027stagiaireeneffetsspciaux": [
 "GrackleHQ",
 "2026-12-19",
@@ -11991,6 +12034,29 @@
 "2026-12-19",
 [
 "montreal"
+]
+],
+"activision|stagebeenoxt2027stagiaireenprogrammationui": [
+"GameJobs.co",
+"2026-12-25",
+[
+"quebec"
+]
+],
+"activision|stagiaireeneffetsspciaux": [
+"GameJobs.co",
+"2026-12-25",
+[
+"montreal",
+"quebec"
+]
+],
+"activision|stagiaireprogrammationdemoteur": [
+"GameJobs.co",
+"2026-12-25",
+[
+"montreal",
+"quebec"
 ]
 ],
 "advantstudio|artistgeneralist3d": [
@@ -34062,5 +34128,5 @@
 "Remote OK": 1798235288
 },
 "pending": [],
-"last_digest": 1798138184
+"last_digest": 1798237130
 }
