@@ -3872,6 +3872,8 @@
 "hrmos-aiming-2310986028893249538": "2026-12-19",
 "hrmos-aiming-2326549000500584448": "2026-12-19",
 "hrmos-aiming-2341411617174667264": "2026-12-22",
+"hrmos-aiming-2341411617174667267": "2026-12-25",
+"hrmos-aiming-2341411617174667269": "2026-12-25",
 "hrmos-colorfulpalette-AA-00-info-02": "2026-12-19",
 "hrmos-colorfulpalette-AA-01-2027": "2026-12-19",
 "hrmos-colorfulpalette-AA-01-2nd": "2026-12-19",
@@ -34030,12 +34032,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798177571,
-"GrackleHQ": 1798178508,
-"Remote OK": 1798177700
+"DevQuest": 1798181159,
+"GrackleHQ": 1798181242,
+"Remote OK": 1798181405
 },
 "pending": [],
 "last_digest": 1798138184
