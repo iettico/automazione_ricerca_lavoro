@@ -3920,6 +3920,7 @@
 "hrmos-colorfulpalette-BB-02-01a": "2026-12-19",
 "hrmos-colorfulpalette-BB-02-02a": "2026-12-19",
 "hrmos-colorfulpalette-BB-02-04a": "2026-12-19",
+"hrmos-colorfulpalette-BB-02-05a": "2026-12-25",
 "hrmos-colorfulpalette-BB-03-01a": "2026-12-19",
 "hrmos-colorfulpalette-BB-03-02a": "2026-12-19",
 "hrmos-colorfulpalette-BB-06-03a": "2026-12-19",
@@ -34029,12 +34030,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798173952,
+"DevQuest": 1798177571,
 "GrackleHQ": 1798176694,
-"Remote OK": 1798174080
+"Remote OK": 1798177700
 },
 "pending": [],
 "last_digest": 1798138184
