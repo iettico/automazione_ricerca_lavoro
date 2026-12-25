@@ -7545,6 +7545,8 @@
 "https://gamejobs.co/Associate-Manager-Community-Team-at-Ubisoft-344": "2026-12-09",
 "https://gamejobs.co/Associate-Manager-Global-Events-Contingent-Contract-at-Hasbro": "2026-12-12",
 "https://gamejobs.co/Associate-Manager-Integrated-Marketing-NBA-2K-at-2K": "2026-12-18",
+"https://gamejobs.co/Associate-Producer-Audio-Post-Production-SFD-Cinematics-at-Blizzard-Entertainment": "2026-12-25",
+"https://gamejobs.co/Associate-Producer-Temp-at-Blizzard-Entertainment-4199": "2026-12-25",
 "https://gamejobs.co/Associate-Producer-at-Flix-Interactive": "2026-12-18",
 "https://gamejobs.co/Associate-Product-Marketing-Manager-at-Kwalee": "2026-12-10",
 "https://gamejobs.co/Associate-Technical-Product-Owner-at-Aristocrat-3577": "2026-12-08",
@@ -7852,6 +7854,7 @@
 "https://gamejobs.co/Go-to-Market-Manager-The-Crew-Motorfest-W-M-NB-at-Ubisoft": "2026-12-21",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-4341": "2026-12-03",
 "https://gamejobs.co/Godot-Solutions-Architect-at-W4-Games-7341": "2026-12-03",
+"https://gamejobs.co/Graphic-Designer-at-Blizzard-Entertainment-9801": "2026-12-25",
 "https://gamejobs.co/Graphics-Programmer-at-Rockstar-2010": "2026-12-21",
 "https://gamejobs.co/Group-Development-Director-at-Virtuos": "2026-12-21",
 "https://gamejobs.co/Growth-Manager-at-Agave-Games": "2026-12-21",
@@ -8459,6 +8462,7 @@
 "https://gamejobs.co/Senior-Privacy-Compliance-Operations-Specialist-at-Lucky-VR": "2026-12-03",
 "https://gamejobs.co/Senior-Producer-British-Sign-Language-at-Keywords-Studios": "2026-12-17",
 "https://gamejobs.co/Senior-Producer-Central-Production-Services-at-Absurd-Ventures": "2026-12-03",
+"https://gamejobs.co/Senior-Producer-Cinematics-Overwatch-at-Blizzard-Entertainment": "2026-12-25",
 "https://gamejobs.co/Senior-Producer-Interactive-Experiences-at-X-Studios": "2026-12-08",
 "https://gamejobs.co/Senior-Producer-Unannounced-Project-at-Scopely-5754": "2026-12-16",
 "https://gamejobs.co/Senior-Producer-at-Azra-Games-1552": "2026-12-08",
@@ -13184,6 +13188,20 @@
 [
 "boulder",
 "colorado"
+]
+],
+"blizzardentertainment|associateproduceraudiopostproductionsfdcinematics": [
+"GameJobs.co",
+"2026-12-25",
+[
+"irvine"
+]
+],
+"blizzardentertainment|associateproducertemp": [
+"GameJobs.co",
+"2026-12-25",
+[
+"irvine"
 ]
 ],
 "blizzardentertainment|associateproducertempaudiopostproductionsfdcinematics": [
@@ -34122,18 +34140,14 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798238761,
-"GrackleHQ": 1798239719,
-"Remote OK": 1798238888
+"DevQuest": 1798242363,
+"GrackleHQ": 1798242446,
+"Remote OK": 1798242498
 },
 "pending": [],
 "last_digest": 1798237130
