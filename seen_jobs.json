@@ -7531,6 +7531,7 @@
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-4782": "2026-12-15",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-5915": "2026-12-15",
 "https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9116": "2026-12-07",
+"https://gamejobs.co/Associate-Director-Quality-at-Ubisoft-9953": "2026-12-25",
 "https://gamejobs.co/Associate-Games-Designer-at-Aristocrat": "2026-12-09",
 "https://gamejobs.co/Associate-Graphic-Designer-at-Garena": "2026-12-24",
 "https://gamejobs.co/Associate-Manager-Brand-Marketing-2K-Sports-at-2K": "2026-12-18",
@@ -34039,11 +34040,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798191956,
-"GrackleHQ": 1798191093,
+"GrackleHQ": 1798192909,
 "Remote OK": 1798192075
 },
 "pending": [],
