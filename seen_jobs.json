@@ -34153,13 +34153,17 @@
 "alerted": true
 },
 "SGDA Svizzera": {
+"failures": 2,
+"alerted": false
+},
+"GrackleHQ": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798260372,
-"GrackleHQ": 1798259499,
+"GrackleHQ": 1798261323,
 "Remote OK": 1798260493
 },
 "pending": [],
