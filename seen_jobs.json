@@ -5328,10 +5328,10 @@
 "ph-activision-R028419": "2026-12-26",
 "ph-activision-R028420": "2026-12-26",
 "ph-activision-R028421": "2026-12-26",
-"ph-activision-R028422": "2026-12-18",
+"ph-activision-R028422": "2026-12-26",
 "ph-activision-R028423": "2026-12-26",
 "ph-activision-R028424": "2026-12-26",
-"ph-activision-R028425": "2026-12-18",
+"ph-activision-R028425": "2026-12-26",
 "ph-activision-R028439": "2026-12-19",
 "ph-activision-R028443": "2026-12-25",
 "ph-activision-R028444": "2026-12-07",
@@ -34140,14 +34140,14 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798245954,
-"GrackleHQ": 1798246927,
-"Remote OK": 1798246084
+"DevQuest": 1798249556,
+"GrackleHQ": 1798249638,
+"Remote OK": 1798249800
 },
 "pending": [],
 "last_digest": 1798237130
