@@ -1490,8 +1490,8 @@
 "ef-netflix-790318858893": "2026-12-11",
 "ef-netflix-790318883356": "2026-12-27",
 "ef-netflix-790318883368": "2026-12-27",
-"ef-netflix-790318938531": "2026-12-19",
-"ef-netflix-790319032635": "2026-12-19",
+"ef-netflix-790318938531": "2026-12-27",
+"ef-netflix-790319032635": "2026-12-27",
 "ef-netflix-790319210998": "2026-12-27",
 "ef-netflix-790319354369": "2026-12-27",
 "ef-netflix-790319425306": "2026-12-27",
@@ -5096,7 +5096,7 @@
 "moka-seasungames-e4237146-5381-47ab-bff0-7e09bb563d0a": "2026-12-27",
 "moka-seasungames-e65a1ea5-1ca6-44ce-aa60-30bf042bb79d": "2026-12-27",
 "moka-seasungames-f4543746-1fdf-45ba-aafe-5791b15f5453": "2026-12-27",
-"mscareers-1970393557021741": "2026-12-09",
+"mscareers-1970393557021741": "2026-12-27",
 "mscareers-1970393557026891": "2026-12-26",
 "mscareers-1970393557041533": "2026-12-27",
 "mscareers-1970393557041535": "2026-12-27",
@@ -34168,16 +34168,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798339560,
+"DevQuest": 1798343160,
 "GrackleHQ": 1798342317,
-"Remote OK": 1798339686
+"Remote OK": 1798343281
 },
 "pending": [],
 "last_digest": 1798258698
