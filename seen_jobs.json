@@ -11272,6 +11272,11 @@
 "https://www.workwithindies.com/careers/half-mermaid-generalist-platforms-programmer": "2026-12-26",
 "https://www.workwithindies.com/careers/half-mermaid-senior-gameplay-animator": "2026-12-27",
 "https://www.workwithindies.com/careers/happiest-dark-corner-unity-character-controller-developer": "2026-12-03",
+"https://www.workwithindies.com/careers/hello-world-studios-3d-animator-mid-senior": "2026-12-27",
+"https://www.workwithindies.com/careers/hello-world-studios-3d-artist-mid-senior": "2026-12-27",
+"https://www.workwithindies.com/careers/hello-world-studios-3d-generalist-mid-senior": "2026-12-27",
+"https://www.workwithindies.com/careers/hello-world-studios-art-director": "2026-12-27",
+"https://www.workwithindies.com/careers/hello-world-studios-sound-designer-sfx-fmod": "2026-12-27",
 "https://www.workwithindies.com/careers/hooked-pixel-artist": "2026-12-27",
 "https://www.workwithindies.com/careers/hugecalf-studios-systems-designer": "2026-12-27",
 "https://www.workwithindies.com/careers/iam8bit-physical-production-manager-vinyl-games": "2026-12-27",
@@ -18109,6 +18114,13 @@
 "hellogames|qatester": [
 "DevQuest",
 "2026-12-03"
+],
+"helloworldstudios|sounddesignersfxfmod": [
+"Work With Indies",
+"2026-12-27",
+[
+"anywhere"
+]
 ],
 "highdive|artistedeniveauseniorseniorlevelartist": [
 "DevQuest",
@@ -34171,17 +34183,13 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798400775,
-"GrackleHQ": 1798401709,
-"Remote OK": 1798400898
+"DevQuest": 1798404367,
+"GrackleHQ": 1798404445,
+"Remote OK": 1798404489
 },
 "pending": [],
-"last_digest": 1798258698
+"last_digest": 1798404562
 }
