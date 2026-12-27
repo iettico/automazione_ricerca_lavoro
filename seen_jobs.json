@@ -9642,6 +9642,7 @@
 "https://ingamejob.com/en/job/game-designer-ai-native": "2026-12-25",
 "https://ingamejob.com/en/job/game-director": "2026-12-03",
 "https://ingamejob.com/en/job/game-economist-1": "2026-12-03",
+"https://ingamejob.com/en/job/game-producer-90": "2026-12-27",
 "https://ingamejob.com/en/job/game-producer-97": "2026-12-03",
 "https://ingamejob.com/en/job/game-producer-liveops-1": "2026-12-27",
 "https://ingamejob.com/en/job/game-uiux-artist-project-based-contract": "2026-12-17",
@@ -34172,13 +34173,13 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798386362,
-"GrackleHQ": 1798386445,
+"GrackleHQ": 1798389102,
 "Remote OK": 1798386617
 },
 "pending": [],
