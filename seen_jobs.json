@@ -6350,6 +6350,7 @@
 "superplay-CC.374": "2026-12-27",
 "superplay-DB.47E": "2026-12-27",
 "superplay-ED.575": "2026-12-19",
+"superplay-F1.77D": "2026-12-27",
 "superplay-F3.57B": "2026-12-11",
 "superplay-FF.470": "2026-12-27",
 "tl-game-designer-3c-65": "2026-12-27",
@@ -34169,12 +34170,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798382763,
-"GrackleHQ": 1798383716,
-"Remote OK": 1798382886
+"DevQuest": 1798386362,
+"GrackleHQ": 1798386445,
+"Remote OK": 1798386617
 },
 "pending": [],
 "last_digest": 1798258698
