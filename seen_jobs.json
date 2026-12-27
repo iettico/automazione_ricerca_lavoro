@@ -9534,6 +9534,17 @@
 "https://gracklehq.com/rd/386185": "2026-12-24",
 "https://gracklehq.com/rd/386186": "2026-12-24",
 "https://gracklehq.com/rd/386187": "2026-12-24",
+"https://gracklehq.com/rd/386214": "2026-12-27",
+"https://gracklehq.com/rd/386215": "2026-12-27",
+"https://gracklehq.com/rd/386216": "2026-12-27",
+"https://gracklehq.com/rd/386217": "2026-12-27",
+"https://gracklehq.com/rd/386218": "2026-12-27",
+"https://gracklehq.com/rd/386219": "2026-12-27",
+"https://gracklehq.com/rd/386220": "2026-12-27",
+"https://gracklehq.com/rd/386221": "2026-12-27",
+"https://gracklehq.com/rd/386222": "2026-12-27",
+"https://gracklehq.com/rd/386223": "2026-12-27",
+"https://gracklehq.com/rd/386224": "2026-12-27",
 "https://gracklehq.com/rd/386233": "2026-12-24",
 "https://gracklehq.com/rd/386234": "2026-12-24",
 "https://gracklehq.com/rd/386235": "2026-12-24",
@@ -9581,7 +9592,8 @@
 "https://gracklehq.com/rd/386277": "2026-12-25",
 "https://gracklehq.com/rd/386278": "2026-12-26",
 "https://gracklehq.com/rd/386279": "2026-12-26",
-"https://gracklehq.com/rd/386280": "2026-12-26"
+"https://gracklehq.com/rd/386280": "2026-12-26",
+"https://gracklehq.com/rd/386281": "2026-12-27"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -34157,14 +34169,14 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 4,
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798339560,
-"GrackleHQ": 1798340508,
+"GrackleHQ": 1798342317,
 "Remote OK": 1798339686
 },
 "pending": [],
