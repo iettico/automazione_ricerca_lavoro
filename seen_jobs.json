@@ -7717,6 +7717,7 @@
 "https://gamejobs.co/Data-Engineer-SE-II-at-Keywords-Studios-1992": "2026-12-17",
 "https://gamejobs.co/Data-Governance-Coordinator-at-Bandai-Namco": "2026-12-16",
 "https://gamejobs.co/Data-Scientist-Assistant-Stage-6-mois-Mars-2027-F-H-NB-at-Ubisoft-8231": "2026-12-08",
+"https://gamejobs.co/Data-Scientist-at-Cypher-Games-5837": "2026-12-28",
 "https://gamejobs.co/Data-Steward-Financial-Planning-H-F-NB-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/Data-Steward-Financial-Planning-H-F-NB-at-Ubisoft-5273": "2026-12-04",
 "https://gamejobs.co/Design-Director-at-Virtuos-6351": "2026-12-25",
@@ -8821,6 +8822,7 @@
 "https://gamejobs.co/Unreal-Engine-Developer-at-Keywords-Studios": "2026-12-23",
 "https://gamejobs.co/Unreal-Engine-Developer-at-Keywords-Studios-865": "2026-12-28",
 "https://gamejobs.co/Unreal-Gameplay-Programmer-Mobile-Game-6-months-contract-possiblility-to-extend-at-Redly-Games": "2026-12-10",
+"https://gamejobs.co/User-Acquisition-Manager-Turkey-at-Tamatem-Games": "2026-12-28",
 "https://gamejobs.co/VFX-Artist-at-Lucid-Games-7033": "2026-12-04",
 "https://gamejobs.co/VFX-Artist-at-Next-Level-Games": "2026-12-21",
 "https://gamejobs.co/VFX-Artist-at-Side": "2026-12-14",
@@ -34281,13 +34283,13 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798465561,
-"GrackleHQ": 1798465644,
+"GrackleHQ": 1798468293,
 "Remote OK": 1798465812
 },
 "pending": [],
