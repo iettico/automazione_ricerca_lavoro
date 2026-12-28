@@ -5919,6 +5919,13 @@
 "sr-KeywordsStudios-744000169069549": "2026-12-28",
 "sr-KeywordsStudios-744000169069639": "2026-12-28",
 "sr-KeywordsStudios-744000169069689": "2026-12-28",
+"sr-KeywordsStudios-744000169069779": "2026-12-28",
+"sr-KeywordsStudios-744000169069809": "2026-12-28",
+"sr-KeywordsStudios-744000169070229": "2026-12-28",
+"sr-KeywordsStudios-744000169070279": "2026-12-28",
+"sr-KeywordsStudios-744000169070579": "2026-12-28",
+"sr-KeywordsStudios-744000169070690": "2026-12-28",
+"sr-KeywordsStudios-744000169070849": "2026-12-28",
 "sr-OldSkullGames1-744000015062055": "2026-12-27",
 "sr-OldSkullGames1-744000145459199": "2026-12-27",
 "sr-OldSkullGames1-744000153747534": "2026-12-27",
@@ -6713,6 +6720,7 @@
 "wd-lightspeed-R108380": "2026-12-27",
 "wd-lightspeed-R108419": "2026-12-27",
 "wd-lightspeed-R108466": "2026-12-28",
+"wd-lightspeed-R108552": "2026-12-28",
 "wd-sega-JR100048": "2026-12-27",
 "wd-sega-JR100103": "2026-12-27",
 "wd-sega-JR100144": "2026-12-27",
@@ -20199,6 +20207,14 @@
 "lightspeedstudios|motiontechnicalartist": [
 "DevQuest",
 "2026-12-03"
+],
+"lightspeedstudios|multimodalityresearchintern": [
+"DevQuest",
+"2026-12-28",
+[
+"capitasky",
+"singapore"
+]
 ],
 "lightspeedstudios|nlpresearchintern": [
 "DevQuest",
@@ -34201,9 +34217,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1798425963,
+"DevQuest": 1798429559,
 "GrackleHQ": 1798428195,
-"Remote OK": 1798426092
+"Remote OK": 1798429680
 },
 "pending": [],
 "last_digest": 1798404562
