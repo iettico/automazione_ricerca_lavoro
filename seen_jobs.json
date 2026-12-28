@@ -34215,15 +34215,15 @@
 "failures": 8,
 "alerted": true
 },
-"SGDA Svizzera": {
+"GrackleHQ": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798429559,
-"GrackleHQ": 1798430507,
-"Remote OK": 1798429680
+"DevQuest": 1798433162,
+"GrackleHQ": 1798433235,
+"Remote OK": 1798433405
 },
 "pending": [],
 "last_digest": 1798404562
