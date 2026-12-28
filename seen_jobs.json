@@ -500,6 +500,7 @@
 "ashby-joyteractive-03f136db-a6cc-4f46-8d59-63eb04afc327": "2026-12-27",
 "ashby-joyteractive-14547be5-7373-4d82-9138-0fa7c5f10994": "2026-12-27",
 "ashby-joyteractive-30ae4830-9052-4be4-907d-53ba66d2a9e0": "2026-12-27",
+"ashby-joyteractive-4fead43e-bb43-40a7-851f-b2ea5df73bde": "2026-12-28",
 "ashby-joyteractive-5723d34b-6fc5-4493-8bb7-883a372f0048": "2026-12-27",
 "ashby-joyteractive-59ff9888-45e6-4fd5-9a38-adcb430d388b": "2026-12-11",
 "ashby-joyteractive-74d7680d-2cab-4ab7-b2fe-b5ad3900d689": "2026-12-03",
@@ -6892,6 +6893,7 @@
 "wd-unity-JOBREQ-2616858": "2026-12-25",
 "wd-unity-JOBREQ-2616863": "2026-12-23",
 "wd-unity-JOBREQ-2616868": "2026-12-22",
+"wd-unity-JOBREQ-2616874": "2026-12-28",
 "wd-unity-JOBREQ-2616880": "2026-12-16",
 "welevel-ai-systems-engineer-m-f-d": "2026-12-27",
 "welevel-art-lead-m-f-d": "2026-12-27",
@@ -31765,6 +31767,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"unity|supportengineerzuora": [
+"DevQuest",
+"2026-12-28",
+[
+"new",
+"york"
+]
+],
 "unity|technicaloperationsengineer": [
 "DevQuest",
 "2026-12-03"
@@ -34287,17 +34297,13 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798472761,
-"GrackleHQ": 1798474594,
-"Remote OK": 1798472882
+"DevQuest": 1798476362,
+"GrackleHQ": 1798476444,
+"Remote OK": 1798476496
 },
 "pending": [],
-"last_digest": 1798457658
+"last_digest": 1798476565
 }
