@@ -9595,7 +9595,9 @@
 "https://gracklehq.com/rd/386278": "2026-12-26",
 "https://gracklehq.com/rd/386279": "2026-12-26",
 "https://gracklehq.com/rd/386280": "2026-12-26",
-"https://gracklehq.com/rd/386281": "2026-12-27"
+"https://gracklehq.com/rd/386281": "2026-12-27",
+"https://gracklehq.com/rd/386282": "2026-12-28",
+"https://gracklehq.com/rd/386283": "2026-12-28"
 },
 "InGame Job": {
 "https://ingamejob.com/en/job/2d-animator-140": "2026-12-19",
@@ -34187,7 +34189,7 @@
 },
 "last_run": {
 "DevQuest": 1798422379,
-"GrackleHQ": 1798421505,
+"GrackleHQ": 1798424186,
 "Remote OK": 1798422505
 },
 "pending": [],
