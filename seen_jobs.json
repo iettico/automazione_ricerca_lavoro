@@ -9693,7 +9693,7 @@
 "https://ingamejob.com/en/job/lead-3d-artist-25": "2026-12-03",
 "https://ingamejob.com/en/job/lead-game-designer-132": "2026-12-26",
 "https://ingamejob.com/en/job/lead-game-designer-133": "2026-12-22",
-"https://ingamejob.com/en/job/lead-game-designer-puzzle-games": "2026-12-11",
+"https://ingamejob.com/en/job/lead-game-designer-puzzle-games": "2026-12-28",
 "https://ingamejob.com/en/job/lead-level-artist-2": "2026-12-26",
 "https://ingamejob.com/en/job/lead-qa-18": "2026-12-11",
 "https://ingamejob.com/en/job/legal-counsel-6": "2026-12-23",
@@ -34240,7 +34240,7 @@
 "alerted": true
 },
 "SGDA Svizzera": {
-"failures": 1,
+"failures": 2,
 "alerted": false
 }
 },
