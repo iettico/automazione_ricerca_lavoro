@@ -1,14 +1,4 @@
 data_utc,sito,titolo,studio,luogo,motivo,link
-2026-12-08 16:18,GameJobs.co,Executive Assistant,Stillfront Group,"Stockholm, Sweden","luogo escluso: Stockholm, Sweden",https://gamejobs.co/Executive-Assistant-at-Stillfront-Group
-2026-12-08 16:31,DevQuest,Senior Software Engineer (Rust / C++),Sony Interactive (HQ),"United States, Aliso Viejo, CA",parola esclusa 'Senior',https://devquest.gg/job/gh-sonyinteractiveentertainmentglobal-6232177004
-2026-12-08 16:31,DevQuest,Head of Growth - Blitz,Voodoo,Paris,parola esclusa 'Head of',https://devquest.gg/job/ashby-voodoo-ce13a452-9c62-4e59-a550-9838e28029c2
-2026-12-08 16:31,DevQuest,Senior Release Producer - Dragonwilds,Jagex,"Cambridge, England, United Kingdom",parola esclusa 'Senior',https://devquest.gg/job/wk-jagex-limited-0ACB3C2981
-2026-12-08 16:46,Scopely (studio),Corporate Brand & Communications Director,Scopely,"US - Culver City, California, United States",parola esclusa 'Director',https://job-boards.greenhouse.io/scopely/jobs/5500865008?gh_jid=5500865008
-2026-12-08 16:47,Ubisoft (studio),Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB),Ubisoft,"Paris, IDF, France","luogo escluso: Paris, IDF, France",https://jobs.smartrecruiters.com/Ubisoft2/744000166020941
-2026-12-08 17:01,Work With Indies,Game Designer,Plumeria Studio,Anywhere,nessuna keyword,https://www.workwithindies.com/careers/plumeria-studio-game-designer
-2026-12-08 17:31,DevQuest,Data Scientist Assistant - Stage (6 mois) Mars 2027 (F/H/NB),Ubisoft (HQ),"Paris, France","luogo escluso: Paris, France",https://devquest.gg/job/sr-Ubisoft2-744000166020941
-2026-12-08 17:31,DevQuest,Corporate Brand & Communications Director,Scopely,"US - Culver City, California, United States",parola esclusa 'Director',https://devquest.gg/job/gh-scopely-5500865008
-2026-12-08 17:31,DevQuest,Marketing Lead,Plarium,Europe,parola esclusa 'Lead',https://devquest.gg/job/plarium-marketing-lead-837-1291
 2026-12-08 17:31,DevQuest,"Mgr ,Software Eng",Sony Interactive (HQ),"Ireland, Dublin",richiede 8+ anni,https://devquest.gg/job/gh-sonyinteractiveentertainmentglobal-6281695004
 2026-12-08 17:31,DevQuest,International Media Manager - North America,Sony Interactive (HQ),"United States, San Mateo, CA",richiede 8+ anni,https://devquest.gg/job/gh-sonyinteractiveentertainmentglobal-6272456004
 2026-12-08 17:31,DevQuest,"Social Media Manager, Bungie (Contract)",Bungie,"United States, Remote",richiede 7+ anni,https://devquest.gg/job/gh-bungie-6280121004
@@ -2999,3 +2989,13 @@ data_utc,sito,titolo,studio,luogo,motivo,link
 2026-12-28 03:46,DevQuest,テクニカルアーティスト,Keywords Studios,"Tokyo, Japan",parola esclusa 'Senior',https://devquest.gg/job/sr-KeywordsStudios-744000169070229
 2026-12-28 03:46,DevQuest,Software Engineer,Keywords Studios,"Tokyo, Japan",parola esclusa 'Senior',https://devquest.gg/job/sr-KeywordsStudios-744000169069809
 2026-12-28 03:46,DevQuest,Unreal Engine Developer,Keywords Studios,"Tokyo, Japan",parola esclusa 'Senior',https://devquest.gg/job/sr-KeywordsStudios-744000169069779
+2026-12-28 05:33,GameJobs.co,Technical Artist,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/Technical-Artist-at-Keywords-Studios-3215
+2026-12-28 05:33,GameJobs.co,エフェクトアーティスト (Vfx),Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/%e3%82%a8%e3%83%95%e3%82%a7%e3%82%af%e3%83%88%e3%82%a2%e3%83%bc%e3%83%86%e3%82%a3%e3%82%b9%e3%83%88-Vfx-at-Keywords-Studios-5858
+2026-12-28 05:33,GameJobs.co,3D 背景アーティスト,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/3D-%e8%83%8c-%e6%99%af-%e3%82%a2%e3%83%bc%e3%83%86%e3%82%a3%e3%82%b9%e3%83%88-at-Keywords-Studios-5309
+2026-12-28 05:33,GameJobs.co,3D キャラクターアーティスト,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/3D-%e3%82%ad%e3%83%a3%e3%83%a9%e3%82%af%e3%82%bf%e3%83%bc%e3%82%a2%e3%83%bc%e3%83%86%e3%82%a3%e3%82%b9%e3%83%88-at-Keywords-Studios-766
+2026-12-28 05:33,GameJobs.co,テクニカルアーティスト,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/%e3%83%86%e3%82%af%e3%83%8b%e3%82%ab%e3%83%ab%e3%82%a2%e3%83%bc%e3%83%86%e3%82%a3%e3%82%b9%e3%83%88-at-Keywords-Studios-2451
+2026-12-28 05:33,GameJobs.co,Software Engineer,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/Software-Engineer-at-Keywords-Studios-4390
+2026-12-28 05:33,GameJobs.co,Unreal Engine Developer,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/Unreal-Engine-Developer-at-Keywords-Studios-865
+2026-12-28 05:33,GameJobs.co,Game Server Developer,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/Game-Server-Developer-at-Keywords-Studios
+2026-12-28 05:33,GameJobs.co,Game Engine Developer,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/Game-Engine-Developer-at-Keywords-Studios
+2026-12-28 05:33,GameJobs.co,Rendering Engineer,Keywords Studios,"Tokyo, Japan","luogo escluso: Tokyo, Japan",https://gamejobs.co/Rendering-Engineer-at-Keywords-Studios-6970
