@@ -6365,6 +6365,7 @@
 "superplay-9E.667": "2026-12-08",
 "superplay-C7.47D": "2026-12-22",
 "superplay-CC.374": "2026-12-27",
+"superplay-D2.67C": "2026-12-28",
 "superplay-DB.47E": "2026-12-27",
 "superplay-ED.575": "2026-12-19",
 "superplay-F1.77D": "2026-12-27",
@@ -9689,7 +9690,7 @@
 "https://ingamejob.com/en/job/graphic-programmer-render-developer": "2026-12-11",
 "https://ingamejob.com/en/job/head-of-crmretention": "2026-12-23",
 "https://ingamejob.com/en/job/head-of-product-3": "2026-12-11",
-"https://ingamejob.com/en/job/head-of-publishing": "2026-12-11",
+"https://ingamejob.com/en/job/head-of-publishing": "2026-12-28",
 "https://ingamejob.com/en/job/head-of-user-acquisition-6": "2026-12-23",
 "https://ingamejob.com/en/job/influence-manager": "2026-12-22",
 "https://ingamejob.com/en/job/influencer-performance-marketing-manager": "2026-12-03",
@@ -9738,7 +9739,7 @@
 "https://ingamejob.com/en/job/senior-game-designer-fmd-cebu-philippines": "2026-12-25",
 "https://ingamejob.com/en/job/senior-gamedev-engineer-c-2": "2026-12-03",
 "https://ingamejob.com/en/job/senior-nvidia-omniverse-openusd-technical-consultant": "2026-12-23",
-"https://ingamejob.com/en/job/senior-publishing-producer-puzzle": "2026-12-03",
+"https://ingamejob.com/en/job/senior-publishing-producer-puzzle": "2026-12-28",
 "https://ingamejob.com/en/job/senior-technical-animator-1": "2026-12-25",
 "https://ingamejob.com/en/job/senior-technical-artist-21": "2026-12-24",
 "https://ingamejob.com/en/job/senior-ui2d-artist-1": "2026-12-23",
@@ -34273,9 +34274,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1798458361,
+"DevQuest": 1798461961,
 "GrackleHQ": 1798461244,
-"Remote OK": 1798458481
+"Remote OK": 1798462089
 },
 "pending": [],
 "last_digest": 1798457658
