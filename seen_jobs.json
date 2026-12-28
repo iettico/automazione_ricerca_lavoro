@@ -1614,6 +1614,7 @@
 "garena-J02225909": "2026-12-24",
 "garena-J02226051": "2026-12-24",
 "garena-J02226109": "2026-12-24",
+"garena-J02226303": "2026-12-28",
 "ggg-customer-support": "2026-12-27",
 "ggg-vfx-artist-games": "2026-12-27",
 "ggg-web-programmer": "2026-12-27",
@@ -6676,7 +6677,7 @@
 "wd-cig-JR101654": "2026-12-23",
 "wd-lightspeed-R104366": "2026-12-27",
 "wd-lightspeed-R104426": "2026-12-27",
-"wd-lightspeed-R104428": "2026-12-19",
+"wd-lightspeed-R104428": "2026-12-28",
 "wd-lightspeed-R104655": "2026-12-27",
 "wd-lightspeed-R104908": "2026-12-27",
 "wd-lightspeed-R105151": "2026-12-27",
@@ -17574,6 +17575,13 @@
 "garena|interngameprogrammergamesolutions": [
 "DevQuest",
 "2026-12-03"
+],
+"garena|interngeneralmarketingroblox": [
+"DevQuest",
+"2026-12-28",
+[
+"singapore"
+]
 ],
 "garena|internsocialmediacreatives": [
 "DevQuest",
@@ -34228,16 +34236,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798440382,
+"DevQuest": 1798443963,
 "GrackleHQ": 1798443108,
-"Remote OK": 1798440503
+"Remote OK": 1798444081
 },
 "pending": [],
 "last_digest": 1798404562
