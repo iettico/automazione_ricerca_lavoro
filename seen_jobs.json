@@ -34271,6 +34271,14 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+},
+"itch.io Jobs": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
