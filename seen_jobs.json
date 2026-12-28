@@ -1524,6 +1524,7 @@
 "garena-J01988769": "2026-12-27",
 "garena-J02022384": "2026-12-27",
 "garena-J02024354": "2026-12-27",
+"garena-J02053728": "2026-12-28",
 "garena-J02057282": "2026-12-27",
 "garena-J02067139": "2026-12-27",
 "garena-J02067184": "2026-12-27",
@@ -34238,12 +34239,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798447561,
+"DevQuest": 1798451176,
 "GrackleHQ": 1798450295,
-"Remote OK": 1798447690
+"Remote OK": 1798451300
 },
 "pending": [],
 "last_digest": 1798404562
