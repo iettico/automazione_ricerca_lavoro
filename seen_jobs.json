@@ -34184,14 +34184,14 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
-"failures": 2,
+"SGDA Svizzera": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798418761,
-"GrackleHQ": 1798418844,
+"GrackleHQ": 1798421505,
 "Remote OK": 1798419012
 },
 "pending": [],
