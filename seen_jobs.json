@@ -7830,6 +7830,7 @@
 "https://gamejobs.co/French-Localization-Specialist-Osaka-at-SNK-Playmore-Corporation": "2026-12-21",
 "https://gamejobs.co/Front-Desk-Clerk-at-Framestore-VR-Studio": "2026-12-10",
 "https://gamejobs.co/Front-End-Software-Engineer-II-Contract-at-Sony-Playstation": "2026-12-11",
+"https://gamejobs.co/Frontend-SE-I-at-Keywords-Studios": "2026-12-28",
 "https://gamejobs.co/Full-Stack-Developer-PHP-Unity-gaming-experience-Game-of-Thrones-Slots-at-Zynga": "2026-12-09",
 "https://gamejobs.co/Full-Stack-Game-Engineer-Client-Backend-at-Skybox-Labs": "2026-12-22",
 "https://gamejobs.co/Full-Stack-Software-Developer-Application-Security-AppSec-at-Ubisoft": "2026-12-11",
@@ -8063,6 +8064,7 @@
 "https://gamejobs.co/Localization-Specialist-Japanese-to-English-Remote-at-Side": "2026-12-21",
 "https://gamejobs.co/Localization-manager-at-Side": "2026-12-16",
 "https://gamejobs.co/Logistics-Operations-Partner-at-Aristocrat": "2026-12-24",
+"https://gamejobs.co/Lohnbuchhalter-in-Payroll-Specialist-all-gender-at-btf-bildundtonfabrik": "2026-12-28",
 "https://gamejobs.co/ML-Engineer-at-Epic-Games-7939": "2026-12-18",
 "https://gamejobs.co/Machine-Learning-Engineer-Feed-Recommendation-at-AppLovin": "2026-12-18",
 "https://gamejobs.co/Machine-Learning-Game-Tech-Developer-at-CD-Projekt": "2026-12-04",
@@ -8133,6 +8135,7 @@
 "https://gamejobs.co/People-Recruitment-Specialist-at-4A-Games": "2026-12-11",
 "https://gamejobs.co/People-Services-Partner-at-Ubisoft": "2026-12-03",
 "https://gamejobs.co/People-Strategy-and-Operations-Lead-at-The-Pok%c3%a9mon-Company-International": "2026-12-11",
+"https://gamejobs.co/People-and-Culture-Manager-Country-HR-Head-at-Keywords-Studios": "2026-12-28",
 "https://gamejobs.co/Pessoa-Desenvolvedora-Mobile-Sr-Flutter-at-Nuuvem-Jogos-Digitais": "2026-12-16",
 "https://gamejobs.co/PhD-Localization-Research-Intern-at-Niantic": "2026-12-18",
 "https://gamejobs.co/PhD-R-D-Localization-Intern-at-Niantic": "2026-12-17",
@@ -19018,6 +19021,13 @@
 "keywordsstudios|coordonnateurtricedestudio": [
 "GameJobs.co",
 "2026-12-03"
+],
+"keywordsstudios|frontendsei": [
+"GameJobs.co",
+"2026-12-28",
+[
+"pune"
+]
 ],
 "keywordsstudios|gamecaptureartistunityunreal": [
 "PocketGamer.biz Jobs",
@@ -34262,9 +34272,9 @@
 },
 "last_run": {
 "DevQuest": 1798454760,
-"GrackleHQ": 1798454844,
+"GrackleHQ": 1798457497,
 "Remote OK": 1798455008
 },
 "pending": [],
-"last_digest": 1798404562
+"last_digest": 1798457658
 }
