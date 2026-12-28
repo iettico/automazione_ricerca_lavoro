@@ -1534,6 +1534,7 @@
 "garena-J02077482": "2026-12-27",
 "garena-J02078733": "2026-12-21",
 "garena-J02087005": "2026-12-19",
+"garena-J02092924": "2026-12-28",
 "garena-J02097929": "2026-12-27",
 "garena-J02105882": "2026-12-03",
 "garena-J02111100": "2026-12-11",
@@ -6727,6 +6728,8 @@
 "wd-lightspeed-R108419": "2026-12-27",
 "wd-lightspeed-R108466": "2026-12-28",
 "wd-lightspeed-R108552": "2026-12-28",
+"wd-lightspeed-R108566": "2026-12-28",
+"wd-lightspeed-R108567": "2026-12-28",
 "wd-sega-JR100048": "2026-12-27",
 "wd-sega-JR100103": "2026-12-27",
 "wd-sega-JR100144": "2026-12-27",
@@ -9668,13 +9671,13 @@
 "https://ingamejob.com/en/job/full-stack-developer-26": "2026-12-23",
 "https://ingamejob.com/en/job/game-design-consultant-camera-controlled-fitness-games": "2026-12-11",
 "https://ingamejob.com/en/job/game-design-director-1": "2026-12-24",
-"https://ingamejob.com/en/job/game-designer-537": "2026-12-03",
+"https://ingamejob.com/en/job/game-designer-537": "2026-12-28",
 "https://ingamejob.com/en/job/game-designer-566": "2026-12-19",
 "https://ingamejob.com/en/job/game-designer-ai-native": "2026-12-25",
 "https://ingamejob.com/en/job/game-director": "2026-12-03",
-"https://ingamejob.com/en/job/game-economist-1": "2026-12-03",
+"https://ingamejob.com/en/job/game-economist-1": "2026-12-28",
 "https://ingamejob.com/en/job/game-producer-90": "2026-12-27",
-"https://ingamejob.com/en/job/game-producer-97": "2026-12-03",
+"https://ingamejob.com/en/job/game-producer-97": "2026-12-28",
 "https://ingamejob.com/en/job/game-producer-liveops-1": "2026-12-27",
 "https://ingamejob.com/en/job/game-uiux-artist-project-based-contract": "2026-12-17",
 "https://ingamejob.com/en/job/game-uiux-designer-20": "2026-12-25",
@@ -9713,7 +9716,7 @@
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-19",
 "https://ingamejob.com/en/job/pr-manager-middle-senior": "2026-12-22",
 "https://ingamejob.com/en/job/producer-level-gameplay": "2026-12-26",
-"https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-03",
+"https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-28",
 "https://ingamejob.com/en/job/product-owner-mobile-games-publishing-casai": "2026-12-23",
 "https://ingamejob.com/en/job/project-manager-268": "2026-12-03",
 "https://ingamejob.com/en/job/project-manager-270": "2026-12-03",
@@ -20177,6 +20180,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"lightspeedstudios|conceptartintern": [
+"DevQuest",
+"2026-12-28",
+[
+"capitasky",
+"singapore"
+]
+],
 "lightspeedstudios|controllablevideogenerationresearcher": [
 "DevQuest",
 "2026-12-03"
@@ -20204,6 +20215,14 @@
 "lightspeedstudios|gamebackenddevelopmentintern": [
 "DevQuest",
 "2026-12-03"
+],
+"lightspeedstudios|gamedesignintern": [
+"DevQuest",
+"2026-12-28",
+[
+"capitasky",
+"singapore"
+]
 ],
 "lightspeedstudios|gameengineerintern": [
 "DevQuest",
@@ -34242,9 +34261,9 @@
 }
 },
 "last_run": {
-"DevQuest": 1798451176,
-"GrackleHQ": 1798452126,
-"Remote OK": 1798451300
+"DevQuest": 1798454760,
+"GrackleHQ": 1798454844,
+"Remote OK": 1798455008
 },
 "pending": [],
 "last_digest": 1798404562
