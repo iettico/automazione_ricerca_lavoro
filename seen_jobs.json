@@ -7205,6 +7205,7 @@
 "wk-storytoys-AB20112D8B": "2026-12-24",
 "wk-storytoys-D453730EE6": "2026-12-21",
 "wk-tamatem-01D1B7B5AA": "2026-12-27",
+"wk-tamatem-27B18294BC": "2026-12-28",
 "wk-tamatem-41FA025B32": "2026-12-27",
 "wk-tamatem-7C1FAA228B": "2026-12-27",
 "wk-tamatem-A4FB6DFA8F": "2026-12-27",
@@ -9721,6 +9722,7 @@
 "https://ingamejob.com/en/job/part-time-treasury-banking-manager": "2026-12-24",
 "https://ingamejob.com/en/job/playable-delivery-manager": "2026-12-19",
 "https://ingamejob.com/en/job/pr-manager-middle-senior": "2026-12-22",
+"https://ingamejob.com/en/job/producer-game-art-part-time": "2026-12-28",
 "https://ingamejob.com/en/job/producer-level-gameplay": "2026-12-26",
 "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-28",
 "https://ingamejob.com/en/job/product-owner-mobile-games-publishing-casai": "2026-12-23",
@@ -34272,19 +34274,15 @@
 "failures": 8,
 "alerted": true
 },
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-},
-"itch.io Jobs": {
+"GrackleHQ": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798461961,
-"GrackleHQ": 1798463781,
-"Remote OK": 1798462089
+"DevQuest": 1798465561,
+"GrackleHQ": 1798465644,
+"Remote OK": 1798465812
 },
 "pending": [],
 "last_digest": 1798457658
