@@ -2247,6 +2247,8 @@
 "gh-nex-5512298008": "2026-12-24",
 "gh-nex-5516725008": "2026-12-29",
 "gh-nex-5520969008": "2026-12-29",
+"gh-nex-5520989008": "2026-12-29",
+"gh-nex-5520990008": "2026-12-29",
 "gh-nintendo-4094467009": "2026-12-27",
 "gh-nintendo-4094751009": "2026-12-27",
 "gh-nintendo-4101334009": "2026-12-03",
@@ -34305,16 +34307,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798515962,
+"DevQuest": 1798519560,
 "GrackleHQ": 1798518710,
-"Remote OK": 1798516090
+"Remote OK": 1798519679
 },
 "pending": [],
 "last_digest": 1798476565
