@@ -650,6 +650,7 @@
 "ashby-voodoo-09bf5635-28f3-4644-a942-93f23e1019ab": "2026-12-28",
 "ashby-voodoo-0a2e0221-fc2b-4239-b973-ed4ab11f9c3a": "2026-12-27",
 "ashby-voodoo-0aaf28df-8ff3-484c-98cd-cd1fdf001ce6": "2026-12-19",
+"ashby-voodoo-0dc64b3f-0286-4db2-a2d1-bacb17fc0784": "2026-12-29",
 "ashby-voodoo-10328f4d-4dee-46b8-9c68-54b9fdacfe3f": "2026-12-27",
 "ashby-voodoo-120ea1df-94b1-4620-80c5-276a25846d42": "2026-12-27",
 "ashby-voodoo-17cbfe3e-1352-46ac-b652-8dce21004835": "2026-12-27",
@@ -755,6 +756,7 @@
 "ashby-voodoo-f4f03ec8-16d0-44e5-8a28-e07e08e38ce4": "2026-12-26",
 "ashby-voodoo-f548d510-51b8-4629-8ef2-c126614f0432": "2026-12-27",
 "ashby-voodoo-f6e9eea1-a995-41f1-9271-733fe77de7e5": "2026-12-27",
+"ashby-voodoo-f7681df7-5316-41ff-9fbb-0d39929e2e17": "2026-12-29",
 "ashby-voodoo-f8231db6-ec7c-47ad-86ae-7ba48b01f94e": "2026-12-27",
 "ashby-voodoo-f8f26f9b-d9cd-47d6-a1a5-3b77a50d6dc4": "2026-12-27",
 "ashby-voodoo-f97d5a7a-a9af-40a2-9209-e1451198163d": "2026-12-27",
@@ -2346,6 +2348,7 @@
 "gh-nordeus-8303270": "2026-12-27",
 "gh-nordeus-8392960": "2026-12-27",
 "gh-nordeus-8405631": "2026-12-27",
+"gh-nordeus-8521016": "2026-12-29",
 "gh-outfit7-7597620003": "2026-12-03",
 "gh-outfit7-7650639003": "2026-12-27",
 "gh-outfit7-7823877003": "2026-12-27",
@@ -32472,6 +32475,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"voodoo|gamedeveloperpuzzlegames": [
+"DevQuest",
+"2026-12-29",
+[
+"istanbul"
+]
+],
 "voodoo|gameleadflappydunk": [
 "DevQuest",
 "2026-12-03"
@@ -32614,6 +32624,13 @@
 "voodoo|productmanagerpaperio2": [
 "DevQuest",
 "2026-12-03"
+],
+"voodoo|productspecialistpuzzlegames": [
+"DevQuest",
+"2026-12-29",
+[
+"istanbul"
+]
 ],
 "voodoo|publishingmanagerchina": [
 "DevQuest",
@@ -34337,13 +34354,17 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798555565,
-"GrackleHQ": 1798556516,
-"Remote OK": 1798555697
+"DevQuest": 1798559185,
+"GrackleHQ": 1798559271,
+"Remote OK": 1798559435
 },
 "pending": [],
-"last_digest": 1798538621
+"last_digest": 1798559513
 }
