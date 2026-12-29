@@ -10049,6 +10049,7 @@
 "https://remotegamejobs.com/jobs/half-mermaid-productions-senior-gameplay-animator-remote-job-39f27cb0-cbb9-4ddc-b122-81e780b442c0": "2026-12-19",
 "https://remotegamejobs.com/jobs/hugecalf-studios-systems-designer-remote-job": "2026-12-19",
 "https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0": "2026-12-22",
+"https://remotegamejobs.com/jobs/outlaw-s-vengeance-lead-environment-artist-unreal-engine-5-remote-job": "2026-12-29",
 "https://remotegamejobs.com/jobs/promorte-games-freelance-3d-asset-artist-unreal-engine-5-remote-job": "2026-12-27",
 "https://remotegamejobs.com/jobs/sheepish-media-2d-generalist-remote-job-1d38a02d-187a-4e9a-bc4c-4ea9de7f0a6c": "2026-12-23",
 "https://remotegamejobs.com/jobs/sperasoft-3d-environment-artist-remote-job": "2026-12-27",
@@ -34336,6 +34337,10 @@
 "alerted": true
 },
 "GrackleHQ": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
