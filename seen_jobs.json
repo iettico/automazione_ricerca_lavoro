@@ -8588,6 +8588,7 @@
 "https://gamejobs.co/Senior-Software-Engineer-Connected-Play-Unity-App-Gameplay-at-Nex": "2026-12-29",
 "https://gamejobs.co/Senior-Software-Engineer-Core-Services-VALORANT-at-Riot-Games-6090": "2026-12-16",
 "https://gamejobs.co/Senior-Software-Engineer-Core-Services-at-Roblox-3678": "2026-12-15",
+"https://gamejobs.co/Senior-Software-Engineer-Data-Infrastructure-at-Roblox-5145": "2026-12-29",
 "https://gamejobs.co/Senior-Software-Engineer-Data-Platform-Orchestration-at-Roblox": "2026-12-16",
 "https://gamejobs.co/Senior-Software-Engineer-Embedded-Android-at-Unity-468": "2026-12-04",
 "https://gamejobs.co/Senior-Software-Engineer-Engine-Build-Systems-at-Roblox": "2026-12-16",
@@ -11351,6 +11352,8 @@
 "https://www.workwithindies.com/careers/folded-reality-game-designer": "2026-12-11",
 "https://www.workwithindies.com/careers/forgotten-bastions-voice-actor": "2026-12-11",
 "https://www.workwithindies.com/careers/forklift-interactive-publishing-producer": "2026-12-25",
+"https://www.workwithindies.com/careers/friday-sundae-3d-unity-environment-artist-technical": "2026-12-29",
+"https://www.workwithindies.com/careers/friday-sundae-junior-games-qa-tester": "2026-12-29",
 "https://www.workwithindies.com/careers/friday-sundae-principal-unity-developer": "2026-12-23",
 "https://www.workwithindies.com/careers/games-with-dna-2d-character-cutscene-artist": "2026-12-19",
 "https://www.workwithindies.com/careers/gatherround-studios-narrative-writer": "2026-12-27",
@@ -11377,6 +11380,7 @@
 "https://www.workwithindies.com/careers/jestr-community-manager": "2026-12-27",
 "https://www.workwithindies.com/careers/jestr-marketing-lead": "2026-12-27",
 "https://www.workwithindies.com/careers/jestr-product-designer": "2026-12-27",
+"https://www.workwithindies.com/careers/kangy-roo-creative-visual-novel-illustrator": "2026-12-29",
 "https://www.workwithindies.com/careers/krashkurs-mid-sr-environment-3d-artist-low-poly": "2026-12-28",
 "https://www.workwithindies.com/careers/lovingly-sourced-3d-generalist": "2026-12-27",
 "https://www.workwithindies.com/careers/mad-mabel-vehicle-hard-surface-concept-3d-artist": "2026-12-27",
@@ -16924,6 +16928,22 @@
 "Remote Game Jobs",
 "2026-12-03"
 ],
+"fridaysundae|3dunityenvironmentartisttechnical": [
+"Work With Indies",
+"2026-12-29",
+[
+"gmt",
+"hours"
+]
+],
+"fridaysundae|juniorgamesqatester": [
+"Work With Indies",
+"2026-12-29",
+[
+"gmt",
+"hours"
+]
+],
 "friendlyfoxstudio|projectmanager": [
 "InGame Job",
 "2026-12-03"
@@ -19026,6 +19046,13 @@
 "kalypsomedia|qasubmissionmanager": [
 "DevQuest",
 "2026-12-03"
+],
+"kangyroocreative|visualnovelillustrator": [
+"Work With Indies",
+"2026-12-29",
+[
+"north"
+]
 ],
 "keensoftwarehouse|qaleadspaceengineersfranchise": [
 "GameJobs.co",
@@ -34368,5 +34395,5 @@
 "Remote OK": 1798566611
 },
 "pending": [],
-"last_digest": 1798559513
+"last_digest": 1798568314
 }
