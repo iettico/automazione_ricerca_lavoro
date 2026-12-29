@@ -9704,7 +9704,7 @@
 "https://ingamejob.com/en/job/game-designer-537": "2026-12-28",
 "https://ingamejob.com/en/job/game-designer-566": "2026-12-19",
 "https://ingamejob.com/en/job/game-designer-ai-native": "2026-12-25",
-"https://ingamejob.com/en/job/game-director": "2026-12-03",
+"https://ingamejob.com/en/job/game-director": "2026-12-29",
 "https://ingamejob.com/en/job/game-economist-1": "2026-12-28",
 "https://ingamejob.com/en/job/game-producer-102": "2026-12-28",
 "https://ingamejob.com/en/job/game-producer-90": "2026-12-27",
@@ -34338,14 +34338,6 @@
 "GrackleHQ": 1798537635,
 "Remote OK": 1798537688
 },
-"pending": [
-{
-"title": "Technical Project/Program Manager",
-"company": "Unity",
-"location": "Tel Aviv, Israel",
-"url": "https://devquest.gg/job/wd-unity-JOBREQ-2616731",
-"why": "keyword solo nella descrizione, livello Mid (Unity, 3D) - DevQuest"
-}
-],
-"last_digest": 1798535149
+"pending": [],
+"last_digest": 1798538621
 }
