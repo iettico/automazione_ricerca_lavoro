@@ -8127,6 +8127,7 @@
 "https://gamejobs.co/Office-Manager-at-Welevel": "2026-12-18",
 "https://gamejobs.co/OliveTree-Games-%ea%b2%8c%ec%9e%84-%ec%95%84%ed%8a%b8-AI-%ec%9d%b8%ed%84%b4-at-OliveTree-Games": "2026-12-08",
 "https://gamejobs.co/OliveTree-Games-%ec%ba%90%ec%a3%bc%ec%96%bc%ea%b2%8c%ec%9e%84-%ea%b8%b0%ed%9a%8d%ec%9e%90-3%eb%85%84-%ec%9d%b4%ec%83%81-at-OliveTree-Games-0": "2026-12-16",
+"https://gamejobs.co/OliveTree-Games-UA-%ec%98%81%ec%83%81-%ed%81%ac%eb%a6%ac%ec%97%90%ec%9d%b4%ed%8b%b0%eb%b8%8c-%eb%94%94%ec%9e%90%ec%9d%b4%eb%84%88-Mobile-Casual-Game-at-OliveTree-Games": "2026-12-29",
 "https://gamejobs.co/Open-Positions-for-Professionals-with-Disabilities-in-Japan-at-Keywords-Studios": "2026-12-04",
 "https://gamejobs.co/Open-World-Staff-Summer-Counselor-In-Training-CIT-Su27-at-Digipen": "2026-12-04",
 "https://gamejobs.co/Operations-Assistant-at-CrazyGames": "2026-12-16",
@@ -8520,6 +8521,7 @@
 "https://gamejobs.co/Senior-Producer-at-Next-Level-Games": "2026-12-21",
 "https://gamejobs.co/Senior-Product-Analyst-Tiki-Solitaire-TriPeaks-at-Scopely": "2026-12-15",
 "https://gamejobs.co/Senior-Product-Analyst-Tiki-Solitaire-Tripeaks-at-Scopely-4688": "2026-12-15",
+"https://gamejobs.co/Senior-Product-Compliance-Manager-at-Nex-3220": "2026-12-29",
 "https://gamejobs.co/Senior-Product-Designer-at-Rockstar-3728": "2026-12-14",
 "https://gamejobs.co/Senior-Product-Manager-Amazon-Games-at-Amazon-3004": "2026-12-03",
 "https://gamejobs.co/Senior-Product-Manager-Crossy-Road-at-Atari": "2026-12-23",
@@ -8571,6 +8573,8 @@
 "https://gamejobs.co/Senior-Software-Engineer-Build-Platforms-VALORANT-at-Riot-Games": "2026-12-15",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-Cells-RKS-at-Roblox": "2026-12-08",
 "https://gamejobs.co/Senior-Software-Engineer-Compute-at-Roblox-1405": "2026-12-04",
+"https://gamejobs.co/Senior-Software-Engineer-Connected-Play-Game-Development-at-Nex": "2026-12-29",
+"https://gamejobs.co/Senior-Software-Engineer-Connected-Play-Unity-App-Gameplay-at-Nex": "2026-12-29",
 "https://gamejobs.co/Senior-Software-Engineer-Core-Services-VALORANT-at-Riot-Games-6090": "2026-12-16",
 "https://gamejobs.co/Senior-Software-Engineer-Core-Services-at-Roblox-3678": "2026-12-15",
 "https://gamejobs.co/Senior-Software-Engineer-Data-Platform-Orchestration-at-Roblox": "2026-12-16",
@@ -34309,14 +34313,18 @@
 "alerted": true
 },
 "GrackleHQ": {
+"failures": 2,
+"alerted": false
+},
+"Remote OK": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798519560,
-"GrackleHQ": 1798520511,
-"Remote OK": 1798519679
+"DevQuest": 1798523160,
+"GrackleHQ": 1798523242,
+"Remote OK": 1798523294
 },
 "pending": [],
 "last_digest": 1798476565
