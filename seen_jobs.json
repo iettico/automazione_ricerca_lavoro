@@ -34316,16 +34316,12 @@
 "GrackleHQ": {
 "failures": 3,
 "alerted": false
-},
-"Remote OK": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798523160,
+"DevQuest": 1798526759,
 "GrackleHQ": 1798525893,
-"Remote OK": 1798523294
+"Remote OK": 1798526879
 },
 "pending": [],
 "last_digest": 1798476565
