@@ -8181,6 +8181,7 @@
 "https://gamejobs.co/Principal-Game-Engineer-ISX-at-Netflix": "2026-12-17",
 "https://gamejobs.co/Principal-Game-Producer-League-of-Legends-Game-Modes-at-Riot-Games": "2026-12-03",
 "https://gamejobs.co/Principal-Machine-Learning-Engineer-Reliability-at-Roblox-5381": "2026-12-10",
+"https://gamejobs.co/Principal-People-Business-Partner-at-Chess-com": "2026-12-29",
 "https://gamejobs.co/Principal-Producer-Live-Operations-Economy-6-Month-contract-Electric-Square-at-Keywords-Studios": "2026-12-11",
 "https://gamejobs.co/Principal-Product-Advocate-at-Roblox": "2026-12-15",
 "https://gamejobs.co/Principal-Product-Manager-Game-Monetization-at-Roblox": "2026-12-18",
@@ -34317,6 +34318,10 @@
 "alerted": false
 },
 "Remote OK": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
 "failures": 1,
 "alerted": false
 }
