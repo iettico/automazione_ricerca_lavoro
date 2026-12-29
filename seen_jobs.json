@@ -7496,6 +7496,7 @@
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord": "2026-12-11",
 "https://gamejobs.co/APAC-Law-Enforcement-Outreach-Manager-at-Discord-6556": "2026-12-15",
 "https://gamejobs.co/ASTRA9-Studio-%eb%9d%bc%ec%9d%b4%ed%94%84-%ec%8b%9c%eb%ae%ac%eb%a0%88%ec%9d%b4%ec%85%98-%ec%8b%a0%ec%9e%91-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ed%84%b0-at-Neowiz": "2026-12-15",
+"https://gamejobs.co/ASTRA9-Studio-%ec%8a%a4%ed%86%a0%eb%a6%ac-%ec%a4%91%ec%8b%ac-RPG-%ec%8b%a0%ec%9e%91-%eb%82%b4%eb%9f%ac%ed%8b%b0%eb%b8%8c-%ec%bb%b7%ec%8b%a0-%ea%b8%b0%ed%9a%8d%ec%9e%90-at-Neowiz": "2026-12-29",
 "https://gamejobs.co/Accessibility-Program-Lead-F2P-Mobile-Live-Ops-Events-at-Scopely": "2026-12-18",
 "https://gamejobs.co/Accessibility-Program-Lead-F2P-Mobile-Live-Ops-Events-at-Scopely-5446": "2026-12-18",
 "https://gamejobs.co/Account-Executive-Accounts-Free-Animal-at-Keywords-Studios": "2026-12-17",
@@ -21128,6 +21129,13 @@
 "DevQuest",
 "2026-12-03"
 ],
+"neowiz|astra9studiorpg": [
+"GameJobs.co",
+"2026-12-29",
+[
+"neowiz"
+]
+],
 "neowiz|astra9studiorpg3d": [
 "DevQuest",
 "2026-12-03"
@@ -34314,16 +34322,16 @@
 "failures": 8,
 "alerted": true
 },
-"SGDA Svizzera": {
+"GrackleHQ": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798533972,
-"GrackleHQ": 1798532970,
+"GrackleHQ": 1798534910,
 "Remote OK": 1798534095
 },
 "pending": [],
-"last_digest": 1798476565
+"last_digest": 1798535149
 }
