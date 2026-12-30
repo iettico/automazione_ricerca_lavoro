@@ -6373,6 +6373,7 @@
 "superplay-5C.47F": "2026-12-27",
 "superplay-63.672": "2026-12-09",
 "superplay-68.67E": "2026-12-11",
+"superplay-69.771": "2026-12-30",
 "superplay-78.576": "2026-12-11",
 "superplay-78.673": "2026-12-11",
 "superplay-7D.A6B": "2026-12-27",
@@ -6910,6 +6911,7 @@
 "wd-unity-JOBREQ-2616874": "2026-12-28",
 "wd-unity-JOBREQ-2616879": "2026-12-29",
 "wd-unity-JOBREQ-2616880": "2026-12-16",
+"wd-unity-JOBREQ-2616908": "2026-12-30",
 "welevel-ai-systems-engineer-m-f-d": "2026-12-27",
 "welevel-art-lead-m-f-d": "2026-12-27",
 "welevel-community-manager-m-f-d": "2026-12-11",
@@ -31512,6 +31514,14 @@
 "DevQuest",
 "2026-12-03"
 ],
+"unity|paradoxtesting": [
+"DevQuest",
+"2026-12-30",
+[
+"francisco",
+"san"
+]
+],
 "unity|partenaireclientsniorcosystmesseniorclientpartnerecosystems": [
 "DevQuest",
 "2026-12-03"
@@ -34400,17 +34410,13 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798627579,
-"GrackleHQ": 1798628506,
-"Remote OK": 1798627699
+"DevQuest": 1798631156,
+"GrackleHQ": 1798631237,
+"Remote OK": 1798631311
 },
 "pending": [],
-"last_digest": 1798568314
+"last_digest": 1798631376
 }
