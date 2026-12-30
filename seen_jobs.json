@@ -34396,26 +34396,6 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"Riot Games (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Supercell (studio)": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
-},
-"Remedy (studio)": {
-"failures": 1,
-"alerted": false
-},
-"Nordeus (studio)": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
