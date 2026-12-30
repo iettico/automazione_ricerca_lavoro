@@ -649,6 +649,7 @@
 "ashby-voodoo-04f5b759-79f3-43da-b8a7-ad43f212db90": "2026-12-27",
 "ashby-voodoo-09bf5635-28f3-4644-a942-93f23e1019ab": "2026-12-28",
 "ashby-voodoo-0a2e0221-fc2b-4239-b973-ed4ab11f9c3a": "2026-12-27",
+"ashby-voodoo-0aa82812-7869-465e-bf82-58d2b18675c0": "2026-12-30",
 "ashby-voodoo-0aaf28df-8ff3-484c-98cd-cd1fdf001ce6": "2026-12-19",
 "ashby-voodoo-0dc64b3f-0286-4db2-a2d1-bacb17fc0784": "2026-12-29",
 "ashby-voodoo-10328f4d-4dee-46b8-9c68-54b9fdacfe3f": "2026-12-27",
@@ -34399,12 +34400,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798623986,
+"DevQuest": 1798627579,
 "GrackleHQ": 1798626695,
-"Remote OK": 1798624233
+"Remote OK": 1798627699
 },
 "pending": [],
 "last_digest": 1798568314
