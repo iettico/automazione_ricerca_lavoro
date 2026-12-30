@@ -34397,14 +34397,30 @@
 "failures": 8,
 "alerted": true
 },
-"GrackleHQ": {
+"Riot Games (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Supercell (studio)": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
+},
+"Remedy (studio)": {
+"failures": 1,
+"alerted": false
+},
+"Nordeus (studio)": {
 "failures": 1,
 "alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798613178,
-"GrackleHQ": 1798612313,
+"GrackleHQ": 1798614989,
 "Remote OK": 1798613294
 },
 "pending": [],
