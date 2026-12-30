@@ -7489,6 +7489,7 @@
 "https://gamejobs.co/3D-Artist-at-Tripledot-Studios-7453": "2026-12-03",
 "https://gamejobs.co/3D-Asset-Coordinator-at-Streamline-Games": "2026-12-22",
 "https://gamejobs.co/3D-Character-Artist-at-Virtuos-3050": "2026-12-16",
+"https://gamejobs.co/3D-Environment-Trainee-%e4%b8%89-%e7%bb%b4-%e5%9c%ba-%e6%99%af-%e5%9f%b9-%e8%ae%ad-%e7%94%9f-at-Virtuos-2154": "2026-12-30",
 "https://gamejobs.co/3D-Game-Artist-Freelance-at-New-Moon-Production": "2026-12-11",
 "https://gamejobs.co/AI-Content-Intern-at-Homa": "2026-12-18",
 "https://gamejobs.co/AI-Developer-Platform-Games-at-Atari": "2026-12-21",
@@ -34398,12 +34399,20 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"GrackleHQ": {
+"failures": 1,
+"alerted": false
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798620364,
-"GrackleHQ": 1798621331,
-"Remote OK": 1798620486
+"DevQuest": 1798623986,
+"GrackleHQ": 1798624064,
+"Remote OK": 1798624233
 },
 "pending": [],
 "last_digest": 1798568314
