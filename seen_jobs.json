@@ -9753,6 +9753,7 @@
 "https://ingamejob.com/en/job/level-designer-190": "2026-12-11",
 "https://ingamejob.com/en/job/level-designer-3d": "2026-12-19",
 "https://ingamejob.com/en/job/level-designer-assassins-creed-franchise": "2026-12-27",
+"https://ingamejob.com/en/job/math-designer": "2026-12-30",
 "https://ingamejob.com/en/job/middle-legal-counsel": "2026-12-03",
 "https://ingamejob.com/en/job/middle-level": "2026-12-24",
 "https://ingamejob.com/en/job/middle-senior-propenvironment-artist": "2026-12-23",
@@ -34397,11 +34398,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798620364,
-"GrackleHQ": 1798619501,
+"GrackleHQ": 1798621331,
 "Remote OK": 1798620486
 },
 "pending": [],
