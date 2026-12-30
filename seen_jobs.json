@@ -34400,10 +34400,6 @@
 "GrackleHQ": {
 "failures": 1,
 "alerted": false
-},
-"SGDA Svizzera": {
-"failures": 2,
-"alerted": false
 }
 },
 "last_run": {
