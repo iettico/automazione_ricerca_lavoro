@@ -6999,6 +6999,7 @@
 "wk-goliathgroup-103E1ECE8E": "2026-12-19",
 "wk-goliathgroup-188584C0DF": "2026-12-31",
 "wk-goliathgroup-2708662820": "2026-12-27",
+"wk-goliathgroup-361973CC8C": "2026-12-31",
 "wk-goliathgroup-54FF045171": "2026-12-27",
 "wk-goliathgroup-7366E5FE52": "2026-12-31",
 "wk-goliathgroup-82024643BB": "2026-12-11",
@@ -34465,16 +34466,12 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798721162,
+"DevQuest": 1798724763,
 "GrackleHQ": 1798723914,
-"Remote OK": 1798721281
+"Remote OK": 1798724889
 },
 "pending": [],
 "last_digest": 1798710559
