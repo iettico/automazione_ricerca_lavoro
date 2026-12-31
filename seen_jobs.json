@@ -7574,6 +7574,7 @@
 "https://gamejobs.co/Art-Generalist-at-4A-Games-261": "2026-12-03",
 "https://gamejobs.co/Art-Lead-UI-UX-Focus-Merge-Mansion-at-Supercell": "2026-12-18",
 "https://gamejobs.co/Art-Manager-at-Bulkhead-7267": "2026-12-03",
+"https://gamejobs.co/Art-Producer-at-Side": "2026-12-31",
 "https://gamejobs.co/Art-QA-Lead-at-CD-Projekt": "2026-12-10",
 "https://gamejobs.co/Art-QA-Lead-at-CD-Projekt-4715": "2026-12-17",
 "https://gamejobs.co/Artiste-3D-Mod%c3%a9lisation-organique-Organic-3D-Artist-F-H-NB-at-Quantic-Dream": "2026-12-09",
@@ -7879,6 +7880,7 @@
 "https://gamejobs.co/Game-Designer-Contract-Temporary-D-D-Universes-Beyond-at-Hasbro": "2026-12-07",
 "https://gamejobs.co/Game-Designer-at-Ubisoft-2647": "2026-12-10",
 "https://gamejobs.co/Game-Designer-at-Zimad": "2026-12-03",
+"https://gamejobs.co/Game-Developer-Junior-profile-0-2-years-experience-at-Voodoo": "2026-12-31",
 "https://gamejobs.co/Game-Developer-Platform-Games-at-Atari": "2026-12-14",
 "https://gamejobs.co/Game-Developer-at-Playpack": "2026-12-10",
 "https://gamejobs.co/Game-Economy-Analyst-at-SciPlay": "2026-12-03",
@@ -34466,15 +34468,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798731960,
-"GrackleHQ": 1798731102,
+"GrackleHQ": 1798732912,
 "Remote OK": 1798732072
 },
 "pending": [],
