@@ -34437,12 +34437,16 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"itch.io Jobs": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798681568,
+"DevQuest": 1798685158,
 "GrackleHQ": 1798684306,
-"Remote OK": 1798681705
+"Remote OK": 1798685288
 },
 "pending": [],
 "last_digest": 1798647493
