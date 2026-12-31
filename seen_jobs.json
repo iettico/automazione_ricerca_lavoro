@@ -34476,11 +34476,15 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
+},
+"SGDA Svizzera": {
+"failures": 1,
+"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798739181,
-"GrackleHQ": 1798738310,
+"GrackleHQ": 1798740998,
 "Remote OK": 1798739304
 },
 "pending": [],
