@@ -2190,6 +2190,7 @@
 "gh-neteasegames-5313914007": "2026-12-27",
 "gh-neteasegames-5324115007": "2026-12-24",
 "gh-neteasegames-5324116007": "2026-12-24",
+"gh-neteasegames-5341483007": "2026-12-31",
 "gh-nex-4928723008": "2026-12-27",
 "gh-nex-4988440008": "2026-12-19",
 "gh-nex-5031452008": "2026-12-27",
@@ -7688,6 +7689,7 @@
 "https://gamejobs.co/Compliance-Tester-at-Sony-Playstation-5772": "2026-12-04",
 "https://gamejobs.co/Compositor-Postvis-Short-Contract-at-Framestore-VR-Studio": "2026-12-16",
 "https://gamejobs.co/Concept-Artist-II-Environment-Unpublished-R-D-Product-at-Riot-Games": "2026-12-10",
+"https://gamejobs.co/Concept-Artist-at-NetEase": "2026-12-31",
 "https://gamejobs.co/Concepteur-Unreal-Gameplay-Niveau-at-Devoted-Studios": "2026-12-12",
 "https://gamejobs.co/Concepteur-trice-d-%c3%a9conomie-principal-e-Contrat-de-1-an-at-Kabam": "2026-12-15",
 "https://gamejobs.co/Concepteur-trice-d-exp%c3%a9rience-utilisateur-Rainbow-Six-Siege-at-Ubisoft-5240": "2026-12-15",
@@ -10044,7 +10046,8 @@
 "https://www.pocketgamer.biz/jobs/68252/content-creator/": "2026-12-27",
 "https://www.pocketgamer.biz/jobs/68253/global-marketing-sales-ai-run-team/": "2026-12-28",
 "https://www.pocketgamer.biz/jobs/68254/business-development-director-f-m-d/": "2026-12-29",
-"https://www.pocketgamer.biz/jobs/68255/unreal-engine-developer/": "2026-12-29"
+"https://www.pocketgamer.biz/jobs/68255/unreal-engine-developer/": "2026-12-29",
+"https://www.pocketgamer.biz/jobs/68256/godot-game-developer-english/": "2026-12-31"
 },
 "Remedy (studio)": {
 "8527060002": "2026-12-27",
@@ -21273,6 +21276,15 @@
 "DevQuest",
 "2026-12-03"
 ],
+"neteasegames|conceptartist": [
+"DevQuest",
+"2026-12-31",
+[
+"guoco",
+"midtown",
+"singapore"
+]
+],
 "neteasegames|esportspecialist": [
 "DevQuest",
 "2026-12-03"
@@ -21380,6 +21392,13 @@
 "neteasegames|userresearcher": [
 "DevQuest",
 "2026-12-03"
+],
+"netease|conceptartist": [
+"GameJobs.co",
+"2026-12-31",
+[
+"singapore"
+]
 ],
 "netflixgames|artleadliveserviceteamgames": [
 "DevQuest",
@@ -22289,6 +22308,13 @@
 "onlyplay|middlelegalcounsel": [
 "InGame Job",
 "2026-12-03"
+],
+"opentrainai|godotgamedeveloperenglish": [
+"PocketGamer.biz Jobs",
+"2026-12-31",
+[
+"worldwide"
+]
 ],
 "opentrainai|unrealenginedeveloper": [
 "PocketGamer.biz Jobs",
@@ -34441,10 +34467,10 @@
 }
 },
 "last_run": {
-"DevQuest": 1798706757,
-"GrackleHQ": 1798707734,
-"Remote OK": 1798706881
+"DevQuest": 1798710360,
+"GrackleHQ": 1798710437,
+"Remote OK": 1798710490
 },
 "pending": [],
-"last_digest": 1798647493
+"last_digest": 1798710559
 }
