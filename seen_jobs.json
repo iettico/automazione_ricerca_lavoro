@@ -34478,14 +34478,18 @@
 "alerted": true
 },
 "SGDA Svizzera": {
-"failures": 2,
+"failures": 3,
+"alerted": false
+},
+"GrackleHQ": {
+"failures": 1,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798739181,
-"GrackleHQ": 1798740998,
-"Remote OK": 1798739304
+"DevQuest": 1798742772,
+"GrackleHQ": 1798742850,
+"Remote OK": 1798743013
 },
 "pending": [],
 "last_digest": 1798710559
