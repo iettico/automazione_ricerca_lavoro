@@ -3467,6 +3467,7 @@
 "gh-sonyinteractiveentertainmentglobal-6291148004": "2026-12-29",
 "gh-sonyinteractiveentertainmentglobal-6296803004": "2026-12-29",
 "gh-sonyinteractiveentertainmentglobal-6298256004": "2026-12-26",
+"gh-sonyinteractiveentertainmentglobal-6300613004": "2027-01-01",
 "gh-sonyinteractiveentertainmentglobal-6301877004": "2026-12-26",
 "gh-sonyinteractiveentertainmentglobal-6302101004": "2026-12-21",
 "gh-tactilegames-4319957101": "2026-12-27",
@@ -34479,18 +34480,14 @@
 "alerted": true
 },
 "GrackleHQ": {
-"failures": 1,
-"alerted": false
-},
-"SGDA Svizzera": {
 "failures": 2,
 "alerted": false
 }
 },
 "last_run": {
-"DevQuest": 1798800360,
-"GrackleHQ": 1798801331,
-"Remote OK": 1798800484
+"DevQuest": 1798803959,
+"GrackleHQ": 1798804039,
+"Remote OK": 1798804208
 },
 "pending": [],
 "last_digest": 1798710559
