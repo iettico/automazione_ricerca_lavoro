@@ -9679,18 +9679,18 @@
 "https://gracklehq.com/rd/386263": "2027-01-01",
 "https://gracklehq.com/rd/386264": "2027-01-01",
 "https://gracklehq.com/rd/386265": "2027-01-01",
-"https://gracklehq.com/rd/386266": "2026-12-25",
-"https://gracklehq.com/rd/386267": "2026-12-25",
-"https://gracklehq.com/rd/386268": "2026-12-25",
+"https://gracklehq.com/rd/386266": "2027-01-02",
+"https://gracklehq.com/rd/386267": "2027-01-02",
+"https://gracklehq.com/rd/386268": "2027-01-02",
 "https://gracklehq.com/rd/386269": "2026-12-25",
-"https://gracklehq.com/rd/386270": "2026-12-25",
-"https://gracklehq.com/rd/386271": "2026-12-25",
-"https://gracklehq.com/rd/386272": "2026-12-25",
-"https://gracklehq.com/rd/386273": "2026-12-25",
-"https://gracklehq.com/rd/386274": "2026-12-25",
-"https://gracklehq.com/rd/386275": "2026-12-25",
-"https://gracklehq.com/rd/386276": "2026-12-25",
-"https://gracklehq.com/rd/386277": "2026-12-25",
+"https://gracklehq.com/rd/386270": "2027-01-02",
+"https://gracklehq.com/rd/386271": "2027-01-02",
+"https://gracklehq.com/rd/386272": "2027-01-02",
+"https://gracklehq.com/rd/386273": "2027-01-02",
+"https://gracklehq.com/rd/386274": "2027-01-02",
+"https://gracklehq.com/rd/386275": "2027-01-02",
+"https://gracklehq.com/rd/386276": "2027-01-02",
+"https://gracklehq.com/rd/386277": "2027-01-02",
 "https://gracklehq.com/rd/386278": "2026-12-26",
 "https://gracklehq.com/rd/386279": "2026-12-26",
 "https://gracklehq.com/rd/386280": "2026-12-26",
@@ -34486,19 +34486,11 @@
 "Insomniac Games (studio)": {
 "failures": 8,
 "alerted": true
-},
-"GrackleHQ": {
-"failures": 2,
-"alerted": false
-},
-"SGDA Svizzera": {
-"failures": 1,
-"alerted": false
 }
 },
 "last_run": {
 "DevQuest": 1798850755,
-"GrackleHQ": 1798850831,
+"GrackleHQ": 1798853493,
 "Remote OK": 1798850995
 },
 "pending": [],
